@@ -1,0 +1,410 @@
+[
+ {
+  "code": "seoi-nage",
+  "name": "Seoi-nage",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori turns their back fully into uke, gripping with both hands, and with uke's armpit or upper arm loaded over their shoulder pulls uke forward over their back."
+ },
+ {
+  "code": "ippon-seoi-nage",
+  "name": "Ippon-seoi-nage",
+  "group": "te-waza (hand techniques)",
+  "definition": "Shoulder throw in which tori traps one of uke's arms by hooking their own arm under uke's armpit (elbow pit to armpit), turns in and pulls uke over the shoulder; one hand holds uke's sleeve."
+ },
+ {
+  "code": "seoi-otoshi",
+  "name": "Seoi-otoshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Seoi-nage action in which tori drops to one or both knees in front of uke and pulls uke over the shoulder."
+ },
+ {
+  "code": "tai-otoshi",
+  "name": "Tai-otoshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori turns in front of uke and stretches one leg across the front of uke's shin or ankle as a stopper, then throws with both arms by pulling uke forward over that leg; no hip contact and no sweeping."
+ },
+ {
+  "code": "kata-guruma",
+  "name": "Kata-guruma",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori goes under uke, takes uke across both shoulders (uke's body over tori's neck, one arm around a leg) and lifts or rolls uke off over the shoulders."
+ },
+ {
+  "code": "sukui-nage",
+  "name": "Sukui-nage",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori scoops uke from behind or the side by reaching around or between the legs and lifts uke backwards."
+ },
+ {
+  "code": "obi-otoshi",
+  "name": "Obi-otoshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori grips uke's belt from the side, lifts or hips uke and drops uke backwards."
+ },
+ {
+  "code": "uki-otoshi",
+  "name": "Uki-otoshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Hand throw in which tori drops onto one knee and pulls uke forward and down around in a circle with the hands only."
+ },
+ {
+  "code": "sumi-otoshi",
+  "name": "Sumi-otoshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Hand throw in which tori drives uke towards their back corner with the arms while uke's weight is on the heel; no leg or hip contact."
+ },
+ {
+  "code": "yama-arashi",
+  "name": "Yama-arashi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori holds lapel and sleeve on the same side and combines a shoulder pull with a sweep of uke's same-side leg."
+ },
+ {
+  "code": "obi-tori-gaeshi",
+  "name": "Obi-tori-gaeshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori grips uke's belt over the back and rolls backwards or sideways, turning uke over."
+ },
+ {
+  "code": "morote-gari",
+  "name": "Morote-gari",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori grabs both of uke's legs behind the knees with both arms and drives uke onto their back."
+ },
+ {
+  "code": "kuchiki-taoshi",
+  "name": "Kuchiki-taoshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori grabs one of uke's legs with one hand and pushes uke backwards over it."
+ },
+ {
+  "code": "kibisu-gaeshi",
+  "name": "Kibisu-gaeshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Tori grabs behind one of uke's heels with a hand and pulls it while pushing uke backwards."
+ },
+ {
+  "code": "uchi-mata-sukashi",
+  "name": "Uchi-mata-sukashi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Counter to uchi-mata: tori evades the attacking leg so it sweeps through empty space and turns uke over with the hands."
+ },
+ {
+  "code": "ko-uchi-gaeshi",
+  "name": "Ko-uchi-gaeshi",
+  "group": "te-waza (hand techniques)",
+  "definition": "Counter to ko-uchi-gari: tori moves the attacked foot clear and turns uke over with the hands."
+ },
+ {
+  "code": "uki-goshi",
+  "name": "Uki-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Tori brings their hip partly across in front of uke, arm around uke's waist, and floats uke over the hip with a turning motion, without deep hip loading."
+ },
+ {
+  "code": "o-goshi",
+  "name": "O-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Tori turns in deep, wraps an arm around uke's back or waist (not the neck), and lifts uke over their hips."
+ },
+ {
+  "code": "koshi-guruma",
+  "name": "Koshi-guruma",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Hip throw in which tori's arm encircles uke's neck or head and tori turns their hips well past uke's body to wheel uke over."
+ },
+ {
+  "code": "tsurikomi-goshi",
+  "name": "Tsurikomi-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Tori drops their hips below uke's belt line and throws with a lapel-and-sleeve lifting pull, the collar hand lifting uke over the hip."
+ },
+ {
+  "code": "sode-tsurikomi-goshi",
+  "name": "Sode-tsurikomi-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Tsurikomi-goshi done with both hands on uke's sleeves: tori lifts one of uke's arms straight up by the sleeve, steps under it and throws over the hip."
+ },
+ {
+  "code": "harai-goshi",
+  "name": "Harai-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Tori turns in with hip contact and sweeps uke's thigh from the outside with their straightened leg (sweeping the front of uke's leg), throwing uke over the hip and sweeping leg."
+ },
+ {
+  "code": "tsuri-goshi",
+  "name": "Tsuri-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Hip throw in which tori grips uke's belt over the back (or under the arm) and lifts uke by the belt over their hips."
+ },
+ {
+  "code": "hane-goshi",
+  "name": "Hane-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Tori turns in with their side and hip against uke and lifts uke with the bent knee and inner thigh of their springing leg, raised against uke's inner thigh."
+ },
+ {
+  "code": "utsuri-goshi",
+  "name": "Utsuri-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Counter to a hip throw: tori lifts uke off the mat, swings their own hip under uke in the air and drops uke over the hip."
+ },
+ {
+  "code": "ushiro-goshi",
+  "name": "Ushiro-goshi",
+  "group": "koshi-waza (hip techniques)",
+  "definition": "Counter to a hip throw: tori lifts uke off the mat from behind with the hips and drops uke straight down backwards."
+ },
+ {
+  "code": "de-ashi-harai",
+  "name": "De-ashi-harai",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori sweeps uke's advancing foot (the forward-stepping foot) from the side with the sole of their foot, timed as weight arrives."
+ },
+ {
+  "code": "hiza-guruma",
+  "name": "Hiza-guruma",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori blocks the outside or front of uke's knee with the sole of their foot and wheels uke over it with the hands."
+ },
+ {
+  "code": "sasae-tsurikomi-ashi",
+  "name": "Sasae-tsurikomi-ashi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori blocks the front of uke's ankle or lower shin with the sole of their foot and wheels uke over it with a lift-pull; the block is below the knee."
+ },
+ {
+  "code": "o-soto-gari",
+  "name": "O-soto-gari",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori steps to uke's side, breaks uke backward and reaps uke's supporting leg from behind with their own leg (back of thigh against back of thigh), throwing uke backwards."
+ },
+ {
+  "code": "o-uchi-gari",
+  "name": "O-uchi-gari",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori reaps one of uke's legs from the inside (between uke's legs) with their leg in a large circular motion, throwing uke backwards."
+ },
+ {
+  "code": "ko-soto-gari",
+  "name": "Ko-soto-gari",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori reaps uke's heel from the outside and behind with the sole of their foot, in the direction of the toes, throwing uke backwards or sideways."
+ },
+ {
+  "code": "ko-uchi-gari",
+  "name": "Ko-uchi-gari",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori reaps uke's heel from the inside (between uke's legs) with the sole of their foot, throwing uke backwards."
+ },
+ {
+  "code": "okuri-ashi-harai",
+  "name": "Okuri-ashi-harai",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori sweeps both of uke's feet together sideways while uke steps to the side."
+ },
+ {
+  "code": "uchi-mata",
+  "name": "Uchi-mata",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori turns in, pulls uke forward and lifts uke's inner thigh from between uke's legs with the back of their own thigh, throwing uke forward over the lifting leg."
+ },
+ {
+  "code": "ko-soto-gake",
+  "name": "Ko-soto-gake",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori hooks the back of uke's heel or lower leg from the outside with their foot (a hold, not a reap) and drives uke backwards over it."
+ },
+ {
+  "code": "ashi-guruma",
+  "name": "Ashi-guruma",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori stretches their leg across the front of uke's knee or upper shin and wheels uke forward over that straight leg; little hip contact."
+ },
+ {
+  "code": "harai-tsurikomi-ashi",
+  "name": "Harai-tsurikomi-ashi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori sweeps uke's ankle forward from the front with the sole of their foot while lifting and pulling uke."
+ },
+ {
+  "code": "o-guruma",
+  "name": "O-guruma",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori stretches their leg across the front of uke's thigh or hip (above the knee) and wheels uke forward over it."
+ },
+ {
+  "code": "o-soto-guruma",
+  "name": "O-soto-guruma",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori stretches their leg behind both of uke's legs and wheels uke backwards over it."
+ },
+ {
+  "code": "o-soto-otoshi",
+  "name": "O-soto-otoshi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Tori steps deep behind uke's leg and drops uke backwards over it, without a reaping action."
+ },
+ {
+  "code": "tsubame-gaeshi",
+  "name": "Tsubame-gaeshi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Counter to a foot sweep: tori lets the sweep pass and sweeps uke's sweeping foot."
+ },
+ {
+  "code": "o-soto-gaeshi",
+  "name": "O-soto-gaeshi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Counter to o-soto-gari: after uke reaps, tori reaps uke's supporting leg back with their own o-soto action and uke goes down backwards."
+ },
+ {
+  "code": "o-uchi-gaeshi",
+  "name": "O-uchi-gaeshi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Counter to o-uchi-gari: tori lifts the attacked leg and turns uke over."
+ },
+ {
+  "code": "hane-goshi-gaeshi",
+  "name": "Hane-goshi-gaeshi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Counter to hane-goshi: tori evades or blocks and sweeps uke's springing leg."
+ },
+ {
+  "code": "harai-goshi-gaeshi",
+  "name": "Harai-goshi-gaeshi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Counter to harai-goshi: tori evades or blocks and reaps uke's supporting leg."
+ },
+ {
+  "code": "uchi-mata-gaeshi",
+  "name": "Uchi-mata-gaeshi",
+  "group": "ashi-waza (foot and leg techniques)",
+  "definition": "Counter to uchi-mata: tori blocks and turns or reaps uke while uke's leg is raised."
+ },
+ {
+  "code": "tomoe-nage",
+  "name": "Tomoe-nage",
+  "group": "ma-sutemi-waza (rear sacrifice techniques)",
+  "definition": "Tori sits or rolls straight down onto their back under uke, places the sole of their foot on uke's abdomen or hip and throws uke over their head."
+ },
+ {
+  "code": "sumi-gaeshi",
+  "name": "Sumi-gaeshi",
+  "group": "ma-sutemi-waza (rear sacrifice techniques)",
+  "definition": "Tori falls onto their back and lifts uke with the instep or shin hooked inside uke's thigh, throwing uke over their head towards the corner."
+ },
+ {
+  "code": "hikikomi-gaeshi",
+  "name": "Hikikomi-gaeshi",
+  "group": "ma-sutemi-waza (rear sacrifice techniques)",
+  "definition": "Tori grips over uke's back or belt, falls backwards and lifts uke's leg or thigh with their shin, pulling uke over while going down."
+ },
+ {
+  "code": "tawara-gaeshi",
+  "name": "Tawara-gaeshi",
+  "group": "ma-sutemi-waza (rear sacrifice techniques)",
+  "definition": "Counter to a forward attack: tori clasps uke around the trunk from above and falls back, throwing uke over their head."
+ },
+ {
+  "code": "ura-nage",
+  "name": "Ura-nage",
+  "group": "ma-sutemi-waza (rear sacrifice techniques)",
+  "definition": "Tori grips uke around the waist from the side or rear, lifts uke and falls straight back, throwing uke over their own shoulder."
+ },
+ {
+  "code": "yoko-otoshi",
+  "name": "Yoko-otoshi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori falls onto their side next to uke with their leg sliding to the outside of uke's foot and drops uke sideways."
+ },
+ {
+  "code": "tani-otoshi",
+  "name": "Tani-otoshi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori drops to the mat behind or beside uke, sliding their leg behind both of uke's heels, and takes uke backwards to the rear corner."
+ },
+ {
+  "code": "hane-makikomi",
+  "name": "Hane-makikomi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Hane-goshi action combined with wrapping uke's arm under tori's armpit and rolling forward onto the mat with uke."
+ },
+ {
+  "code": "soto-makikomi",
+  "name": "Soto-makikomi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori releases their collar grip, wraps uke's arm tightly under their own armpit, turns away so their back is against uke and rolls forward with uke to the mat."
+ },
+ {
+  "code": "uki-waza",
+  "name": "Uki-waza",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori falls to their side and blocks uke's foot with their extended leg, pulling uke over in a float."
+ },
+ {
+  "code": "yoko-wakare",
+  "name": "Yoko-wakare",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori throws themselves sideways across in front of uke, pulling uke forward over their body."
+ },
+ {
+  "code": "yoko-guruma",
+  "name": "Yoko-guruma",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Counter: tori slides their body between uke's legs while falling sideways and wheels uke over."
+ },
+ {
+  "code": "yoko-gake",
+  "name": "Yoko-gake",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori sweeps uke's foot from the side while falling to their side, pulling uke down sideways."
+ },
+ {
+  "code": "daki-wakare",
+  "name": "Daki-wakare",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori grips uke's trunk from behind or in front, pulls uke off their feet and rolls uke over sideways."
+ },
+ {
+  "code": "uchi-makikomi",
+  "name": "Uchi-makikomi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori swings their arm over uke's arm, turns in under uke's armpit and rolls forward, winding uke over."
+ },
+ {
+  "code": "kani-basami",
+  "name": "Kani-basami",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori scissors uke's body from the side with both legs (prohibited in contest)."
+ },
+ {
+  "code": "o-soto-makikomi",
+  "name": "O-soto-makikomi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "O-soto-gari action finished by rolling uke with tori's body to the mat."
+ },
+ {
+  "code": "uchi-mata-makikomi",
+  "name": "Uchi-mata-makikomi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Uchi-mata action finished by wrapping uke's arm and rolling forward with uke."
+ },
+ {
+  "code": "harai-makikomi",
+  "name": "Harai-makikomi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Harai-goshi action finished by wrapping uke's arm and rolling forward with uke."
+ },
+ {
+  "code": "ko-uchi-makikomi",
+  "name": "Ko-uchi-makikomi",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Ko-uchi-gari action in which tori wraps uke's leg with their arm and falls forward onto uke."
+ },
+ {
+  "code": "kawazu-gake",
+  "name": "Kawazu-gake",
+  "group": "yoko-sutemi-waza (side sacrifice techniques)",
+  "definition": "Tori wraps uke's leg from the side with their leg and falls backwards (prohibited in contest)."
+ }
+]

@@ -1,0 +1,1404 @@
+{
+ "clip_map": {
+  "c01": "B14",
+  "c02": "A09",
+  "c03": "D05",
+  "c04": "Z02",
+  "c05": "T07",
+  "c06": "A04",
+  "c07": "Z13",
+  "c08": "B19",
+  "c09": "D09",
+  "c10": "D14",
+  "c11": "D06",
+  "c12": "Q09",
+  "c13": "H14",
+  "c14": "T01",
+  "c15": "D08",
+  "c16": "B18",
+  "c17": "Q08",
+  "c18": "D01",
+  "c19": "B03",
+  "c20": "P04",
+  "c21": "B25",
+  "c22": "T05",
+  "c23": "L08",
+  "c24": "Z01",
+  "c25": "A07",
+  "c26": "P08",
+  "c27": "H03",
+  "c28": "D13",
+  "c29": "Q12",
+  "c30": "P05"
+ },
+ "black_frames_between_shots": 4,
+ "scale": "1280x720 area",
+ "pad_px": 12,
+ "crf": 27,
+ "spec": [
+  {
+   "clip": "B14",
+   "id": "B14",
+   "video": "cySVmg13Nek",
+   "label": "Seoi-nage",
+   "colour": "white",
+   "anchors": {
+    "code_w": "AZE",
+    "names_w": [
+     "RAJABLI"
+    ]
+   },
+   "segments": [
+    {
+     "a": 547.3,
+     "b": 550.3,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0
+    },
+    {
+     "a": 561.64,
+     "b": 566.24,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "A09",
+   "id": "A09",
+   "video": "RXQdr5s1WO0",
+   "label": "O-soto-gaeshi",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "UAE",
+    "names_w": [
+     "MASHBAT"
+    ]
+   },
+   "segments": [
+    {
+     "a": 303.56,
+     "b": 305.88,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0,
+     "keyed": [
+      [
+       [
+        303.56,
+        1030,
+        285,
+        1280,
+        518
+       ],
+       [
+        304.3,
+        1000,
+        285,
+        1280,
+        518
+       ],
+       [
+        305.0,
+        975,
+        258,
+        1280,
+        505
+       ],
+       [
+        305.4,
+        985,
+        205,
+        1280,
+        450
+       ],
+       [
+        305.88,
+        1000,
+        148,
+        1280,
+        398
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "D05",
+   "id": "D05",
+   "video": "qZhkMSN1Hw0",
+   "label": "Tani-otoshi",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "ITA",
+    "names_w": [
+     "GIUFFRIDA"
+    ]
+   },
+   "segments": [
+    {
+     "a": 126.56,
+     "b": 129.48,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0
+    }
+   ]
+  },
+  {
+   "clip": "Z02",
+   "id": "Z02",
+   "video": "hN0rEMP73Dc",
+   "label": "Kata-guruma",
+   "colour": "white",
+   "anchors": {
+    "code_w": "ROU",
+    "names_w": [
+     "BOGDAN"
+    ]
+   },
+   "segments": [
+    {
+     "a": 40.0,
+     "b": 42.0,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0
+    },
+    {
+     "a": 46.7,
+     "b": 48.9,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    },
+    {
+     "a": 59.6,
+     "b": 63.0,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 2
+    }
+   ]
+  },
+  {
+   "clip": "T07",
+   "id": "T07",
+   "video": "cVdYEG_V6Vo",
+   "label": "Kata-guruma",
+   "colour": "white",
+   "anchors": {
+    "code_w": "AZE",
+    "names_w": [
+     "TCKAEV"
+    ]
+   },
+   "segments": [
+    {
+     "a": 206.28,
+     "b": 209.2,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       206.28,
+       206.58,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 229.56,
+     "b": 232.28,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "A04",
+   "id": "A04",
+   "video": "RXQdr5s1WO0",
+   "label": "Uchi-mata",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "AUS",
+    "names_w": [
+     "EASTON"
+    ]
+   },
+   "segments": [
+    {
+     "a": 112.4,
+     "b": 114.4,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       112.4,
+       112.8,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 118.0,
+     "b": 120.12,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1,
+     "keyed": [
+      [
+       [
+        118.0,
+        985,
+        200,
+        1172,
+        310
+       ],
+       [
+        118.24,
+        995,
+        195,
+        1195,
+        308
+       ],
+       [
+        118.48,
+        1015,
+        185,
+        1220,
+        302
+       ],
+       [
+        118.72,
+        1030,
+        165,
+        1235,
+        298
+       ],
+       [
+        119.2,
+        1035,
+        168,
+        1240,
+        292
+       ],
+       [
+        119.28,
+        1050,
+        170,
+        1250,
+        292
+       ],
+       [
+        119.36,
+        1072,
+        170,
+        1280,
+        290
+       ],
+       [
+        119.44,
+        1100,
+        165,
+        1280,
+        285
+       ],
+       [
+        119.52,
+        1140,
+        160,
+        1280,
+        282
+       ],
+       [
+        119.6,
+        1178,
+        145,
+        1280,
+        260
+       ],
+       [
+        119.68,
+        1207,
+        118,
+        1280,
+        232
+       ],
+       [
+        119.76,
+        1243,
+        95,
+        1280,
+        210
+       ],
+       [
+        119.84,
+        1270,
+        80,
+        1280,
+        200
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 122.4,
+     "b": 124.7,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 2
+    }
+   ]
+  },
+  {
+   "clip": "Z13",
+   "id": "Z13",
+   "video": "hN0rEMP73Dc",
+   "label": "O-soto-gari",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "COL",
+    "names_w": [
+     "ALBARRACIN"
+    ]
+   },
+   "segments": [
+    {
+     "a": 289.44,
+     "b": 292.08,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0,
+     "keyed": [
+      [
+       [
+        290.6,
+        1260,
+        200,
+        1280,
+        325
+       ],
+       [
+        291.0,
+        1215,
+        200,
+        1280,
+        325
+       ],
+       [
+        291.2,
+        1175,
+        200,
+        1280,
+        325
+       ],
+       [
+        291.5,
+        1145,
+        200,
+        1280,
+        325
+       ],
+       [
+        291.8,
+        1120,
+        200,
+        1280,
+        325
+       ],
+       [
+        292.08,
+        1100,
+        200,
+        1280,
+        325
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "B19",
+   "id": "B19",
+   "video": "cySVmg13Nek",
+   "label": "Tai-otoshi",
+   "colour": "white",
+   "anchors": {
+    "code_w": "UAE",
+    "names_w": [
+     "TATALASHVILI"
+    ]
+   },
+   "segments": [
+    {
+     "a": 707.88,
+     "b": 710.4,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       707.88,
+       708.18,
+       72,
+       548,
+       820,
+       688
+      ],
+      [
+       707.88,
+       708.48,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 721.4,
+     "b": 724.72,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "D09",
+   "id": "D09",
+   "video": "qZhkMSN1Hw0",
+   "label": "Ura-nage",
+   "colour": "white",
+   "anchors": {
+    "code_w": "ROU",
+    "names_w": [
+     "MOSCALU"
+    ]
+   },
+   "segments": [
+    {
+     "a": 235.6,
+     "b": 239.32,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0
+    }
+   ]
+  },
+  {
+   "clip": "D14",
+   "id": "D14",
+   "video": "qZhkMSN1Hw0",
+   "label": "O-soto-gaeshi",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "KOR",
+    "names_w": []
+   },
+   "segments": [
+    {
+     "a": 413.2,
+     "b": 416.72,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       413.2,
+       413.5,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 423.94,
+     "b": 426.86,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1,
+     "keyed": [
+      [
+       [
+        423.94,
+        222,
+        0,
+        458,
+        165
+       ],
+       [
+        424.8,
+        138,
+        0,
+        398,
+        148
+       ],
+       [
+        425.3,
+        40,
+        0,
+        330,
+        100
+       ],
+       [
+        425.6,
+        0,
+        0,
+        262,
+        62
+       ],
+       [
+        425.9,
+        0,
+        0,
+        200,
+        30
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "D06",
+   "id": "D06",
+   "video": "qZhkMSN1Hw0",
+   "label": "Uchi-mata",
+   "colour": "white",
+   "anchors": {
+    "code_w": "UAE",
+    "names_w": [
+     "BISHRELT"
+    ]
+   },
+   "segments": [
+    {
+     "a": 137.48,
+     "b": 140.4,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       137.48,
+       137.78,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 152.78,
+     "b": 154.82,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "Q09",
+   "id": "Q09",
+   "video": "DWGYtHBKk8g",
+   "label": "O-uchi-gari",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "POL",
+    "names_w": [
+     "KROPSKA"
+    ]
+   },
+   "segments": [
+    {
+     "a": 264.6,
+     "b": 267.6,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0
+    },
+    {
+     "a": 273.64,
+     "b": 276.16,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "H14",
+   "id": "H14",
+   "video": "9O9jJCZ_uvw",
+   "label": "O-goshi",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "AZE",
+    "names_w": [
+     "GAMZATKHANOV"
+    ]
+   },
+   "segments": [
+    {
+     "a": 364.08,
+     "b": 367.8,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       364.08,
+       364.38,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 385.26,
+     "b": 387.82,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "T01",
+   "id": "T01",
+   "video": "cVdYEG_V6Vo",
+   "label": "O-soto-gari",
+   "colour": "white",
+   "anchors": {
+    "code_w": "JPN",
+    "names_w": [
+     "SAITO"
+    ]
+   },
+   "segments": [
+    {
+     "a": 13.88,
+     "b": 16.32,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       13.88,
+       14.18,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 21.66,
+     "b": 23.86,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    },
+    {
+     "a": 29.6,
+     "b": 32.2,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 2
+    }
+   ]
+  },
+  {
+   "clip": "D08",
+   "id": "D08",
+   "video": "qZhkMSN1Hw0",
+   "label": "Uchi-mata",
+   "colour": "white",
+   "anchors": {
+    "code_w": "KAZ",
+    "names_w": [
+     "DAVLATOV"
+    ]
+   },
+   "segments": [
+    {
+     "a": 192.9,
+     "b": 195.9,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       192.9,
+       193.8,
+       72,
+       548,
+       820,
+       688
+      ],
+      [
+       192.9,
+       194.1,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 219.2,
+     "b": 222.12,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "B18",
+   "id": "B18",
+   "video": "cySVmg13Nek",
+   "label": "Tomoe-nage",
+   "colour": "white",
+   "anchors": {
+    "code_w": "JPN",
+    "names_w": [
+     "KAJU"
+    ]
+   },
+   "segments": [
+    {
+     "a": 667.54,
+     "b": 672.54,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0
+    }
+   ]
+  },
+  {
+   "clip": "Q08",
+   "id": "Q08",
+   "video": "DWGYtHBKk8g",
+   "label": "O-goshi",
+   "colour": "white",
+   "anchors": {
+    "code_w": "KOS",
+    "names_w": [
+     "FAZLIU"
+    ]
+   },
+   "segments": [
+    {
+     "a": 234.28,
+     "b": 237.48,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       234.28,
+       234.58,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 251.72,
+     "b": 253.96,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1,
+     "keyed": [
+      [
+       [
+        251.72,
+        845,
+        405,
+        1118,
+        582
+       ],
+       [
+        252.5,
+        880,
+        405,
+        1158,
+        582
+       ],
+       [
+        253.2,
+        930,
+        398,
+        1208,
+        572
+       ],
+       [
+        253.96,
+        1000,
+        330,
+        1280,
+        522
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "D01",
+   "id": "D01",
+   "video": "qZhkMSN1Hw0",
+   "label": "Uchi-mata",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "TUR",
+    "names_w": [
+     "BEDER"
+    ]
+   },
+   "segments": [
+    {
+     "a": 15.0,
+     "b": 18.6,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0
+    },
+    {
+     "a": 23.94,
+     "b": 25.58,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "B03",
+   "id": "B03",
+   "video": "cySVmg13Nek",
+   "label": "Uchi-mata",
+   "colour": "white",
+   "anchors": {
+    "code_w": "RUS",
+    "names_w": [
+     "CHOPANOV"
+    ]
+   },
+   "segments": [
+    {
+     "a": 83.56,
+     "b": 85.76,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0
+    },
+    {
+     "a": 87.2,
+     "b": 89.72,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "P04",
+   "id": "P04",
+   "video": "POwv-ddC_gE",
+   "label": "Koshi-guruma",
+   "colour": "white",
+   "anchors": {
+    "code_w": "PER",
+    "names_w": [
+     "RIVAS"
+    ]
+   },
+   "segments": [
+    {
+     "a": 92.5,
+     "b": 96.3,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0
+    },
+    {
+     "a": 107.56,
+     "b": 110.48,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "B25",
+   "id": "B25",
+   "video": "cySVmg13Nek",
+   "label": "Kata-guruma",
+   "colour": "white",
+   "anchors": {
+    "code_w": "ITA",
+    "names_w": [
+     "PIRELLI"
+    ]
+   },
+   "segments": [
+    {
+     "a": 868.6,
+     "b": 872.84,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       868.6,
+       871.0,
+       72,
+       548,
+       820,
+       688
+      ],
+      [
+       868.6,
+       871.4,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 877.64,
+     "b": 881.36,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "T05",
+   "id": "T05",
+   "video": "cVdYEG_V6Vo",
+   "label": "Uchi-mata-sukashi",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "ARG",
+    "names_w": [
+     "FERREYRA"
+    ]
+   },
+   "segments": [
+    {
+     "a": 166.06,
+     "b": 168.78,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0
+    }
+   ]
+  },
+  {
+   "clip": "L08",
+   "id": "L08",
+   "video": "aF5ad5iq6I8",
+   "label": "Sode-tsurikomi-goshi",
+   "colour": "white",
+   "anchors": {
+    "code_w": "UKR",
+    "names_w": [
+     "KHALIDOV"
+    ]
+   },
+   "segments": [
+    {
+     "a": 224.28,
+     "b": 227.6,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       224.28,
+       224.58,
+       72,
+       548,
+       820,
+       688
+      ],
+      [
+       224.28,
+       224.88,
+       72,
+       548,
+       205,
+       688
+      ]
+     ]
+    },
+    {
+     "a": 237.56,
+     "b": 239.4,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "Z01",
+   "id": "Z01",
+   "video": "hN0rEMP73Dc",
+   "label": "Ashi-guruma",
+   "colour": "white",
+   "anchors": {
+    "code_w": "NED",
+    "names_w": [
+     "MEEBERG"
+    ]
+   },
+   "segments": [
+    {
+     "a": 22.84,
+     "b": 26.56,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0
+    },
+    {
+     "a": 29.56,
+     "b": 32.12,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "A07",
+   "id": "A07",
+   "video": "RXQdr5s1WO0",
+   "label": "Uchi-mata",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "GEO",
+    "names_w": [
+     "CHIKHELIDZE"
+    ]
+   },
+   "segments": [
+    {
+     "a": 235.2,
+     "b": 238.4,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0
+    },
+    {
+     "a": 248.6,
+     "b": 253.0,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "P08",
+   "id": "P08",
+   "video": "POwv-ddC_gE",
+   "label": "Ko-soto-gari",
+   "colour": "white",
+   "anchors": {
+    "code_w": "RUS",
+    "names_w": [
+     "BATCHAEV"
+    ]
+   },
+   "segments": [
+    {
+     "a": 227.0,
+     "b": 230.56,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       227.0,
+       227.3,
+       72,
+       548,
+       820,
+       688
+      ],
+      [
+       227.0,
+       227.6,
+       72,
+       548,
+       205,
+       688
+      ]
+     ],
+     "tracked": [
+      {
+       "t": 228.68,
+       "box": [
+        790,
+        292,
+        968,
+        388
+       ],
+       "t0": 227.8,
+       "t1": 230.56
+      }
+     ],
+     "keyed": [
+      [
+       [
+        227.0,
+        1160,
+        295,
+        1280,
+        400
+       ],
+       [
+        227.1,
+        1160,
+        295,
+        1280,
+        400
+       ],
+       [
+        227.8,
+        928,
+        292,
+        1105,
+        392
+       ],
+       [
+        228.68,
+        790,
+        292,
+        968,
+        388
+       ],
+       [
+        229.6,
+        840,
+        292,
+        1012,
+        388
+       ],
+       [
+        230.3,
+        968,
+        278,
+        1138,
+        365
+       ],
+       [
+        230.56,
+        990,
+        278,
+        1160,
+        365
+       ]
+      ]
+     ]
+    },
+    {
+     "a": 236.86,
+     "b": 239.78,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1,
+     "static": [
+      [
+       236.86,
+       238.0,
+       1195,
+       425,
+       1280,
+       590
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "H03",
+   "id": "H03",
+   "video": "9O9jJCZ_uvw",
+   "label": "O-soto-gari",
+   "colour": "white",
+   "anchors": {
+    "code_w": "GBR",
+    "names_w": [
+     "TOPRAK"
+    ]
+   },
+   "segments": [
+    {
+     "a": 61.08,
+     "b": 63.6,
+     "kind": "live",
+     "auto": true,
+     "src_index": 0,
+     "static": [
+      [
+       61.08,
+       61.68,
+       72,
+       548,
+       820,
+       688
+      ],
+      [
+       61.08,
+       61.98,
+       72,
+       548,
+       205,
+       688
+      ]
+     ],
+     "keyed": [
+      [
+       [
+        62.1,
+        1255,
+        280,
+        1280,
+        480
+       ],
+       [
+        62.3,
+        1245,
+        280,
+        1280,
+        475
+       ],
+       [
+        62.6,
+        1230,
+        270,
+        1280,
+        465
+       ],
+       [
+        63.0,
+        1210,
+        250,
+        1280,
+        445
+       ],
+       [
+        63.6,
+        1200,
+        210,
+        1280,
+        405
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "D13",
+   "id": "D13",
+   "video": "qZhkMSN1Hw0",
+   "label": "Ura-nage",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "UZB",
+    "names_w": [
+     "SARSENBAEV"
+    ]
+   },
+   "segments": [
+    {
+     "a": 399.44,
+     "b": 403.08,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 1
+    }
+   ]
+  },
+  {
+   "clip": "Q12",
+   "id": "Q12",
+   "video": "DWGYtHBKk8g",
+   "label": "Soto-makikomi",
+   "colour": "white",
+   "anchors": {
+    "code_w": "GBR",
+    "names_w": [
+     "REID"
+    ]
+   },
+   "segments": [
+    {
+     "a": 357.64,
+     "b": 361.16,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0
+    }
+   ]
+  },
+  {
+   "clip": "P05",
+   "id": "P05",
+   "video": "POwv-ddC_gE",
+   "label": "Kata-guruma",
+   "colour": "blue",
+   "anchors": {
+    "code_w": "ESP",
+    "names_w": [
+     "RODRIGUEZ",
+     "SALVADOR"
+    ]
+   },
+   "segments": [
+    {
+     "a": 147.22,
+     "b": 150.78,
+     "kind": "replay",
+     "auto": true,
+     "src_index": 0
+    }
+   ]
+  }
+ ]
+}

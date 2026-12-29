@@ -1,0 +1,73 @@
+{
+  "n_clips": 30,
+  "n_codes": 68,
+  "gt_class_counts": {
+    "uchi-mata": 6,
+    "kata-guruma": 4,
+    "o-soto-gari": 3,
+    "o-goshi": 2,
+    "o-soto-gaeshi": 2,
+    "ura-nage": 2,
+    "ashi-guruma": 1,
+    "ko-soto-gari": 1,
+    "koshi-guruma": 1,
+    "o-uchi-gari": 1,
+    "seoi-nage": 1,
+    "sode-tsurikomi-goshi": 1,
+    "soto-makikomi": 1,
+    "tai-otoshi": 1,
+    "tani-otoshi": 1,
+    "tomoe-nage": 1,
+    "uchi-mata-sukashi": 1
+  },
+  "max_class_share": 0.2,
+  "uniform": {
+    "per_throw_accuracy": 0.0147,
+    "p_all_correct": "1e-55.0"
+  },
+  "majority_of_answer": {
+    "code": "uchi-mata",
+    "per_throw_accuracy": 0.2,
+    "p_all_correct": 0
+  },
+  "prior_source": {
+    "events": [
+      "2869",
+      "2870",
+      "2871",
+      "2872",
+      "2873",
+      "2874",
+      "2876",
+      "3131",
+      "3132",
+      "3134",
+      "3135",
+      "3138",
+      "3139"
+    ],
+    "n_official_throw_scores": 5294,
+    "top10": {
+      "o-uchi-gari": 0.098,
+      "seoi-nage": 0.0909,
+      "uchi-mata": 0.0756,
+      "ko-uchi-gari": 0.0672,
+      "ko-soto-gari": 0.0504,
+      "sumi-otoshi": 0.0438,
+      "o-soto-gari": 0.0433,
+      "ko-soto-gake": 0.0431,
+      "ura-nage": 0.0366,
+      "sumi-gaeshi": 0.0321
+    }
+  },
+  "prior_argmax": {
+    "code": "o-uchi-gari",
+    "per_throw_accuracy": 0.0333,
+    "p_all_correct": 0
+  },
+  "prior_sampling": {
+    "expected_per_throw_accuracy": 0.0388,
+    "p_all_correct": "1e-47.4",
+    "gt_codes_with_zero_prior": []
+  }
+}

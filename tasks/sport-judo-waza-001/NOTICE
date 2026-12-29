@@ -1,0 +1,29 @@
+sport-judo-waza-001 uses short excerpts of "TOP IPPONS" highlight compilations published on YouTube by
+the official channel of the International Judo Federation (IJF):
+
+  International Judo Federation (@judo, channel UCeYa3QaP2n7I8SpGSqD-kUQ)
+    qZhkMSN1Hw0  TOP IPPONS 🇹🇯  Dushanbe World Judo Masters 2026                         (uploaded 2026-12-25)
+    cVdYEG_V6Vo  TOP IPPONS 🇯🇵  Tokyo Grand Slam 2026                                    (uploaded 2026-12-11)
+    hN0rEMP73Dc  TOP IPPONS 🇭🇷  Zagreb Grand Prix 2026                                   (uploaded 2026-11-24)
+    RXQdr5s1WO0  TOP IPPONS 🇦🇪  Abu Dhabi Grand Slam 2026                                (uploaded 2026-11-05)
+    cySVmg13Nek  TOP IPPONS 🇦🇿  Baku World Senior Championships 2026 Individuals         (uploaded 2026-10-17)
+    9O9jJCZ_uvw  TOP IPPONS 🇭🇺  Hungary Grand Slam 2026                                  (uploaded 2026-09-26)
+    aF5ad5iq6I8  TOP IPPONS 🇨🇭  Ecole Mont-Olivet Lausanne Grand Slam 2026 - Switzerland (uploaded 2026-09-07)
+    POwv-ddC_gE  TOP IPPONS 🇵🇪  Lima Grand Prix 2026                                     (uploaded 2026-09-03)
+    DWGYtHBKk8g  TOP IPPONS 🇨🇳  Qingdao Grand Prix 2026                                  (uploaded 2026-07-17)
+
+The footage remains the property of the International Judo Federation and its broadcast partners. It
+is used here under the standard YouTube licence, for non-commercial academic research and evaluation
+only.
+
+Changes made: 30 short excerpts were cut (1-3 shots per throw, each shot 1.6-5.0 s; see
+authoring/clip_spec.json). Audio was never downloaded. On-screen name banners were covered with fixed
+black rectangles, and the in-arena IJF scoreboards (which show athlete names, countries, scores and the
+contest clock) were covered with black boxes that follow the scene. The video was scaled from 1920x1080
+to 1280x720, re-encoded as H.264 at the native 25 fps, and stripped of container metadata. Shots of the
+same throw were joined with 4 black frames. Clips were renamed c01-c30 in shuffled order.
+
+The ground-truth technique of each throw is the technique recorded for that score in the IJF's
+official results database (judobase, https://judobase.ijf.org/, data served by https://data.ijf.org/).
+The technique vocabulary lists the 68 nage-waza of the Kodokan classification; its names are the
+standard Kodokan names and its one-line definitions were written by the task author.

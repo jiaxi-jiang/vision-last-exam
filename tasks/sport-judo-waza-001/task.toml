@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-judo-waza-001"
+version = "0.1.0"
+description = "Name the official technique of 30 ippon-scoring judo throws from silent, scoreboard-masked IJF World Judo Tour 2026 footage (live camera and broadcast replays, men and women, 9 events), choosing from the closed 68-code Kodokan nage-waza vocabulary: inner vs outer reaps (o-soto-gari, o-uchi-gari, ko-soto-gari), uchi-mata vs harai-goshi vs hane-goshi, kata-guruma vs sukui-nage, seoi-nage vs sode-tsurikomi-goshi, o-goshi vs koshi-guruma, counters (o-soto-gaeshi, uchi-mata-sukashi), sacrifice throws (tomoe-nage, tani-otoshi, ura-nage, soto-makikomi) and leg blocks (ashi-guruma, tai-otoshi); ground truth is the technique the IJF recorded for each score in judobase, screened frame by frame against the footage"
+keywords = ["vle", "superhuman-vision", "competitive-sports", "judo", "technique-recognition", "fine-grained-action", "combat-sports", "silent-video", "D07", "sport"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "YouTube (International Judo Federation official channel @judo, \"TOP IPPONS\" compilations)"
+source_id = "qZhkMSN1Hw0, cVdYEG_V6Vo, hN0rEMP73Dc, RXQdr5s1WO0, cySVmg13Nek, 9O9jJCZ_uvw, aF5ad5iq6I8, POwv-ddC_gE, DWGYtHBKk8g (per-clip shot times in authoring/selection_manifest.json); labels: IJF judobase official score records (data.ijf.org), contest codes in authoring/selection_manifest.json"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "public_broadcast_exception"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 25
+video_duration_sec = 161.3
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 30 clip IDs map to exactly their ground-truth technique code (case-sensitive, one of the 68 vocabulary codes), with the exact clip key set; any malformed answer scores 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

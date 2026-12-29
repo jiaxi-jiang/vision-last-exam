@@ -1,0 +1,1941 @@
+{
+ "task": "vle/sport-judo-waza-001",
+ "n_clips": 30,
+ "clips": [
+  {
+   "clip": "c01",
+   "code": "seoi-nage",
+   "technique": "Seoi-nage",
+   "group": "te-waza (hand techniques)",
+   "scorer_colour": "white",
+   "author_id": "B14",
+   "judobase": {
+    "id_competition": "3151",
+    "competition": "Baku World Senior Championships 2026 Individuals",
+    "date": "2026/10/04",
+    "contest_code": "wc_sen2026_0001_m_0081_0039",
+    "id_fight": "970052",
+    "id_event": "840052",
+    "url": "https://judobase.ijf.org/#/competition/contest/wc_sen2026_0001_m_0081_0039",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3151&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -81 kg",
+    "round": "Round of 32",
+    "white": "RAJABLI Omar (AZE)",
+    "blue": "ARAB Sibghatullah (IRT)",
+    "scorer": "RAJABLI Omar",
+    "score_type": "ippon",
+    "technique_tag": "Seoi-nage",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "119.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "other RAJABLI score in the segment is an osaekomi",
+   "source": {
+    "video_id": "cySVmg13Nek",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇦🇿",
+    "event": "Baku World Senior Championships 2026 Individuals",
+    "upload_date": "20261017",
+    "url": "https://www.youtube.com/watch?v=cySVmg13Nek",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      547.3,
+      550.3
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      561.64,
+      566.24
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 194,
+   "frames_with_masks": 0,
+   "screening": "live (src 549.0-549.2): white turns his back in with both hands gripping, right hand on blue's lapel/upper arm, no elbow hooked under the armpit; blue goes over his shoulder (seoi-nage, morote grip)"
+  },
+  {
+   "clip": "c02",
+   "code": "o-soto-gaeshi",
+   "technique": "O-soto-gaeshi",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "blue",
+   "author_id": "A09",
+   "judobase": {
+    "id_competition": "3157",
+    "competition": "Abu Dhabi Grand Slam 2026",
+    "date": "2026/10/29",
+    "contest_code": "gs_uae2026_0002_f_0063_0028",
+    "id_fight": "979697",
+    "id_event": "859764",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_uae2026_0002_f_0063_0028",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3157&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -63 kg",
+    "round": "Quarter-Final",
+    "white": "MASHBAT Tsendbazar (UAE)",
+    "blue": "FAZLIU Laura (KOS)",
+    "scorer": "FAZLIU Laura",
+    "score_type": "ippon",
+    "technique_tag": "O-soto-gaeshi",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "111.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "RXQdr5s1WO0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇦🇪",
+    "event": "Abu Dhabi Grand Slam 2026",
+    "upload_date": "20261105",
+    "url": "https://www.youtube.com/watch?v=RXQdr5s1WO0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      303.56,
+      305.88
+     ],
+     "manual_masks": [
+      "keyed"
+     ]
+    }
+   ],
+   "n_frames": 58,
+   "frames_with_masks": 58,
+   "screening": "replay: blue (uke of white's o-soto attack) stops the outside reap and reaps back with her own leg, white falls (o-soto-gaeshi by blue)"
+  },
+  {
+   "clip": "c03",
+   "code": "tani-otoshi",
+   "technique": "Tani-otoshi",
+   "group": "yoko-sutemi-waza (side sacrifice techniques)",
+   "scorer_colour": "blue",
+   "author_id": "D05",
+   "judobase": {
+    "id_competition": "3343",
+    "competition": "Dushanbe World Judo Masters 2026",
+    "date": "2026/12/18",
+    "contest_code": "masters_2026_0002_f_0052_0029",
+    "id_fight": "1007387",
+    "id_event": "891123",
+    "url": "https://judobase.ijf.org/#/competition/contest/masters_2026_0002_f_0052_0029",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3343&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -52 kg",
+    "round": "Repechage",
+    "white": "GIUFFRIDA Odette (ITA)",
+    "blue": "BALLHAUS Mascha (GER)",
+    "scorer": "BALLHAUS Mascha",
+    "score_type": "ippon",
+    "technique_tag": "Tani-otoshi",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "116.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "qZhkMSN1Hw0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇹🇯",
+    "event": "Dushanbe World Judo Masters 2026",
+    "upload_date": "20261225",
+    "url": "https://www.youtube.com/watch?v=qZhkMSN1Hw0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      126.56,
+      129.48
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 73,
+   "frames_with_masks": 0,
+   "screening": "replay (src 127.5-127.7): blue slides her leg behind both of white's heels and drops backward beside white, white falls back (tani-otoshi, no lift)"
+  },
+  {
+   "clip": "c04",
+   "code": "kata-guruma",
+   "technique": "Kata-guruma",
+   "group": "te-waza (hand techniques)",
+   "scorer_colour": "white",
+   "author_id": "Z02",
+   "judobase": {
+    "id_competition": "3159",
+    "competition": "Zagreb Grand Prix 2026",
+    "date": "2026/11/13",
+    "contest_code": "gp_cro2026_0002_f_0048_0004",
+    "id_fight": "989396",
+    "id_event": "872356",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_cro2026_0002_f_0048_0004",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3159&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -48 kg",
+    "round": "Round of 32",
+    "white": "BOGDAN Laura (ROU)",
+    "blue": "FRANCISCO Eduarda (BRA)",
+    "scorer": "BOGDAN Laura",
+    "score_type": "ippon",
+    "technique_tag": "Kata-guruma",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "227.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment; name banner LAURA BOGDAN, white back patch BOGDAN ROU",
+   "source": {
+    "video_id": "hN0rEMP73Dc",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇭🇷",
+    "event": "Zagreb Grand Prix 2026",
+    "upload_date": "20261124",
+    "url": "https://www.youtube.com/watch?v=hN0rEMP73Dc",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      40.0,
+      42.0
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      46.7,
+      48.9
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      59.6,
+      63.0
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 198,
+   "frames_with_masks": 0,
+   "screening": "replay 1 (src 47.56-48.04) and slow-motion replay: white drops under blue with her head under blue's arm and an arm between blue's legs, takes her across the shoulders and rolls her over (kata-guruma)"
+  },
+  {
+   "clip": "c05",
+   "code": "kata-guruma",
+   "technique": "Kata-guruma",
+   "group": "te-waza (hand techniques)",
+   "scorer_colour": "white",
+   "author_id": "T07",
+   "judobase": {
+    "id_competition": "3160",
+    "competition": "Tokyo Grand Slam 2026",
+    "date": "2026/12/05",
+    "contest_code": "gs_jpn2026_0001_m_0081_0017",
+    "id_fight": "998161",
+    "id_event": "887846",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_jpn2026_0001_m_0081_0017",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3160&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -81 kg",
+    "round": "Round of 16",
+    "white": "TCKAEV Zelim (AZE)",
+    "blue": "GOCHILAIDZE Dimitri (GEO)",
+    "scorer": "TCKAEV Zelim",
+    "score_type": "ippon",
+    "technique_tag": "Kata-guruma",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "8.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "other TCKAEV score in the segment is an osaekomi",
+   "source": {
+    "video_id": "cVdYEG_V6Vo",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇯🇵",
+    "event": "Tokyo Grand Slam 2026",
+    "upload_date": "20261211",
+    "url": "https://www.youtube.com/watch?v=cVdYEG_V6Vo",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      206.28,
+      209.2
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      229.56,
+      232.28
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 145,
+   "frames_with_masks": 9,
+   "screening": "live and replay: white drops under blue, takes blue across both shoulders (head under the armpit, arm between the legs) and rotates him over (kata-guruma)"
+  },
+  {
+   "clip": "c06",
+   "code": "uchi-mata",
+   "technique": "Uchi-mata",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "blue",
+   "author_id": "A04",
+   "judobase": {
+    "id_competition": "3157",
+    "competition": "Abu Dhabi Grand Slam 2026",
+    "date": "2026/10/29",
+    "contest_code": "gs_uae2026_0002_f_0052_0002",
+    "id_fight": "979619",
+    "id_event": "858026",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_uae2026_0002_f_0052_0002",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3157&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -52 kg",
+    "round": "Round of 32",
+    "white": "EASTON Tinka (AUS)",
+    "blue": "GACIC Mina (SRB)",
+    "scorer": "GACIC Mina",
+    "score_type": "ippon",
+    "technique_tag": "Uchi-mata",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "232.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment; name banner MINA GACIC, white opponent's back patch EASTON AUS",
+   "source": {
+    "video_id": "RXQdr5s1WO0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇦🇪",
+    "event": "Abu Dhabi Grand Slam 2026",
+    "upload_date": "20261105",
+    "url": "https://www.youtube.com/watch?v=RXQdr5s1WO0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      112.4,
+      114.4
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      118.0,
+      120.12
+     ],
+     "manual_masks": [
+      "keyed"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      122.4,
+      124.7
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 168,
+   "frames_with_masks": 58,
+   "screening": "replay 1 (src 118.72-119.04): blue, bent forward on her right leg, raises her left leg between white's legs from inside and lifts; white's legs split and she is turned over (uchi-mata)"
+  },
+  {
+   "clip": "c07",
+   "code": "o-soto-gari",
+   "technique": "O-soto-gari",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "blue",
+   "author_id": "Z13",
+   "judobase": {
+    "id_competition": "3159",
+    "competition": "Zagreb Grand Prix 2026",
+    "date": "2026/11/13",
+    "contest_code": "gp_cro2026_0001_m_0090_0014",
+    "id_fight": "989858",
+    "id_event": "873922",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_cro2026_0001_m_0090_0014",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3159&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -90 kg",
+    "round": "Round of 64",
+    "white": "PAZ ALBARRACIN Daniel (COL)",
+    "blue": "GALARRETA Yuta (PER)",
+    "scorer": "GALARRETA Yuta",
+    "score_type": "ippon",
+    "technique_tag": "O-soto-gari",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "306.00",
+    "golden_score": true,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "hN0rEMP73Dc",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇭🇷",
+    "event": "Zagreb Grand Prix 2026",
+    "upload_date": "20261124",
+    "url": "https://www.youtube.com/watch?v=hN0rEMP73Dc",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      289.44,
+      292.08
+     ],
+     "manual_masks": [
+      "keyed"
+     ]
+    }
+   ],
+   "n_frames": 66,
+   "frames_with_masks": 37,
+   "screening": "replay (src 290.6-290.9): blue's right leg reaps white's right leg from outside and behind; white falls backward (o-soto-gari)"
+  },
+  {
+   "clip": "c08",
+   "code": "tai-otoshi",
+   "technique": "Tai-otoshi",
+   "group": "te-waza (hand techniques)",
+   "scorer_colour": "white",
+   "author_id": "B19",
+   "judobase": {
+    "id_competition": "3151",
+    "competition": "Baku World Senior Championships 2026 Individuals",
+    "date": "2026/10/04",
+    "contest_code": "wc_sen2026_0001_m_0081_0019",
+    "id_fight": "970008",
+    "id_event": "839871",
+    "url": "https://judobase.ijf.org/#/competition/contest/wc_sen2026_0001_m_0081_0019",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3151&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -81 kg",
+    "round": "Round of 64",
+    "white": "TATALASHVILI Nugzari (UAE)",
+    "blue": "GRUJICIC Vasilije (SRB)",
+    "scorer": "TATALASHVILI Nugzari",
+    "score_type": "ippon",
+    "technique_tag": "Tai-otoshi",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "122.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "cySVmg13Nek",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇦🇿",
+    "event": "Baku World Senior Championships 2026 Individuals",
+    "upload_date": "20261017",
+    "url": "https://www.youtube.com/watch?v=cySVmg13Nek",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      707.88,
+      710.4
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      721.4,
+      724.72
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 150,
+   "frames_with_masks": 57,
+   "screening": "replay 2 close and low: white turns, extends his leg across the front of blue's shin and pulls blue forward over the leg with no hip contact (tai-otoshi)"
+  },
+  {
+   "clip": "c09",
+   "code": "ura-nage",
+   "technique": "Ura-nage",
+   "group": "ma-sutemi-waza (rear sacrifice techniques)",
+   "scorer_colour": "white",
+   "author_id": "D09",
+   "judobase": {
+    "id_competition": "3343",
+    "competition": "Dushanbe World Judo Masters 2026",
+    "date": "2026/12/18",
+    "contest_code": "masters_2026_0002_f_0070_0010",
+    "id_fight": "1007481",
+    "id_event": "891305",
+    "url": "https://judobase.ijf.org/#/competition/contest/masters_2026_0002_f_0070_0010",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3343&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -70 kg",
+    "round": "Round of 32",
+    "white": "MOSCALU Serafima (ROU)",
+    "blue": "RASOANAIVO RAZAFY Aina Laura (MAD)",
+    "scorer": "MOSCALU Serafima",
+    "score_type": "ippon",
+    "technique_tag": "Ura-nage",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "101.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "qZhkMSN1Hw0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇹🇯",
+    "event": "Dushanbe World Judo Masters 2026",
+    "upload_date": "20261225",
+    "url": "https://www.youtube.com/watch?v=qZhkMSN1Hw0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      235.6,
+      239.32
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 93,
+   "frames_with_masks": 93,
+   "screening": "live (src 237.6-238.1): white grips around blue's body, lifts and arches backward; blue goes over white's shoulder (ura-nage)"
+  },
+  {
+   "clip": "c10",
+   "code": "o-soto-gaeshi",
+   "technique": "O-soto-gaeshi",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "blue",
+   "author_id": "D14",
+   "judobase": {
+    "id_competition": "3343",
+    "competition": "Dushanbe World Judo Masters 2026",
+    "date": "2026/12/18",
+    "contest_code": "masters_2026_0001_m_p100_0035",
+    "id_fight": "1007842",
+    "id_event": "892500",
+    "url": "https://judobase.ijf.org/#/competition/contest/masters_2026_0001_m_p100_0035",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3343&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M +100 kg",
+    "round": "Final",
+    "white": "KIM Minjong (KOR)",
+    "blue": "TUROBOYEV Muzaffarbek (UZB)",
+    "scorer": "TUROBOYEV Muzaffarbek",
+    "score_type": "ippon",
+    "technique_tag": "O-soto-gaeshi",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "128.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "TUROBOYEV (blue) final vs KIM Minjong KOR; counter to an o-soto attack",
+   "source": {
+    "video_id": "qZhkMSN1Hw0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇹🇯",
+    "event": "Dushanbe World Judo Masters 2026",
+    "upload_date": "20261225",
+    "url": "https://www.youtube.com/watch?v=qZhkMSN1Hw0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      413.2,
+      416.72
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      423.94,
+      426.86
+     ],
+     "manual_masks": [
+      "keyed"
+     ]
+    }
+   ],
+   "n_frames": 165,
+   "frames_with_masks": 59,
+   "screening": "live overhead and replay: white attacks with an outside reap, blue counter-reaps the attacking leg from outside and white falls backward (o-soto-gaeshi by blue)"
+  },
+  {
+   "clip": "c11",
+   "code": "uchi-mata",
+   "technique": "Uchi-mata",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "white",
+   "author_id": "D06",
+   "judobase": {
+    "id_competition": "3343",
+    "competition": "Dushanbe World Judo Masters 2026",
+    "date": "2026/12/18",
+    "contest_code": "masters_2026_0002_f_0052_0018",
+    "id_fight": "1007379",
+    "id_event": "890950",
+    "url": "https://judobase.ijf.org/#/competition/contest/masters_2026_0002_f_0052_0018",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3343&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -52 kg",
+    "round": "Round of 16",
+    "white": "BISHRELT Khorloodoi (UAE)",
+    "blue": "CONCEICAO Gabriela (BRA)",
+    "scorer": "BISHRELT Khorloodoi",
+    "score_type": "ippon",
+    "technique_tag": "Uchi-mata",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "352.00",
+    "golden_score": true,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "qZhkMSN1Hw0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇹🇯",
+    "event": "Dushanbe World Judo Masters 2026",
+    "upload_date": "20261225",
+    "url": "https://www.youtube.com/watch?v=qZhkMSN1Hw0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      137.48,
+      140.4
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      152.78,
+      154.82
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 128,
+   "frames_with_masks": 9,
+   "screening": "replay 1: blue is lifted between the legs by white's reaping leg from inside, legs split (uchi-mata, not harai-goshi's outside sweep)"
+  },
+  {
+   "clip": "c12",
+   "code": "o-uchi-gari",
+   "technique": "O-uchi-gari",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "blue",
+   "author_id": "Q09",
+   "judobase": {
+    "id_competition": "3204",
+    "competition": "Qingdao Grand Prix 2026",
+    "date": "2026/06/26",
+    "contest_code": "gp_chn2026_0002_f_0063_0015",
+    "id_fight": "949277",
+    "id_event": "789077",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_chn2026_0002_f_0063_0015",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3204&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -63 kg",
+    "round": "Round of 32",
+    "white": "KROPSKA Natalia (POL)",
+    "blue": "GALITSKAIA Kseniia (RUS)",
+    "scorer": "GALITSKAIA Kseniia",
+    "score_type": "ippon",
+    "technique_tag": "O-uchi-gari",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "118.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "DWGYtHBKk8g",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇨🇳",
+    "event": "Qingdao Grand Prix 2026",
+    "upload_date": "20260717",
+    "url": "https://www.youtube.com/watch?v=DWGYtHBKk8g",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      264.6,
+      267.6
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      273.64,
+      276.16
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 142,
+   "frames_with_masks": 63,
+   "screening": "live (src 265.9-266.6): blue drives in chest-to-chest, her leg hooks between white's legs from inside, white falls backward (o-uchi-gari)"
+  },
+  {
+   "clip": "c13",
+   "code": "o-goshi",
+   "technique": "O-goshi",
+   "group": "koshi-waza (hip techniques)",
+   "scorer_colour": "blue",
+   "author_id": "H14",
+   "judobase": {
+    "id_competition": "3155",
+    "competition": "Hungary Grand Slam 2026",
+    "date": "2026/09/11",
+    "contest_code": "gs_hun2026_0001_m_p100_0060",
+    "id_fight": "964495",
+    "id_event": "827703",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_hun2026_0001_m_p100_0060",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3155&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M +100 kg",
+    "round": "Quarter-Final",
+    "white": "GAMZATKHANOV Dzhamal (AZE)",
+    "blue": "KONE Losseni (GER)",
+    "scorer": "KONE Losseni",
+    "score_type": "ippon",
+    "technique_tag": "O-goshi",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "92.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "9O9jJCZ_uvw",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇭🇺",
+    "event": "Hungary Grand Slam 2026",
+    "upload_date": "20260926",
+    "url": "https://www.youtube.com/watch?v=9O9jJCZ_uvw",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      364.08,
+      367.8
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      385.26,
+      387.82
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 161,
+   "frames_with_masks": 67,
+   "screening": "replay (src 385.9-386.8): blue's arm goes around white's back at the waist and he rotates white over his hip (o-goshi)"
+  },
+  {
+   "clip": "c14",
+   "code": "o-soto-gari",
+   "technique": "O-soto-gari",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "white",
+   "author_id": "T01",
+   "judobase": {
+    "id_competition": "3160",
+    "competition": "Tokyo Grand Slam 2026",
+    "date": "2026/12/05",
+    "contest_code": "gs_jpn2026_0001_m_p100_0008",
+    "id_fight": "998286",
+    "id_event": "886453",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_jpn2026_0001_m_p100_0008",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3160&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M +100 kg",
+    "round": "Round of 32",
+    "white": "SAITO Tatsuru (JPN)",
+    "blue": "SUKHININ Ilia (KGZ)",
+    "scorer": "SAITO Tatsuru",
+    "score_type": "ippon",
+    "technique_tag": "O-soto-gari",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "130.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "SAITO throws in the white judogi (back patch T. SAITO JPN), his only white-judogi throw score at the event; blue opponent's back patch reads KGZ",
+   "source": {
+    "video_id": "cVdYEG_V6Vo",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇯🇵",
+    "event": "Tokyo Grand Slam 2026",
+    "upload_date": "20261211",
+    "url": "https://www.youtube.com/watch?v=cVdYEG_V6Vo",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      13.88,
+      16.32
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      21.66,
+      23.86
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      29.6,
+      32.2
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 189,
+   "frames_with_masks": 41,
+   "screening": "live and two replays: white drives forward, head down, big outside reap of blue's leg from behind; blue falls straight back (o-soto-gari)"
+  },
+  {
+   "clip": "c15",
+   "code": "uchi-mata",
+   "technique": "Uchi-mata",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "white",
+   "author_id": "D08",
+   "judobase": {
+    "id_competition": "3343",
+    "competition": "Dushanbe World Judo Masters 2026",
+    "date": "2026/12/18",
+    "contest_code": "masters_2026_0001_m_0060_0067",
+    "id_fight": "1007597",
+    "id_event": "891166",
+    "url": "https://judobase.ijf.org/#/competition/contest/masters_2026_0001_m_0060_0067",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3343&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -60 kg",
+    "round": "Final",
+    "white": "DAVLATOV Sherzod (KAZ)",
+    "blue": "FUKUDA Yamato (JPN)",
+    "scorer": "DAVLATOV Sherzod",
+    "score_type": "ippon",
+    "technique_tag": "Uchi-mata",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "193.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "DAVLATOV throws in white; scoreboard KAZ vs JPN, FINAL, FUKUDA Yamato",
+   "source": {
+    "video_id": "qZhkMSN1Hw0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇹🇯",
+    "event": "Dushanbe World Judo Masters 2026",
+    "upload_date": "20261225",
+    "url": "https://www.youtube.com/watch?v=qZhkMSN1Hw0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      192.9,
+      195.9
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      219.2,
+      222.12
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 152,
+   "frames_with_masks": 75,
+   "screening": "replay close-up (src 219.9-221.5): white's leg rises between blue's legs and lifts blue's inner thigh; blue rotates over head-first (uchi-mata)"
+  },
+  {
+   "clip": "c16",
+   "code": "tomoe-nage",
+   "technique": "Tomoe-nage",
+   "group": "ma-sutemi-waza (rear sacrifice techniques)",
+   "scorer_colour": "white",
+   "author_id": "B18",
+   "judobase": {
+    "id_competition": "3151",
+    "competition": "Baku World Senior Championships 2026 Individuals",
+    "date": "2026/10/04",
+    "contest_code": "wc_sen2026_0002_f_0063_0063",
+    "id_fight": "969570",
+    "id_event": "840275",
+    "url": "https://judobase.ijf.org/#/competition/contest/wc_sen2026_0002_f_0063_0063",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3151&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -63 kg",
+    "round": "Semi-Final",
+    "white": "KAJU Haruka (JPN)",
+    "blue": "VAN LIESHOUT Joanne (NED)",
+    "scorer": "KAJU Haruka",
+    "score_type": "ippon",
+    "technique_tag": "Tomoe-nage",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "183.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "cySVmg13Nek",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇦🇿",
+    "event": "Baku World Senior Championships 2026 Individuals",
+    "upload_date": "20261017",
+    "url": "https://www.youtube.com/watch?v=cySVmg13Nek",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      667.54,
+      672.54
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 125,
+   "frames_with_masks": 125,
+   "screening": "replay (src 667.8-669.8): white sits back onto her back with a foot planted on blue's abdomen and throws blue straight over her head (tomoe-nage, not the shin-under-thigh sumi-gaeshi)"
+  },
+  {
+   "clip": "c17",
+   "code": "o-goshi",
+   "technique": "O-goshi",
+   "group": "koshi-waza (hip techniques)",
+   "scorer_colour": "white",
+   "author_id": "Q08",
+   "judobase": {
+    "id_competition": "3204",
+    "competition": "Qingdao Grand Prix 2026",
+    "date": "2026/06/26",
+    "contest_code": "gp_chn2026_0002_f_0063_0019",
+    "id_fight": "949281",
+    "id_event": "789362",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_chn2026_0002_f_0063_0019",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3204&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -63 kg",
+    "round": "Round of 16",
+    "white": "FAZLIU Laura (KOS)",
+    "blue": "YILDIZ Ozlem (TUR)",
+    "scorer": "FAZLIU Laura",
+    "score_type": "ippon",
+    "technique_tag": "O-goshi",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "192.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment; scoreboard FAZLIU KOS vs YILDIZ TUR, ROUND OF 16, clock 0:48 (= 192 s)",
+   "source": {
+    "video_id": "DWGYtHBKk8g",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇨🇳",
+    "event": "Qingdao Grand Prix 2026",
+    "upload_date": "20260717",
+    "url": "https://www.youtube.com/watch?v=DWGYtHBKk8g",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      234.28,
+      237.48
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      251.72,
+      253.96
+     ],
+     "manual_masks": [
+      "keyed"
+     ]
+    }
+   ],
+   "n_frames": 140,
+   "frames_with_masks": 65,
+   "screening": "replay (src 252.3-253.2): white's arm wraps around blue's waist/back and she loads blue across a deep hip (o-goshi)"
+  },
+  {
+   "clip": "c18",
+   "code": "uchi-mata",
+   "technique": "Uchi-mata",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "blue",
+   "author_id": "D01",
+   "judobase": {
+    "id_competition": "3343",
+    "competition": "Dushanbe World Judo Masters 2026",
+    "date": "2026/12/18",
+    "contest_code": "masters_2026_0002_f_0048_0022",
+    "id_fight": "1007348",
+    "id_event": "890894",
+    "url": "https://judobase.ijf.org/#/competition/contest/masters_2026_0002_f_0048_0022",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3343&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -48 kg",
+    "round": "Round of 16",
+    "white": "BEDER Tugce (TUR)",
+    "blue": "ABUZHAKYNOVA Abiba (KAZ)",
+    "scorer": "ABUZHAKYNOVA Abiba",
+    "score_type": "ippon",
+    "technique_tag": "Uchi-mata",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "236.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "qZhkMSN1Hw0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇹🇯",
+    "event": "Dushanbe World Judo Masters 2026",
+    "upload_date": "20261225",
+    "url": "https://www.youtube.com/watch?v=qZhkMSN1Hw0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      15.0,
+      18.6
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      23.94,
+      25.58
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 135,
+   "frames_with_masks": 88,
+   "screening": "live shot: blue turns in and lifts white's inner thigh with her leg between white's legs; white's legs split as she goes over (uchi-mata); replay confirms the inner-thigh lift"
+  },
+  {
+   "clip": "c19",
+   "code": "uchi-mata",
+   "technique": "Uchi-mata",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "white",
+   "author_id": "B03",
+   "judobase": {
+    "id_competition": "3151",
+    "competition": "Baku World Senior Championships 2026 Individuals",
+    "date": "2026/10/04",
+    "contest_code": "wc_sen2026_0001_m_0066_0035",
+    "id_fight": "969920",
+    "id_event": "839090",
+    "url": "https://judobase.ijf.org/#/competition/contest/wc_sen2026_0001_m_0066_0035",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3151&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -66 kg",
+    "round": "Round of 32",
+    "white": "CHOPANOV Murad (RUS)",
+    "blue": "KLACAR Dani (CRO)",
+    "scorer": "CHOPANOV Murad",
+    "score_type": "ippon",
+    "technique_tag": "Uchi-mata",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "43.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "cySVmg13Nek",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇦🇿",
+    "event": "Baku World Senior Championships 2026 Individuals",
+    "upload_date": "20261017",
+    "url": "https://www.youtube.com/watch?v=cySVmg13Nek",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      83.56,
+      85.76
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      87.2,
+      89.72
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 122,
+   "frames_with_masks": 0,
+   "screening": "two replays (overhead and close): white's leg lifts between blue's legs from inside (uchi-mata)"
+  },
+  {
+   "clip": "c20",
+   "code": "koshi-guruma",
+   "technique": "Koshi-guruma",
+   "group": "koshi-waza (hip techniques)",
+   "scorer_colour": "white",
+   "author_id": "P04",
+   "judobase": {
+    "id_competition": "3205",
+    "competition": "Lima Grand Prix 2026",
+    "date": "2026/08/14",
+    "contest_code": "gp_per2026_0002_f_0052_0033",
+    "id_fight": "958851",
+    "id_event": "811811",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_per2026_0002_f_0052_0033",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3205&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -52 kg",
+    "round": "Bronze",
+    "white": "RIVAS Driulys (PER)",
+    "blue": "IRAOUI Soumiya (MAR)",
+    "scorer": "RIVAS Driulys",
+    "score_type": "ippon",
+    "technique_tag": "Koshi-guruma",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "393.00",
+    "golden_score": true,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "POwv-ddC_gE",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇵🇪",
+    "event": "Lima Grand Prix 2026",
+    "upload_date": "20260903",
+    "url": "https://www.youtube.com/watch?v=POwv-ddC_gE",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      92.5,
+      96.3
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      107.56,
+      110.48
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 172,
+   "frames_with_masks": 0,
+   "screening": "replay 1 (src 107.9-108.3): white's arm wraps around blue's neck/head and her hip goes past blue's (koshi-guruma), not around the waist"
+  },
+  {
+   "clip": "c21",
+   "code": "kata-guruma",
+   "technique": "Kata-guruma",
+   "group": "te-waza (hand techniques)",
+   "scorer_colour": "white",
+   "author_id": "B25",
+   "judobase": {
+    "id_competition": "3151",
+    "competition": "Baku World Senior Championships 2026 Individuals",
+    "date": "2026/10/04",
+    "contest_code": "wc_sen2026_0001_m_0100_0049",
+    "id_fight": "970158",
+    "id_event": "841072",
+    "url": "https://judobase.ijf.org/#/competition/contest/wc_sen2026_0001_m_0100_0049",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3151&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -100 kg",
+    "round": "Round of 16",
+    "white": "PIRELLI Gennaro (ITA)",
+    "blue": "SHERAZADISHVILI Nikoloz (ESP)",
+    "scorer": "PIRELLI Gennaro",
+    "score_type": "ippon",
+    "technique_tag": "Kata-guruma",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "105.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "cySVmg13Nek",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇦🇿",
+    "event": "Baku World Senior Championships 2026 Individuals",
+    "upload_date": "20261017",
+    "url": "https://www.youtube.com/watch?v=cySVmg13Nek",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      868.6,
+      872.84
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      877.64,
+      881.36
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 203,
+   "frames_with_masks": 71,
+   "screening": "live and replay: white loads blue across his shoulders from a low entry and drops him over (kata-guruma)"
+  },
+  {
+   "clip": "c22",
+   "code": "uchi-mata-sukashi",
+   "technique": "Uchi-mata-sukashi",
+   "group": "te-waza (hand techniques)",
+   "scorer_colour": "blue",
+   "author_id": "T05",
+   "judobase": {
+    "id_competition": "3160",
+    "competition": "Tokyo Grand Slam 2026",
+    "date": "2026/12/05",
+    "contest_code": "gs_jpn2026_0001_m_0081_0006",
+    "id_fight": "998150",
+    "id_event": "887712",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_jpn2026_0001_m_0081_0006",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3160&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -81 kg",
+    "round": "Round of 32",
+    "white": "FERREYRA Ivan (ARG)",
+    "blue": "VALKOV Hristo (BUL)",
+    "scorer": "VALKOV Hristo",
+    "score_type": "ippon",
+    "technique_tag": "Uchi-mata-sukashi",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "353.00",
+    "golden_score": true,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "cVdYEG_V6Vo",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇯🇵",
+    "event": "Tokyo Grand Slam 2026",
+    "upload_date": "20261211",
+    "url": "https://www.youtube.com/watch?v=cVdYEG_V6Vo",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      166.06,
+      168.78
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 68,
+   "frames_with_masks": 11,
+   "screening": "replay: white attacks uchi-mata, blue opens his leg so the attacking leg passes through empty space and throws white over (uchi-mata-sukashi by blue)"
+  },
+  {
+   "clip": "c23",
+   "code": "sode-tsurikomi-goshi",
+   "technique": "Sode-tsurikomi-goshi",
+   "group": "koshi-waza (hip techniques)",
+   "scorer_colour": "white",
+   "author_id": "L08",
+   "judobase": {
+    "id_competition": "3225",
+    "competition": "Ecole Mont-Olivet Lausanne Grand Slam 2026 - Switzerland",
+    "date": "2026/08/28",
+    "contest_code": "gs_sui2026_0001_m_0073_0027",
+    "id_fight": "961235",
+    "id_event": "817539",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_sui2026_0001_m_0073_0027",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3225&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -73 kg",
+    "round": "Round of 64",
+    "white": "KHALIDOV Said-Magomed (UKR)",
+    "blue": "BAKIRDINOV Nurmukhammed (KGZ)",
+    "scorer": "KHALIDOV Said-Magomed",
+    "score_type": "ippon",
+    "technique_tag": "Sode-tsurikomi-goshi",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "136.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "aF5ad5iq6I8",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇨🇭",
+    "event": "Ecole Mont-Olivet Lausanne Grand Slam 2026 - Switzerland",
+    "upload_date": "20260907",
+    "url": "https://www.youtube.com/watch?v=aF5ad5iq6I8",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      224.28,
+      227.6
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      237.56,
+      239.4
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 133,
+   "frames_with_masks": 83,
+   "screening": "replay (f105-f115): white lifts blue's sleeve high above head and turns in low, hip under blue (sode-tsurikomi-goshi), not a shoulder load"
+  },
+  {
+   "clip": "c24",
+   "code": "ashi-guruma",
+   "technique": "Ashi-guruma",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "white",
+   "author_id": "Z01",
+   "judobase": {
+    "id_competition": "3159",
+    "competition": "Zagreb Grand Prix 2026",
+    "date": "2026/11/13",
+    "contest_code": "gp_cro2026_0002_f_0057_0014",
+    "id_fight": "989468",
+    "id_event": "872330",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_cro2026_0002_f_0057_0014",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3159&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -57 kg",
+    "round": "Round of 32",
+    "white": "VAN DE MEEBERG Shannon (NED)",
+    "blue": "OYUNGEREL Oyunchimeg (UAE)",
+    "scorer": "VAN DE MEEBERG Shannon",
+    "score_type": "ippon",
+    "technique_tag": "Ashi-guruma",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "98.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "hN0rEMP73Dc",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇭🇷",
+    "event": "Zagreb Grand Prix 2026",
+    "upload_date": "20261124",
+    "url": "https://www.youtube.com/watch?v=hN0rEMP73Dc",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      22.84,
+      26.56
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      29.56,
+      32.12
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 161,
+   "frames_with_masks": 0,
+   "screening": "replay 2 (src 30.2-30.6): white's straight leg is extended across blue's knee height and blue rotates over the leg (ashi-guruma, not o-guruma's block at the thigh)"
+  },
+  {
+   "clip": "c25",
+   "code": "uchi-mata",
+   "technique": "Uchi-mata",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "blue",
+   "author_id": "A07",
+   "judobase": {
+    "id_competition": "3157",
+    "competition": "Abu Dhabi Grand Slam 2026",
+    "date": "2026/10/29",
+    "contest_code": "gs_uae2026_0001_m_0073_0060",
+    "id_fight": "979902",
+    "id_event": "860019",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_uae2026_0001_m_0073_0060",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3157&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -73 kg",
+    "round": "Quarter-Final",
+    "white": "CHIKHELIDZE Giorgi (GEO)",
+    "blue": "DOUKKALI Hassan (MAR)",
+    "scorer": "DOUKKALI Hassan",
+    "score_type": "ippon",
+    "technique_tag": "Uchi-mata",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "147.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "DOUKKALI throws in blue (back patch H. DOUKKALI MAR); scoreboard GEO vs MAR, MAR one waza-ari, clock 1:34 (= 146 s)",
+   "source": {
+    "video_id": "RXQdr5s1WO0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇦🇪",
+    "event": "Abu Dhabi Grand Slam 2026",
+    "upload_date": "20261105",
+    "url": "https://www.youtube.com/watch?v=RXQdr5s1WO0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      235.2,
+      238.4
+     ],
+     "manual_masks": []
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      248.6,
+      253.0
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 194,
+   "frames_with_masks": 0,
+   "screening": "slow-motion replay (src 250.60-251.08): blue, on his right leg, raises his left leg between white's legs from inside and lifts; white's legs split and he is turned over (uchi-mata)"
+  },
+  {
+   "clip": "c26",
+   "code": "ko-soto-gari",
+   "technique": "Ko-soto-gari",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "white",
+   "author_id": "P08",
+   "judobase": {
+    "id_competition": "3205",
+    "competition": "Lima Grand Prix 2026",
+    "date": "2026/08/14",
+    "contest_code": "gp_per2026_0001_m_p100_0017",
+    "id_fight": "959302",
+    "id_event": "812299",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_per2026_0001_m_p100_0017",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3205&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M +100 kg",
+    "round": "Round of 16",
+    "white": "BATCHAEV Denis (RUS)",
+    "blue": "SEDANO Jefferson (PER)",
+    "scorer": "BATCHAEV Denis",
+    "score_type": "ippon",
+    "technique_tag": "Ko-soto-gari",
+    "side_tags": [
+     "Left"
+    ],
+    "contest_time_s": "40.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "POwv-ddC_gE",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇵🇪",
+    "event": "Lima Grand Prix 2026",
+    "upload_date": "20260903",
+    "url": "https://www.youtube.com/watch?v=POwv-ddC_gE",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      227.0,
+      230.56
+     ],
+     "manual_masks": [
+      "static",
+      "keyed",
+      "tracked"
+     ]
+    },
+    {
+     "kind": "replay",
+     "src_sec": [
+      236.86,
+      239.78
+     ],
+     "manual_masks": [
+      "static"
+     ]
+    }
+   ],
+   "n_frames": 166,
+   "frames_with_masks": 118,
+   "screening": "replay 1 (src 237.6-238.0): white's foot reaps blue's heel from the outside while pulling him back; blue falls backward (ko-soto-gari)"
+  },
+  {
+   "clip": "c27",
+   "code": "o-soto-gari",
+   "technique": "O-soto-gari",
+   "group": "ashi-waza (foot and leg techniques)",
+   "scorer_colour": "white",
+   "author_id": "H03",
+   "judobase": {
+    "id_competition": "3155",
+    "competition": "Hungary Grand Slam 2026",
+    "date": "2026/09/11",
+    "contest_code": "gs_hun2026_0002_f_0057_0007",
+    "id_fight": "963910",
+    "id_event": "825017",
+    "url": "https://judobase.ijf.org/#/competition/contest/gs_hun2026_0002_f_0057_0007",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3155&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -57 kg",
+    "round": "Round of 32",
+    "white": "TOPRAK Acelya (GBR)",
+    "blue": "BAYATI Habiba (IRT)",
+    "scorer": "TOPRAK Acelya",
+    "score_type": "ippon",
+    "technique_tag": "O-soto-gari",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "53.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "9O9jJCZ_uvw",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇭🇺",
+    "event": "Hungary Grand Slam 2026",
+    "upload_date": "20260926",
+    "url": "https://www.youtube.com/watch?v=9O9jJCZ_uvw",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "live",
+     "src_sec": [
+      61.08,
+      63.6
+     ],
+     "manual_masks": [
+      "static",
+      "keyed"
+     ]
+    }
+   ],
+   "n_frames": 63,
+   "frames_with_masks": 60,
+   "screening": "live (src 62.1-62.5): white steps beside blue and reaps blue's near leg from outside and behind with her own leg; blue falls backward (o-soto-gari)"
+  },
+  {
+   "clip": "c28",
+   "code": "ura-nage",
+   "technique": "Ura-nage",
+   "group": "ma-sutemi-waza (rear sacrifice techniques)",
+   "scorer_colour": "blue",
+   "author_id": "D13",
+   "judobase": {
+    "id_competition": "3343",
+    "competition": "Dushanbe World Judo Masters 2026",
+    "date": "2026/12/18",
+    "contest_code": "masters_2026_0001_m_0100_0061",
+    "id_fight": "1007756",
+    "id_event": "892394",
+    "url": "https://judobase.ijf.org/#/competition/contest/masters_2026_0001_m_0100_0061",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3343&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "M -100 kg",
+    "round": "Repechage",
+    "white": "SARSENBAEV Ernazar (UZB)",
+    "blue": "KOTSOIEV Zelym (AZE)",
+    "scorer": "KOTSOIEV Zelym",
+    "score_type": "ippon",
+    "technique_tag": "Ura-nage",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "89.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "qZhkMSN1Hw0",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇹🇯",
+    "event": "Dushanbe World Judo Masters 2026",
+    "upload_date": "20261225",
+    "url": "https://www.youtube.com/watch?v=qZhkMSN1Hw0",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      399.44,
+      403.08
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 91,
+   "frames_with_masks": 0,
+   "screening": "replay: blue clasps white's body from the side/behind, lifts and falls backward throwing white over his shoulder (ura-nage)"
+  },
+  {
+   "clip": "c29",
+   "code": "soto-makikomi",
+   "technique": "Soto-makikomi",
+   "group": "yoko-sutemi-waza (side sacrifice techniques)",
+   "scorer_colour": "white",
+   "author_id": "Q12",
+   "judobase": {
+    "id_competition": "3204",
+    "competition": "Qingdao Grand Prix 2026",
+    "date": "2026/06/26",
+    "contest_code": "gp_chn2026_0002_f_0078_0039",
+    "id_fight": "949422",
+    "id_event": "791331",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_chn2026_0002_f_0078_0039",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3204&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -78 kg",
+    "round": "Round of 32",
+    "white": "REID Emma (GBR)",
+    "blue": "SONG Yanzi (CHN)",
+    "scorer": "REID Emma",
+    "score_type": "ippon",
+    "technique_tag": "Soto-makikomi",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "139.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "DWGYtHBKk8g",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇨🇳",
+    "event": "Qingdao Grand Prix 2026",
+    "upload_date": "20260717",
+    "url": "https://www.youtube.com/watch?v=DWGYtHBKk8g",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      357.64,
+      361.16
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 88,
+   "frames_with_masks": 0,
+   "screening": "replay: white turns in, wraps blue's arm under her own, and falls forward rolling blue over with her body weight, no sweeping leg (soto-makikomi)"
+  },
+  {
+   "clip": "c30",
+   "code": "kata-guruma",
+   "technique": "Kata-guruma",
+   "group": "te-waza (hand techniques)",
+   "scorer_colour": "blue",
+   "author_id": "P05",
+   "judobase": {
+    "id_competition": "3205",
+    "competition": "Lima Grand Prix 2026",
+    "date": "2026/08/14",
+    "contest_code": "gp_per2026_0002_f_0057_0035",
+    "id_fight": "958889",
+    "id_event": "811842",
+    "url": "https://judobase.ijf.org/#/competition/contest/gp_per2026_0002_f_0057_0035",
+    "api": "https://data.ijf.org/api/get_json?params[action]=contest.find&params[id_competition]=3205&params[id_weight]=0&params[order_by]=cnum&params[limit]=0&params[part]=info,score_list,events",
+    "category": "W -57 kg",
+    "round": "Final",
+    "white": "RODRIGUEZ SALVADOR Adriana (ESP)",
+    "blue": "SALONEN Pihla (FIN)",
+    "scorer": "SALONEN Pihla",
+    "score_type": "ippon",
+    "technique_tag": "Kata-guruma",
+    "side_tags": [
+     "Right"
+    ],
+    "contest_time_s": "114.00",
+    "golden_score": false,
+    "official": true,
+    "cancel_tags": []
+   },
+   "resolution": "single throw score of this scorer in the segment",
+   "source": {
+    "video_id": "POwv-ddC_gE",
+    "channel": "International Judo Federation",
+    "channel_id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
+    "title": "TOP IPPONS 🇵🇪",
+    "event": "Lima Grand Prix 2026",
+    "upload_date": "20260903",
+    "url": "https://www.youtube.com/watch?v=POwv-ddC_gE",
+    "source_height": 1080,
+    "fps": 25
+   },
+   "shots": [
+    {
+     "kind": "replay",
+     "src_sec": [
+      147.22,
+      150.78
+     ],
+     "manual_masks": []
+    }
+   ],
+   "n_frames": 89,
+   "frames_with_masks": 0,
+   "screening": "replay close-up: blue drops in, takes white across her shoulders with an arm between the legs and throws (kata-guruma)"
+  }
+ ]
+}

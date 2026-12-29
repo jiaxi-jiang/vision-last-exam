@@ -1,0 +1,888 @@
+{
+ "every": 2,
+ "n_hits": 63,
+ "hits": [
+  {
+   "clip": "c04",
+   "frame": 56,
+   "word": "GRE",
+   "kind": "code",
+   "box": [
+    878,
+    171,
+    357,
+    145
+   ],
+   "conf": 96.7,
+   "scale": 1.0
+  },
+  {
+   "clip": "c04",
+   "frame": 58,
+   "word": "GRE",
+   "kind": "code",
+   "box": [
+    873,
+    159,
+    356,
+    144
+   ],
+   "conf": 96.7,
+   "scale": 1.5
+  },
+  {
+   "clip": "c04",
+   "frame": 82,
+   "word": "GRE",
+   "kind": "code",
+   "box": [
+    822,
+    96,
+    356,
+    146
+   ],
+   "conf": 96.6,
+   "scale": 1.0
+  },
+  {
+   "clip": "c04",
+   "frame": 82,
+   "word": "GRE",
+   "kind": "code",
+   "box": [
+    822,
+    96,
+    355,
+    146
+   ],
+   "conf": 96.7,
+   "scale": 1.5
+  },
+  {
+   "clip": "c05",
+   "frame": 48,
+   "word": "(GRE",
+   "kind": "code",
+   "box": [
+    1090,
+    366,
+    188,
+    114
+   ],
+   "conf": 62.9,
+   "scale": 1.5
+  },
+  {
+   "clip": "c06",
+   "frame": 96,
+   "word": "Kone",
+   "kind": "name",
+   "box": [
+    350,
+    160,
+    89,
+    21
+   ],
+   "conf": 32.6,
+   "scale": 1.5
+  },
+  {
+   "clip": "c09",
+   "frame": 14,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    718,
+    151,
+    49,
+    21
+   ],
+   "conf": 67.6,
+   "scale": 1.0
+  },
+  {
+   "clip": "c09",
+   "frame": 14,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    718,
+    151,
+    49,
+    20
+   ],
+   "conf": 61.7,
+   "scale": 1.5
+  },
+  {
+   "clip": "c09",
+   "frame": 16,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    693,
+    164,
+    52,
+    26
+   ],
+   "conf": 67.0,
+   "scale": 1.0
+  },
+  {
+   "clip": "c09",
+   "frame": 18,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    679,
+    168,
+    52,
+    26
+   ],
+   "conf": 94.3,
+   "scale": 1.0
+  },
+  {
+   "clip": "c09",
+   "frame": 18,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    678,
+    168,
+    52,
+    25
+   ],
+   "conf": 85.8,
+   "scale": 1.5
+  },
+  {
+   "clip": "c09",
+   "frame": 20,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    675,
+    167,
+    53,
+    21
+   ],
+   "conf": 95.9,
+   "scale": 1.5
+  },
+  {
+   "clip": "c09",
+   "frame": 22,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    677,
+    164,
+    53,
+    19
+   ],
+   "conf": 96.6,
+   "scale": 1.0
+  },
+  {
+   "clip": "c09",
+   "frame": 22,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    676,
+    164,
+    54,
+    18
+   ],
+   "conf": 96.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c09",
+   "frame": 24,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    680,
+    165,
+    53,
+    18
+   ],
+   "conf": 95.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c09",
+   "frame": 26,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    683,
+    167,
+    53,
+    19
+   ],
+   "conf": 96.1,
+   "scale": 1.0
+  },
+  {
+   "clip": "c09",
+   "frame": 26,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    682,
+    167,
+    53,
+    18
+   ],
+   "conf": 96.5,
+   "scale": 1.5
+  },
+  {
+   "clip": "c09",
+   "frame": 36,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    634,
+    176,
+    53,
+    20
+   ],
+   "conf": 87.4,
+   "scale": 1.5
+  },
+  {
+   "clip": "c09",
+   "frame": 46,
+   "word": "ROU",
+   "kind": "code",
+   "box": [
+    595,
+    210,
+    51,
+    20
+   ],
+   "conf": 65.9,
+   "scale": 1.5
+  },
+  {
+   "clip": "c13",
+   "frame": 92,
+   "word": "HUN",
+   "kind": "code",
+   "box": [
+    584,
+    374,
+    24,
+    9
+   ],
+   "conf": 95.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c14",
+   "frame": 28,
+   "word": "KOS",
+   "kind": "code",
+   "box": [
+    1061,
+    175,
+    48,
+    22
+   ],
+   "conf": 46.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 60,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    44,
+    129,
+    204,
+    121
+   ],
+   "conf": 92.6,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 60,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    44,
+    129,
+    204,
+    120
+   ],
+   "conf": 92.8,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 62,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    44,
+    130,
+    204,
+    121
+   ],
+   "conf": 92.7,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 62,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    44,
+    130,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 64,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    44,
+    133,
+    204,
+    120
+   ],
+   "conf": 93.2,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 64,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    43,
+    132,
+    204,
+    120
+   ],
+   "conf": 93.0,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 66,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    43,
+    134,
+    204,
+    121
+   ],
+   "conf": 92.6,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 66,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    43,
+    134,
+    204,
+    120
+   ],
+   "conf": 92.9,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 68,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    43,
+    136,
+    204,
+    120
+   ],
+   "conf": 91.3,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 68,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    43,
+    136,
+    204,
+    120
+   ],
+   "conf": 92.2,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 70,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    43,
+    137,
+    204,
+    121
+   ],
+   "conf": 92.9,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 70,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    42,
+    137,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 72,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    43,
+    138,
+    204,
+    121
+   ],
+   "conf": 92.8,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 72,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    42,
+    138,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 74,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    43,
+    139,
+    204,
+    120
+   ],
+   "conf": 92.9,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 74,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    42,
+    138,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 76,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    42,
+    139,
+    205,
+    121
+   ],
+   "conf": 93.1,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 76,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    42,
+    138,
+    204,
+    120
+   ],
+   "conf": 93.0,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 78,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    42,
+    140,
+    205,
+    120
+   ],
+   "conf": 93.2,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 78,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    42,
+    139,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 80,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    41,
+    140,
+    204,
+    120
+   ],
+   "conf": 93.2,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 80,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    40,
+    140,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 82,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    40,
+    141,
+    204,
+    120
+   ],
+   "conf": 93.2,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 82,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    40,
+    140,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 84,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    37,
+    140,
+    204,
+    120
+   ],
+   "conf": 38.2,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 86,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    34,
+    139,
+    204,
+    121
+   ],
+   "conf": 93.0,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 86,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    34,
+    138,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 88,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    30,
+    138,
+    204,
+    121
+   ],
+   "conf": 93.0,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 88,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    30,
+    138,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 90,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    26,
+    139,
+    204,
+    120
+   ],
+   "conf": 93.2,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 90,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    25,
+    138,
+    204,
+    120
+   ],
+   "conf": 92.9,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 92,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    22,
+    140,
+    204,
+    120
+   ],
+   "conf": 93.1,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 92,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    22,
+    140,
+    204,
+    120
+   ],
+   "conf": 92.7,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 94,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    14,
+    140,
+    205,
+    121
+   ],
+   "conf": 93.2,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 94,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    14,
+    140,
+    204,
+    120
+   ],
+   "conf": 92.9,
+   "scale": 1.5
+  },
+  {
+   "clip": "c19",
+   "frame": 96,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    2,
+    140,
+    205,
+    120
+   ],
+   "conf": 92.9,
+   "scale": 1.0
+  },
+  {
+   "clip": "c19",
+   "frame": 96,
+   "word": "AZE",
+   "kind": "code",
+   "box": [
+    2,
+    140,
+    204,
+    120
+   ],
+   "conf": 93.0,
+   "scale": 1.5
+  },
+  {
+   "clip": "c20",
+   "frame": 48,
+   "word": "PER",
+   "kind": "code",
+   "box": [
+    676,
+    232,
+    42,
+    22
+   ],
+   "conf": 80.1,
+   "scale": 1.5
+  },
+  {
+   "clip": "c20",
+   "frame": 50,
+   "word": "PER",
+   "kind": "code",
+   "box": [
+    654,
+    208,
+    46,
+    49
+   ],
+   "conf": 89.2,
+   "scale": 1.5
+  },
+  {
+   "clip": "c24",
+   "frame": 10,
+   "word": "CRO",
+   "kind": "code",
+   "box": [
+    370,
+    168,
+    71,
+    48
+   ],
+   "conf": 85.7,
+   "scale": 1.5
+  },
+  {
+   "clip": "c24",
+   "frame": 68,
+   "word": "emma",
+   "kind": "name",
+   "box": [
+    552,
+    292,
+    728,
+    27
+   ],
+   "conf": 31.6,
+   "scale": 1.0
+  },
+  {
+   "clip": "c28",
+   "frame": 8,
+   "word": "omar",
+   "kind": "name",
+   "box": [
+    1187,
+    481,
+    93,
+    41
+   ],
+   "conf": 43.6,
+   "scale": 1.0
+  }
+ ]
+}
