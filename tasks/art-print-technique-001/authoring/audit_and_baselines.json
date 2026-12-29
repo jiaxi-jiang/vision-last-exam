@@ -1,0 +1,761 @@
+{
+ "n_queries": 38,
+ "n_refs": 60,
+ "class_counts": {
+  "engraving": 6,
+  "stipple": 4,
+  "wood_engraving": 4,
+  "woodcut": 5,
+  "etching": 6,
+  "mezzotint": 4,
+  "lithograph": 5,
+  "drypoint": 4
+ },
+ "random_guess": {
+  "expected_correct": 4.75,
+  "p_all_correct": 4.81482486096809e-35
+ },
+ "majority_class": {
+  "label": "engraving",
+  "correct": 6,
+  "all_correct": false
+ },
+ "reference_only_baselines": {
+  "tone(mean,std)|1nn": {
+   "correct": 9,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone(mean,std)|centroid": {
+   "correct": 10,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone(mean,std)|logreg": {
+   "correct": 13,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone(mean,std)|linsvm": {
+   "correct": 13,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone_hist|1nn": {
+   "correct": 10,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone_hist|centroid": {
+   "correct": 7,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone_hist|logreg": {
+   "correct": 13,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone_hist|linsvm": {
+   "correct": 10,
+   "of": 38,
+   "all_correct": false
+  },
+  "gradient|1nn": {
+   "correct": 12,
+   "of": 38,
+   "all_correct": false
+  },
+  "gradient|centroid": {
+   "correct": 12,
+   "of": 38,
+   "all_correct": false
+  },
+  "gradient|logreg": {
+   "correct": 12,
+   "of": 38,
+   "all_correct": false
+  },
+  "gradient|linsvm": {
+   "correct": 13,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone_hist+gradient|1nn": {
+   "correct": 12,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone_hist+gradient|centroid": {
+   "correct": 9,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone_hist+gradient|logreg": {
+   "correct": 14,
+   "of": 38,
+   "all_correct": false
+  },
+  "tone_hist+gradient|linsvm": {
+   "correct": 12,
+   "of": 38,
+   "all_correct": false
+  },
+  "radial_fft|1nn": {
+   "correct": 10,
+   "of": 38,
+   "all_correct": false
+  },
+  "radial_fft|centroid": {
+   "correct": 10,
+   "of": 38,
+   "all_correct": false
+  },
+  "radial_fft|logreg": {
+   "correct": 11,
+   "of": 38,
+   "all_correct": false
+  },
+  "radial_fft|linsvm": {
+   "correct": 13,
+   "of": 38,
+   "all_correct": false
+  },
+  "lbp|1nn": {
+   "correct": 13,
+   "of": 38,
+   "all_correct": false
+  },
+  "lbp|centroid": {
+   "correct": 14,
+   "of": 38,
+   "all_correct": false
+  },
+  "lbp|logreg": {
+   "correct": 12,
+   "of": 38,
+   "all_correct": false
+  },
+  "lbp|linsvm": {
+   "correct": 14,
+   "of": 38,
+   "all_correct": false
+  },
+  "dark+linedens|1nn": {
+   "correct": 10,
+   "of": 38,
+   "all_correct": false
+  },
+  "dark+linedens|centroid": {
+   "correct": 14,
+   "of": 38,
+   "all_correct": false
+  },
+  "dark+linedens|logreg": {
+   "correct": 14,
+   "of": 38,
+   "all_correct": false
+  },
+  "dark+linedens|linsvm": {
+   "correct": 9,
+   "of": 38,
+   "all_correct": false
+  },
+  "all|1nn": {
+   "correct": 15,
+   "of": 38,
+   "all_correct": false
+  },
+  "all|centroid": {
+   "correct": 13,
+   "of": 38,
+   "all_correct": false
+  },
+  "all|logreg": {
+   "correct": 15,
+   "of": 38,
+   "all_correct": false
+  },
+  "all|linsvm": {
+   "correct": 15,
+   "of": 38,
+   "all_correct": false
+  }
+ },
+ "best_reference_only": {
+  "name": "all|1nn",
+  "correct": 15,
+  "of": 38,
+  "per_item": {
+   "q01": {
+    "gt": "engraving",
+    "pred": "drypoint"
+   },
+   "q02": {
+    "gt": "stipple",
+    "pred": "stipple"
+   },
+   "q03": {
+    "gt": "wood_engraving",
+    "pred": "etching"
+   },
+   "q04": {
+    "gt": "woodcut",
+    "pred": "etching"
+   },
+   "q05": {
+    "gt": "engraving",
+    "pred": "lithograph"
+   },
+   "q06": {
+    "gt": "etching",
+    "pred": "etching"
+   },
+   "q07": {
+    "gt": "engraving",
+    "pred": "etching"
+   },
+   "q08": {
+    "gt": "stipple",
+    "pred": "engraving"
+   },
+   "q09": {
+    "gt": "stipple",
+    "pred": "lithograph"
+   },
+   "q10": {
+    "gt": "mezzotint",
+    "pred": "mezzotint"
+   },
+   "q11": {
+    "gt": "etching",
+    "pred": "woodcut"
+   },
+   "q12": {
+    "gt": "etching",
+    "pred": "etching"
+   },
+   "q13": {
+    "gt": "woodcut",
+    "pred": "woodcut"
+   },
+   "q14": {
+    "gt": "lithograph",
+    "pred": "lithograph"
+   },
+   "q15": {
+    "gt": "lithograph",
+    "pred": "engraving"
+   },
+   "q16": {
+    "gt": "wood_engraving",
+    "pred": "wood_engraving"
+   },
+   "q17": {
+    "gt": "mezzotint",
+    "pred": "mezzotint"
+   },
+   "q18": {
+    "gt": "etching",
+    "pred": "engraving"
+   },
+   "q19": {
+    "gt": "drypoint",
+    "pred": "engraving"
+   },
+   "q20": {
+    "gt": "woodcut",
+    "pred": "etching"
+   },
+   "q21": {
+    "gt": "stipple",
+    "pred": "stipple"
+   },
+   "q22": {
+    "gt": "wood_engraving",
+    "pred": "lithograph"
+   },
+   "q23": {
+    "gt": "wood_engraving",
+    "pred": "woodcut"
+   },
+   "q24": {
+    "gt": "lithograph",
+    "pred": "engraving"
+   },
+   "q25": {
+    "gt": "engraving",
+    "pred": "etching"
+   },
+   "q26": {
+    "gt": "mezzotint",
+    "pred": "mezzotint"
+   },
+   "q27": {
+    "gt": "woodcut",
+    "pred": "etching"
+   },
+   "q28": {
+    "gt": "lithograph",
+    "pred": "etching"
+   },
+   "q29": {
+    "gt": "engraving",
+    "pred": "etching"
+   },
+   "q30": {
+    "gt": "drypoint",
+    "pred": "drypoint"
+   },
+   "q31": {
+    "gt": "lithograph",
+    "pred": "lithograph"
+   },
+   "q32": {
+    "gt": "engraving",
+    "pred": "woodcut"
+   },
+   "q33": {
+    "gt": "etching",
+    "pred": "etching"
+   },
+   "q34": {
+    "gt": "drypoint",
+    "pred": "drypoint"
+   },
+   "q35": {
+    "gt": "woodcut",
+    "pred": "engraving"
+   },
+   "q36": {
+    "gt": "etching",
+    "pred": "engraving"
+   },
+   "q37": {
+    "gt": "mezzotint",
+    "pred": "engraving"
+   },
+   "q38": {
+    "gt": "drypoint",
+    "pred": "drypoint"
+   }
+  },
+  "confusions": [
+   [
+    "woodcut->etching",
+    3
+   ],
+   [
+    "engraving->etching",
+    3
+   ],
+   [
+    "lithograph->engraving",
+    2
+   ],
+   [
+    "etching->engraving",
+    2
+   ],
+   [
+    "engraving->drypoint",
+    1
+   ],
+   [
+    "wood_engraving->etching",
+    1
+   ],
+   [
+    "engraving->lithograph",
+    1
+   ],
+   [
+    "stipple->engraving",
+    1
+   ],
+   [
+    "stipple->lithograph",
+    1
+   ],
+   [
+    "etching->woodcut",
+    1
+   ],
+   [
+    "drypoint->engraving",
+    1
+   ],
+   [
+    "wood_engraving->lithograph",
+    1
+   ],
+   [
+    "wood_engraving->woodcut",
+    1
+   ],
+   [
+    "lithograph->etching",
+    1
+   ],
+   [
+    "engraving->woodcut",
+    1
+   ],
+   [
+    "woodcut->engraving",
+    1
+   ],
+   [
+    "mezzotint->engraving",
+    1
+   ]
+  ]
+ },
+ "pooled_lopo_class_accuracy": {
+  "tone(mean,std)": {
+   "logreg": 0.224,
+   "1nn": 0.306
+  },
+  "tone_hist": {
+   "logreg": 0.337,
+   "1nn": 0.429
+  },
+  "gradient": {
+   "logreg": 0.408,
+   "1nn": 0.388
+  },
+  "tone_hist+gradient": {
+   "logreg": 0.408,
+   "1nn": 0.48
+  },
+  "radial_fft": {
+   "logreg": 0.408,
+   "1nn": 0.327
+  },
+  "lbp": {
+   "logreg": 0.561,
+   "1nn": 0.459
+  },
+  "dark+linedens": {
+   "logreg": 0.245,
+   "1nn": 0.306
+  },
+  "all": {
+   "logreg": 0.633,
+   "1nn": 0.602
+  }
+ },
+ "pooled_lopo_class_chance": 0.143,
+ "pooled_lopo_museum_accuracy": {
+  "tone(mean,std)": 0.602,
+  "tone_hist": 0.653,
+  "gradient": 0.571,
+  "tone_hist+gradient": 0.582,
+  "radial_fft": 0.735,
+  "lbp": 0.806,
+  "dark+linedens": 0.633,
+  "all": 0.765
+ },
+ "museum_majority_rate": 0.633,
+ "per_class_trivial_stats_mean_sd": {
+  "engraving": {
+   "mean_tone": [
+    138.288,
+    12.852
+   ],
+   "tone_std": [
+    66.678,
+    8.015
+   ],
+   "dark_fraction": [
+    0.427,
+    0.078
+   ],
+   "skeleton_density": [
+    0.096,
+    0.021
+   ],
+   "gradient_mean": [
+    180.506,
+    26.784
+   ]
+  },
+  "etching": {
+   "mean_tone": [
+    128.389,
+    15.028
+   ],
+   "tone_std": [
+    69.32,
+    4.517
+   ],
+   "dark_fraction": [
+    0.479,
+    0.088
+   ],
+   "skeleton_density": [
+    0.095,
+    0.014
+   ],
+   "gradient_mean": [
+    183.987,
+    18.296
+   ]
+  },
+  "drypoint": {
+   "mean_tone": [
+    140.976,
+    27.247
+   ],
+   "tone_std": [
+    55.621,
+    7.069
+   ],
+   "dark_fraction": [
+    0.411,
+    0.162
+   ],
+   "skeleton_density": [
+    0.092,
+    0.035
+   ],
+   "gradient_mean": [
+    128.693,
+    32.66
+   ]
+  },
+  "lithograph": {
+   "mean_tone": [
+    133.884,
+    20.635
+   ],
+   "tone_std": [
+    68.022,
+    4.463
+   ],
+   "dark_fraction": [
+    0.466,
+    0.112
+   ],
+   "skeleton_density": [
+    0.112,
+    0.029
+   ],
+   "gradient_mean": [
+    203.066,
+    42.921
+   ]
+  },
+  "mezzotint": {
+   "mean_tone": [
+    133.57,
+    13.763
+   ],
+   "tone_std": [
+    54.698,
+    3.218
+   ],
+   "dark_fraction": [
+    0.472,
+    0.083
+   ],
+   "skeleton_density": [
+    0.191,
+    0.032
+   ],
+   "gradient_mean": [
+    222.462,
+    31.827
+   ]
+  },
+  "stipple": {
+   "mean_tone": [
+    137.839,
+    30.232
+   ],
+   "tone_std": [
+    59.248,
+    4.98
+   ],
+   "dark_fraction": [
+    0.451,
+    0.16
+   ],
+   "skeleton_density": [
+    0.105,
+    0.039
+   ],
+   "gradient_mean": [
+    204.633,
+    33.947
+   ]
+  },
+  "woodcut": {
+   "mean_tone": [
+    120.68,
+    11.764
+   ],
+   "tone_std": [
+    75.67,
+    6.772
+   ],
+   "dark_fraction": [
+    0.525,
+    0.074
+   ],
+   "skeleton_density": [
+    0.069,
+    0.03
+   ],
+   "gradient_mean": [
+    163.906,
+    49.024
+   ]
+  },
+  "wood_engraving": {
+   "mean_tone": [
+    98.613,
+    19.571
+   ],
+   "tone_std": [
+    61.127,
+    7.024
+   ],
+   "dark_fraction": [
+    0.639,
+    0.105
+   ],
+   "skeleton_density": [
+    0.104,
+    0.028
+   ],
+   "gradient_mean": [
+    161.214,
+    41.612
+   ]
+  }
+ },
+ "query_museum_by_class": {
+  "drypoint": {
+   "NGA": 4
+  },
+  "engraving": {
+   "NGA": 6
+  },
+  "etching": {
+   "CMA": 6
+  },
+  "lithograph": {
+   "CMA": 5
+  },
+  "mezzotint": {
+   "NGA": 4
+  },
+  "stipple": {
+   "NGA": 4
+  },
+  "wood_engraving": {
+   "NGA": 2,
+   "CMA": 2
+  },
+  "woodcut": {
+   "CMA": 2,
+   "NGA": 3
+  }
+ },
+ "reference_museum_by_class": {
+  "drypoint": {
+   "CMA": 6,
+   "NGA": 2
+  },
+  "engraving": {
+   "CMA": 8
+  },
+  "etching": {
+   "NGA": 8
+  },
+  "lithograph": {
+   "NGA": 8
+  },
+  "mezzotint": {
+   "NGA": 8
+  },
+  "stipple": {
+   "NGA": 6
+  },
+  "wood_engraving": {
+   "CMA": 7
+  },
+  "woodcut": {
+   "NGA": 7
+  }
+ },
+ "museum_audit": {
+  "within_class_museum_lopo_lbp": {
+   "drypoint": {
+    "acc": 0.167,
+    "n": 12,
+    "majority": 0.5
+   },
+   "engraving": {
+    "acc": 0.857,
+    "n": 14,
+    "majority": 0.571
+   },
+   "etching": {
+    "acc": 0.429,
+    "n": 14,
+    "majority": 0.571
+   },
+   "lithograph": {
+    "acc": 0.692,
+    "n": 13,
+    "majority": 0.615
+   },
+   "wood_engraving": {
+    "acc": 0.909,
+    "n": 11,
+    "majority": 0.818
+   },
+   "woodcut": {
+    "acc": 0.75,
+    "n": 12,
+    "majority": 0.833
+   }
+  },
+  "within_class_museum_lopo_all": {
+   "drypoint": {
+    "acc": 0.333,
+    "n": 12,
+    "majority": 0.5
+   },
+   "engraving": {
+    "acc": 0.429,
+    "n": 14,
+    "majority": 0.571
+   },
+   "etching": {
+    "acc": 0.286,
+    "n": 14,
+    "majority": 0.571
+   },
+   "lithograph": {
+    "acc": 0.846,
+    "n": 13,
+    "majority": 0.615
+   },
+   "wood_engraving": {
+    "acc": 0.909,
+    "n": 11,
+    "majority": 0.818
+   },
+   "woodcut": {
+    "acc": 0.75,
+    "n": 12,
+    "majority": 0.833
+   }
+  },
+  "same_museum_reference_logreg_correct": 7,
+  "n_queries": 38
+ }
+}

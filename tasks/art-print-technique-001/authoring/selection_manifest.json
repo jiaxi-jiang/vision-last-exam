@@ -1,0 +1,2985 @@
+{
+ "seed": 20261229,
+ "common_scale_um_per_px": 35.0,
+ "crop_px": 512,
+ "items": [
+  {
+   "file": "references/engraving/engraving_1.png",
+   "cls": "engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1944.20",
+   "object_id": 123630,
+   "url": "https://clevelandart.org/art/1944.20",
+   "artist": "Giorgio Ghisi (Italian, 1520–1582); Teodoro Ghisi (Italian, 1536–1601)",
+   "title": "Angelica and Medoro",
+   "date_display": "c. 1570",
+   "begin_year": 1565,
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "Sheet: 29.6 x 20.9 cm (11 5/8 x 8 1/4 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1944.20/1944.20_full.tif",
+   "image_px": [
+    8324,
+    11563
+   ],
+   "um_per_px_native": 26.7,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.000 (log ratio); 26.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    2543.4,
+    1400.2
+   ],
+   "native_window_px": 674,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/engraving/engraving_2.png",
+   "cls": "engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1944.20",
+   "object_id": 123630,
+   "url": "https://clevelandart.org/art/1944.20",
+   "artist": "Giorgio Ghisi (Italian, 1520–1582); Teodoro Ghisi (Italian, 1536–1601)",
+   "title": "Angelica and Medoro",
+   "date_display": "c. 1570",
+   "begin_year": 1565,
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "Sheet: 29.6 x 20.9 cm (11 5/8 x 8 1/4 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1944.20/1944.20_full.tif",
+   "image_px": [
+    8324,
+    11563
+   ],
+   "um_per_px_native": 26.7,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.000 (log ratio); 26.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1528.6,
+    8079.9
+   ],
+   "native_window_px": 674,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/engraving/engraving_3.png",
+   "cls": "engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2024.145.9",
+   "object_id": 681932,
+   "url": "https://clevelandart.org/art/2024.145.9",
+   "artist": "Jacob de Gheyn II (Netherlandish, 1565–1629); Karel I van Mander (Netherlandish, 1548–1606)",
+   "title": "Plate 11: Joseph",
+   "date_display": "c. 1589",
+   "begin_year": 1584,
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "Platemark: 16 x 11 cm (6 5/16 x 4 5/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2024.145.9/2024.145.9_full.tif",
+   "image_px": [
+    6166,
+    8569
+   ],
+   "um_per_px_native": 21.2,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 21.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    2721.4,
+    4129.7
+   ],
+   "native_window_px": 848,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/engraving/engraving_4.png",
+   "cls": "engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2024.145.9",
+   "object_id": 681932,
+   "url": "https://clevelandart.org/art/2024.145.9",
+   "artist": "Jacob de Gheyn II (Netherlandish, 1565–1629); Karel I van Mander (Netherlandish, 1548–1606)",
+   "title": "Plate 11: Joseph",
+   "date_display": "c. 1589",
+   "begin_year": 1584,
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "Platemark: 16 x 11 cm (6 5/16 x 4 5/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2024.145.9/2024.145.9_full.tif",
+   "image_px": [
+    6166,
+    8569
+   ],
+   "um_per_px_native": 21.2,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 21.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5233.5,
+    1893.6
+   ],
+   "native_window_px": 848,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/engraving/engraving_5.png",
+   "cls": "engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1952.79",
+   "object_id": 130301,
+   "url": "https://clevelandart.org/art/1952.79",
+   "artist": "Israhel van Meckenem (German, c. 1440–1503)",
+   "title": "The Dance at the Court of Herod",
+   "date_display": "c. 1500",
+   "begin_year": 1495,
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "Image: 21.5 x 31.5 cm (8 7/16 x 12 3/8 in.); Sheet: 21.5 x 31.5 cm (8 7/16 x 12 3/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1952.79/1952.79_full.tif",
+   "image_px": [
+    13071,
+    8986
+   ],
+   "um_per_px_native": 24.0,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 24.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4647.5,
+    6622.6
+   ],
+   "native_window_px": 749,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1943.3.138",
+     "title": "The Dance at the Court of Herod",
+     "medium": "engraving",
+     "url": "https://www.nga.gov/collection/art-object-page.3350.html"
+    }
+   ]
+  },
+  {
+   "file": "references/engraving/engraving_6.png",
+   "cls": "engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1952.79",
+   "object_id": 130301,
+   "url": "https://clevelandart.org/art/1952.79",
+   "artist": "Israhel van Meckenem (German, c. 1440–1503)",
+   "title": "The Dance at the Court of Herod",
+   "date_display": "c. 1500",
+   "begin_year": 1495,
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "Image: 21.5 x 31.5 cm (8 7/16 x 12 3/8 in.); Sheet: 21.5 x 31.5 cm (8 7/16 x 12 3/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1952.79/1952.79_full.tif",
+   "image_px": [
+    13071,
+    8986
+   ],
+   "um_per_px_native": 24.0,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 24.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5272.0,
+    1859.0
+   ],
+   "native_window_px": 749,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1943.3.138",
+     "title": "The Dance at the Court of Herod",
+     "medium": "engraving",
+     "url": "https://www.nga.gov/collection/art-object-page.3350.html"
+    }
+   ]
+  },
+  {
+   "file": "references/engraving/engraving_7.png",
+   "cls": "engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2001.212",
+   "object_id": 161995,
+   "url": "https://clevelandart.org/art/2001.212",
+   "artist": "Stephen Gooden (British, 1892–1955)",
+   "title": "Two Satyrs",
+   "date_display": "1937",
+   "begin_year": 1937,
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "Sheet: 30 x 25.7 cm (11 13/16 x 10 1/8 in.); Platemark: 15.7 cm (6 3/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2001.212/2001.212_full.tif",
+   "image_px": [
+    10319,
+    12058
+   ],
+   "um_per_px_native": 24.9,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 24.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    7625.3,
+    5668.7
+   ],
+   "native_window_px": 722,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/engraving/engraving_8.png",
+   "cls": "engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2001.212",
+   "object_id": 161995,
+   "url": "https://clevelandart.org/art/2001.212",
+   "artist": "Stephen Gooden (British, 1892–1955)",
+   "title": "Two Satyrs",
+   "date_display": "1937",
+   "begin_year": 1937,
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "Sheet: 30 x 25.7 cm (11 13/16 x 10 1/8 in.); Platemark: 15.7 cm (6 3/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2001.212/2001.212_full.tif",
+   "image_px": [
+    10319,
+    12058
+   ],
+   "um_per_px_native": 24.9,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 24.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4100.8,
+    5427.5
+   ],
+   "native_window_px": 722,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/etching/etching_1.png",
+   "cls": "etching",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2020.149.33",
+   "object_id": "222673",
+   "url": "https://www.nga.gov/collection/art-object-page.222673.html",
+   "artist": "Johann Heinrich Roos",
+   "title": "Flock of Sheep Resting",
+   "date_display": "1668/1670",
+   "begin_year": "1668",
+   "medium_catalogued": "etching on laid paper",
+   "dimensions_catalogued": "plate: 19.5 × 20.8 cm (7 11/16 × 8 3/16 in.)\r | sheet: 20.6 × 17 cm (8 1/8 × 6 11/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/07b709f8-2964-4799-8e24-83538c50ff66",
+   "image_px": [
+    7016,
+    8363
+   ],
+   "um_per_px_native": 24.9,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.013 (log ratio); 24.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3887.7,
+    6688.5
+   ],
+   "native_window_px": 722,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/etching/etching_2.png",
+   "cls": "etching",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2020.149.33",
+   "object_id": "222673",
+   "url": "https://www.nga.gov/collection/art-object-page.222673.html",
+   "artist": "Johann Heinrich Roos",
+   "title": "Flock of Sheep Resting",
+   "date_display": "1668/1670",
+   "begin_year": "1668",
+   "medium_catalogued": "etching on laid paper",
+   "dimensions_catalogued": "plate: 19.5 × 20.8 cm (7 11/16 × 8 3/16 in.)\r | sheet: 20.6 × 17 cm (8 1/8 × 6 11/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/07b709f8-2964-4799-8e24-83538c50ff66",
+   "image_px": [
+    7016,
+    8363
+   ],
+   "um_per_px_native": 24.9,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.013 (log ratio); 24.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1637.3,
+    4319.7
+   ],
+   "native_window_px": 722,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/etching/etching_3.png",
+   "cls": "etching",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2018.169.1",
+   "object_id": "216813",
+   "url": "https://www.nga.gov/collection/art-object-page.216813.html",
+   "artist": "Heinrich Carl Reinhold",
+   "title": "A Shepherd Sleeping while His Dog Guards His Flock",
+   "date_display": "c. 1815-1817",
+   "begin_year": "1810",
+   "medium_catalogued": "etching on wove paper",
+   "dimensions_catalogued": "image: 10.48 × 16.99 cm (4 1/8 × 6 11/16 in.)\r | plate: 12.38 × 19.05 cm (4 7/8 × 7 1/2 in.)\r | sheet: 13.97 × 20.32 cm (5 1/2 × 8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/3d9d67d4-b8eb-4cc8-808b-91047b818a32",
+   "image_px": [
+    8593,
+    5596
+   ],
+   "um_per_px_native": 22.7,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 22.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4690.3,
+    3659.2
+   ],
+   "native_window_px": 792,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/etching/etching_4.png",
+   "cls": "etching",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2018.169.1",
+   "object_id": "216813",
+   "url": "https://www.nga.gov/collection/art-object-page.216813.html",
+   "artist": "Heinrich Carl Reinhold",
+   "title": "A Shepherd Sleeping while His Dog Guards His Flock",
+   "date_display": "c. 1815-1817",
+   "begin_year": "1810",
+   "medium_catalogued": "etching on wove paper",
+   "dimensions_catalogued": "image: 10.48 × 16.99 cm (4 1/8 × 6 11/16 in.)\r | plate: 12.38 × 19.05 cm (4 7/8 × 7 1/2 in.)\r | sheet: 13.97 × 20.32 cm (5 1/2 × 8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/3d9d67d4-b8eb-4cc8-808b-91047b818a32",
+   "image_px": [
+    8593,
+    5596
+   ],
+   "um_per_px_native": 22.7,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 22.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6767.0,
+    2391.7
+   ],
+   "native_window_px": 792,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/etching/etching_5.png",
+   "cls": "etching",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2021.54.1",
+   "object_id": "223679",
+   "url": "https://www.nga.gov/collection/art-object-page.223679.html",
+   "artist": "Simon Vouet",
+   "title": "Holy Family with a Bird",
+   "date_display": "1633",
+   "begin_year": "1633",
+   "medium_catalogued": "etching on laid paper",
+   "dimensions_catalogued": "plate: 18.5 × 20.9 cm (7 5/16 × 8 1/4 in.)\r | sheet: 23 cm (9 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/d6166235-cedf-4e62-86bb-609069bae8af",
+   "image_px": [
+    8565,
+    7631
+   ],
+   "um_per_px_native": 24.3,
+   "scale_method": "automatic: photo rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 24.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6695.0,
+    1470.3
+   ],
+   "native_window_px": 740,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/etching/etching_6.png",
+   "cls": "etching",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2021.54.1",
+   "object_id": "223679",
+   "url": "https://www.nga.gov/collection/art-object-page.223679.html",
+   "artist": "Simon Vouet",
+   "title": "Holy Family with a Bird",
+   "date_display": "1633",
+   "begin_year": "1633",
+   "medium_catalogued": "etching on laid paper",
+   "dimensions_catalogued": "plate: 18.5 × 20.9 cm (7 5/16 × 8 1/4 in.)\r | sheet: 23 cm (9 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/d6166235-cedf-4e62-86bb-609069bae8af",
+   "image_px": [
+    8565,
+    7631
+   ],
+   "um_per_px_native": 24.3,
+   "scale_method": "automatic: photo rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 24.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    7144.6,
+    2241.2
+   ],
+   "native_window_px": 740,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/etching/etching_7.png",
+   "cls": "etching",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2022.40.66",
+   "object_id": "224454",
+   "url": "https://www.nga.gov/collection/art-object-page.224454.html",
+   "artist": "Giovanni Benedetto Castiglione",
+   "title": "The Flight into Egypt",
+   "date_display": "1640/1645",
+   "begin_year": "1642",
+   "medium_catalogued": "etching on laid paper",
+   "dimensions_catalogued": "plate: 29.6 × 20.7 cm (11 5/8 × 8 1/8 in.)\r | sheet: 30.5 × 21.4 cm (12 × 8 7/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/4c7a6ebb-0f1e-43d9-ac2d-e241c51a8f08",
+   "image_px": [
+    8695,
+    12636
+   ],
+   "um_per_px_native": 23.6,
+   "scale_method": "automatic: photo rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.016 (log ratio); 23.6 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4347.5,
+    1810.6
+   ],
+   "native_window_px": 762,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/etching/etching_8.png",
+   "cls": "etching",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2022.40.66",
+   "object_id": "224454",
+   "url": "https://www.nga.gov/collection/art-object-page.224454.html",
+   "artist": "Giovanni Benedetto Castiglione",
+   "title": "The Flight into Egypt",
+   "date_display": "1640/1645",
+   "begin_year": "1642",
+   "medium_catalogued": "etching on laid paper",
+   "dimensions_catalogued": "plate: 29.6 × 20.7 cm (11 5/8 × 8 1/8 in.)\r | sheet: 30.5 × 21.4 cm (12 × 8 7/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/4c7a6ebb-0f1e-43d9-ac2d-e241c51a8f08",
+   "image_px": [
+    8695,
+    12636
+   ],
+   "um_per_px_native": 23.6,
+   "scale_method": "automatic: photo rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.016 (log ratio); 23.6 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4652.8,
+    5673.9
+   ],
+   "native_window_px": 762,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/drypoint/drypoint_1.png",
+   "cls": "drypoint",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2008.180",
+   "object_id": 166342,
+   "url": "https://clevelandart.org/art/2008.180",
+   "artist": "Charles-Émile Jacque (French, 1813–1894)",
+   "title": "The Cottage",
+   "date_display": "1844",
+   "begin_year": 1844,
+   "medium_catalogued": "drypoint",
+   "dimensions_catalogued": "Sheet: 10.9 x 21.3 cm (4 5/16 x 8 3/8 in.); Image: 10.5 x 21.3 cm (4 1/8 x 8 3/8 in.); Platemark: 10.9 x 21.3 cm (4 5/16 x 8 3/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2008.180/2008.180_full.tif",
+   "image_px": [
+    12078,
+    6322
+   ],
+   "um_per_px_native": 17.7,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.019 (log ratio); 17.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    2066.7,
+    1073.6
+   ],
+   "native_window_px": 1015,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/drypoint/drypoint_2.png",
+   "cls": "drypoint",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2008.180",
+   "object_id": 166342,
+   "url": "https://clevelandart.org/art/2008.180",
+   "artist": "Charles-Émile Jacque (French, 1813–1894)",
+   "title": "The Cottage",
+   "date_display": "1844",
+   "begin_year": 1844,
+   "medium_catalogued": "drypoint",
+   "dimensions_catalogued": "Sheet: 10.9 x 21.3 cm (4 5/16 x 8 3/8 in.); Image: 10.5 x 21.3 cm (4 1/8 x 8 3/8 in.); Platemark: 10.9 x 21.3 cm (4 5/16 x 8 3/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2008.180/2008.180_full.tif",
+   "image_px": [
+    12078,
+    6322
+   ],
+   "um_per_px_native": 17.7,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.019 (log ratio); 17.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5797.4,
+    3972.3
+   ],
+   "native_window_px": 1015,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/drypoint/drypoint_3.png",
+   "cls": "drypoint",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2008.180",
+   "object_id": 166342,
+   "url": "https://clevelandart.org/art/2008.180",
+   "artist": "Charles-Émile Jacque (French, 1813–1894)",
+   "title": "The Cottage",
+   "date_display": "1844",
+   "begin_year": 1844,
+   "medium_catalogued": "drypoint",
+   "dimensions_catalogued": "Sheet: 10.9 x 21.3 cm (4 5/16 x 8 3/8 in.); Image: 10.5 x 21.3 cm (4 1/8 x 8 3/8 in.); Platemark: 10.9 x 21.3 cm (4 5/16 x 8 3/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2008.180/2008.180_full.tif",
+   "image_px": [
+    12078,
+    6322
+   ],
+   "um_per_px_native": 17.7,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.019 (log ratio); 17.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    8387.5,
+    4817.8
+   ],
+   "native_window_px": 1015,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/drypoint/drypoint_4.png",
+   "cls": "drypoint",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2024.34",
+   "object_id": 676651,
+   "url": "https://clevelandart.org/art/2024.34",
+   "artist": "Berthe Morisot (French, 1841–1895)",
+   "title": "Young Woman at Rest",
+   "date_display": "1889",
+   "begin_year": 1889,
+   "medium_catalogued": "drypoint",
+   "dimensions_catalogued": "Platemark: 8.3 x 12.1 cm (3 1/4 x 4 3/4 in.); Sheet: 22.4 x 30.6 cm (8 13/16 x 12 1/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2024.34/2024.34_full.tif",
+   "image_px": [
+    12044,
+    8922
+   ],
+   "um_per_px_native": 26.0,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.011 (log ratio); 26.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4978.2,
+    5205.7
+   ],
+   "native_window_px": 692,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/drypoint/drypoint_5.png",
+   "cls": "drypoint",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2024.34",
+   "object_id": 676651,
+   "url": "https://clevelandart.org/art/2024.34",
+   "artist": "Berthe Morisot (French, 1841–1895)",
+   "title": "Young Woman at Rest",
+   "date_display": "1889",
+   "begin_year": 1889,
+   "medium_catalogued": "drypoint",
+   "dimensions_catalogued": "Platemark: 8.3 x 12.1 cm (3 1/4 x 4 3/4 in.); Sheet: 22.4 x 30.6 cm (8 13/16 x 12 1/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2024.34/2024.34_full.tif",
+   "image_px": [
+    12044,
+    8922
+   ],
+   "um_per_px_native": 26.0,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.011 (log ratio); 26.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    7293.3,
+    4362.6
+   ],
+   "native_window_px": 692,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/drypoint/drypoint_6.png",
+   "cls": "drypoint",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "2024.34",
+   "object_id": 676651,
+   "url": "https://clevelandart.org/art/2024.34",
+   "artist": "Berthe Morisot (French, 1841–1895)",
+   "title": "Young Woman at Rest",
+   "date_display": "1889",
+   "begin_year": 1889,
+   "medium_catalogued": "drypoint",
+   "dimensions_catalogued": "Platemark: 8.3 x 12.1 cm (3 1/4 x 4 3/4 in.); Sheet: 22.4 x 30.6 cm (8 13/16 x 12 1/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2024.34/2024.34_full.tif",
+   "image_px": [
+    12044,
+    8922
+   ],
+   "um_per_px_native": 26.0,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.011 (log ratio); 26.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6557.3,
+    4081.6
+   ],
+   "native_window_px": 692,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/drypoint/drypoint_7.png",
+   "cls": "drypoint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2025.84.6",
+   "object_id": "232365",
+   "url": "https://www.nga.gov/collection/art-object-page.232365.html",
+   "artist": "Berthe Morisot",
+   "title": "Nue de dos",
+   "date_display": "1889",
+   "begin_year": "1889",
+   "medium_catalogued": "drypoint on laid paper",
+   "dimensions_catalogued": "plate: 13.8 × 9.8 cm (5 7/16 × 3 7/8 in.)\r | sheet: 36 × 27.5 cm (14 3/16 × 10 13/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/f66171b4-0810-4ab0-b9ea-adaac074b799",
+   "image_px": [
+    8237,
+    10699
+   ],
+   "um_per_px_native": 33.8,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 33.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3735.2,
+    5616.1
+   ],
+   "native_window_px": 533,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/drypoint/drypoint_8.png",
+   "cls": "drypoint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2025.84.6",
+   "object_id": "232365",
+   "url": "https://www.nga.gov/collection/art-object-page.232365.html",
+   "artist": "Berthe Morisot",
+   "title": "Nue de dos",
+   "date_display": "1889",
+   "begin_year": "1889",
+   "medium_catalogued": "drypoint on laid paper",
+   "dimensions_catalogued": "plate: 13.8 × 9.8 cm (5 7/16 × 3 7/8 in.)\r | sheet: 36 × 27.5 cm (14 3/16 × 10 13/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/f66171b4-0810-4ab0-b9ea-adaac074b799",
+   "image_px": [
+    8237,
+    10699
+   ],
+   "um_per_px_native": 33.8,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 33.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4635.5,
+    5901.4
+   ],
+   "native_window_px": 533,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/lithograph/lithograph_1.png",
+   "cls": "lithograph",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2020.149.20",
+   "object_id": "222660",
+   "url": "https://www.nga.gov/collection/art-object-page.222660.html",
+   "artist": "Louis Hersent",
+   "title": "Théocrite (Theorcritus)",
+   "date_display": "1818",
+   "begin_year": "1818",
+   "medium_catalogued": "lithograph on wove paper",
+   "dimensions_catalogued": "image: 17.5 × 21.9 cm (6 7/8 × 8 5/8 in.)\r | sheet: 27.3 × 36.4 cm (10 3/4 × 14 5/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/62c696cd-fadc-47a4-b3a4-defe66be5504",
+   "image_px": [
+    12331,
+    9239
+   ],
+   "um_per_px_native": 29.5,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 29.5 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6412.1,
+    6936.2
+   ],
+   "native_window_px": 610,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/lithograph/lithograph_2.png",
+   "cls": "lithograph",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2020.149.20",
+   "object_id": "222660",
+   "url": "https://www.nga.gov/collection/art-object-page.222660.html",
+   "artist": "Louis Hersent",
+   "title": "Théocrite (Theorcritus)",
+   "date_display": "1818",
+   "begin_year": "1818",
+   "medium_catalogued": "lithograph on wove paper",
+   "dimensions_catalogued": "image: 17.5 × 21.9 cm (6 7/8 × 8 5/8 in.)\r | sheet: 27.3 × 36.4 cm (10 3/4 × 14 5/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/62c696cd-fadc-47a4-b3a4-defe66be5504",
+   "image_px": [
+    12331,
+    9239
+   ],
+   "um_per_px_native": 29.5,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 29.5 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    9731.2,
+    4490.5
+   ],
+   "native_window_px": 610,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/lithograph/lithograph_3.png",
+   "cls": "lithograph",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2022.65.1",
+   "object_id": "223912",
+   "url": "https://www.nga.gov/collection/art-object-page.223912.html",
+   "artist": "Giuseppe Bernardino Bison",
+   "title": "The Deposition",
+   "date_display": "1827",
+   "begin_year": "1827",
+   "medium_catalogued": "lithograph on wove paper",
+   "dimensions_catalogued": "image: 19.4 × 25.2 cm (7 5/8 × 9 15/16 in.)\r | sheet: 20.4 × 26 cm (8 1/16 × 10 1/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/875276cc-a606-45be-8fac-c8cf94053c6f",
+   "image_px": [
+    10418,
+    8133
+   ],
+   "um_per_px_native": 24.2,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 24.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5009.3,
+    4106.4
+   ],
+   "native_window_px": 743,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/lithograph/lithograph_4.png",
+   "cls": "lithograph",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2022.65.1",
+   "object_id": "223912",
+   "url": "https://www.nga.gov/collection/art-object-page.223912.html",
+   "artist": "Giuseppe Bernardino Bison",
+   "title": "The Deposition",
+   "date_display": "1827",
+   "begin_year": "1827",
+   "medium_catalogued": "lithograph on wove paper",
+   "dimensions_catalogued": "image: 19.4 × 25.2 cm (7 5/8 × 9 15/16 in.)\r | sheet: 20.4 × 26 cm (8 1/16 × 10 1/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/875276cc-a606-45be-8fac-c8cf94053c6f",
+   "image_px": [
+    10418,
+    8133
+   ],
+   "um_per_px_native": 24.2,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 24.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    2578.5,
+    6216.1
+   ],
+   "native_window_px": 743,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/lithograph/lithograph_5.png",
+   "cls": "lithograph",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1943.3.6976",
+   "object_id": "9772",
+   "url": "https://www.nga.gov/collection/art-object-page.9772.html",
+   "artist": "Joseph Pennell",
+   "title": "Building a Power House",
+   "date_display": "1910",
+   "begin_year": "1910",
+   "medium_catalogued": "lithograph",
+   "dimensions_catalogued": "image: 44.4 × 28.7 cm (17 1/2 × 11 5/16 in.)\r | sheet: 47.6 × 31.7 cm (18 3/4 × 12 1/2 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/e5d53ea7-58fc-411b-a0d6-b0dc965c2a94",
+   "image_px": [
+    10532,
+    15941
+   ],
+   "um_per_px_native": 30.0,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.008 (log ratio); 30.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3572.6,
+    10558.6
+   ],
+   "native_window_px": 600,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/lithograph/lithograph_6.png",
+   "cls": "lithograph",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1943.3.6976",
+   "object_id": "9772",
+   "url": "https://www.nga.gov/collection/art-object-page.9772.html",
+   "artist": "Joseph Pennell",
+   "title": "Building a Power House",
+   "date_display": "1910",
+   "begin_year": "1910",
+   "medium_catalogued": "lithograph",
+   "dimensions_catalogued": "image: 44.4 × 28.7 cm (17 1/2 × 11 5/16 in.)\r | sheet: 47.6 × 31.7 cm (18 3/4 × 12 1/2 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/e5d53ea7-58fc-411b-a0d6-b0dc965c2a94",
+   "image_px": [
+    10532,
+    15941
+   ],
+   "um_per_px_native": 30.0,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.008 (log ratio); 30.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    624.2,
+    3227.3
+   ],
+   "native_window_px": 600,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/lithograph/lithograph_7.png",
+   "cls": "lithograph",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1943.3.6976",
+   "object_id": "9772",
+   "url": "https://www.nga.gov/collection/art-object-page.9772.html",
+   "artist": "Joseph Pennell",
+   "title": "Building a Power House",
+   "date_display": "1910",
+   "begin_year": "1910",
+   "medium_catalogued": "lithograph",
+   "dimensions_catalogued": "image: 44.4 × 28.7 cm (17 1/2 × 11 5/16 in.)\r | sheet: 47.6 × 31.7 cm (18 3/4 × 12 1/2 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/e5d53ea7-58fc-411b-a0d6-b0dc965c2a94",
+   "image_px": [
+    10532,
+    15941
+   ],
+   "um_per_px_native": 30.0,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.008 (log ratio); 30.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5299.2,
+    8526.5
+   ],
+   "native_window_px": 600,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/lithograph/lithograph_8.png",
+   "cls": "lithograph",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2021.66.2",
+   "object_id": "223583",
+   "url": "https://www.nga.gov/collection/art-object-page.223583.html",
+   "artist": "Pierre-Nolasque Bergeret (formerly Charles Porphyre Alexandre Desains)\r\n",
+   "title": "Jean-Philippe-Guy Le Gentil, Comte de Paroy, Expelled from David's Studio",
+   "date_display": "c. 1816",
+   "begin_year": "1811",
+   "medium_catalogued": "lithograph on wove paper",
+   "dimensions_catalogued": "image: 22.8 × 31.8 cm (9 × 12 1/2 in.)\r | sheet: 25.6 × 35 cm (10 1/16 × 13 3/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/95d63b0d-bdb6-48d9-8923-45cbae7d3e8e",
+   "image_px": [
+    10362,
+    7584
+   ],
+   "um_per_px_native": 33.8,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 33.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5500.5,
+    6243.1
+   ],
+   "native_window_px": 533,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/mezzotint/mezzotint_1.png",
+   "cls": "mezzotint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.258",
+   "object_id": "37896",
+   "url": "https://www.nga.gov/collection/art-object-page.37896.html",
+   "artist": "John Faber II",
+   "title": "Sir Nicholas Caren of Beddington",
+   "date_display": "published 1723",
+   "begin_year": "1723",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 35.5 × 25.5 cm (14 × 10 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/320cae5b-8958-497a-b9fb-045f88c8832e",
+   "image_px": [
+    9534,
+    13127
+   ],
+   "um_per_px_native": 27.3,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.003 (log ratio); 27.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5729.1,
+    6418.0
+   ],
+   "native_window_px": 659,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/mezzotint/mezzotint_2.png",
+   "cls": "mezzotint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.258",
+   "object_id": "37896",
+   "url": "https://www.nga.gov/collection/art-object-page.37896.html",
+   "artist": "John Faber II",
+   "title": "Sir Nicholas Caren of Beddington",
+   "date_display": "published 1723",
+   "begin_year": "1723",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 35.5 × 25.5 cm (14 × 10 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/320cae5b-8958-497a-b9fb-045f88c8832e",
+   "image_px": [
+    9534,
+    13127
+   ],
+   "um_per_px_native": 27.3,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.003 (log ratio); 27.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3936.1,
+    4952.9
+   ],
+   "native_window_px": 659,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/mezzotint/mezzotint_3.png",
+   "cls": "mezzotint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.284",
+   "object_id": "37922",
+   "url": "https://www.nga.gov/collection/art-object-page.37922.html",
+   "artist": "Jan van der Vaart after Willem Wissing",
+   "title": "Charles II",
+   "date_display": "",
+   "begin_year": "1647",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "plate: 35 × 25.5 cm (13 3/4 × 10 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/f71307b8-aa60-4f9c-ad2b-11a166e4d17a",
+   "image_px": [
+    9556,
+    13139
+   ],
+   "um_per_px_native": 26.7,
+   "scale_method": "automatic: photo rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 26.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5287.0,
+    7487.2
+   ],
+   "native_window_px": 674,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/mezzotint/mezzotint_4.png",
+   "cls": "mezzotint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.284",
+   "object_id": "37922",
+   "url": "https://www.nga.gov/collection/art-object-page.37922.html",
+   "artist": "Jan van der Vaart after Willem Wissing",
+   "title": "Charles II",
+   "date_display": "",
+   "begin_year": "1647",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "plate: 35 × 25.5 cm (13 3/4 × 10 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/f71307b8-aa60-4f9c-ad2b-11a166e4d17a",
+   "image_px": [
+    9556,
+    13139
+   ],
+   "um_per_px_native": 26.7,
+   "scale_method": "automatic: photo rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 26.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5155.6,
+    5965.7
+   ],
+   "native_window_px": 674,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/mezzotint/mezzotint_5.png",
+   "cls": "mezzotint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.748",
+   "object_id": "38386",
+   "url": "https://www.nga.gov/collection/art-object-page.38386.html",
+   "artist": "Isaak Beckett, after Anne Killigrew",
+   "title": "Mrs. Anne Killigrew",
+   "date_display": "1681/1688",
+   "begin_year": "1681",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 18.1 × 12 cm (7 1/8 × 4 3/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/832d276b-22d7-4229-8dbb-acdd6e1fa1c4",
+   "image_px": [
+    8816,
+    13090
+   ],
+   "um_per_px_native": 13.8,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.009 (log ratio); 13.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1876.7,
+    6131.9
+   ],
+   "native_window_px": 1301,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/mezzotint/mezzotint_6.png",
+   "cls": "mezzotint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.748",
+   "object_id": "38386",
+   "url": "https://www.nga.gov/collection/art-object-page.38386.html",
+   "artist": "Isaak Beckett, after Anne Killigrew",
+   "title": "Mrs. Anne Killigrew",
+   "date_display": "1681/1688",
+   "begin_year": "1681",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 18.1 × 12 cm (7 1/8 × 4 3/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/832d276b-22d7-4229-8dbb-acdd6e1fa1c4",
+   "image_px": [
+    8816,
+    13090
+   ],
+   "um_per_px_native": 13.8,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.009 (log ratio); 13.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    927.4,
+    4080.7
+   ],
+   "native_window_px": 1301,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/mezzotint/mezzotint_7.png",
+   "cls": "mezzotint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.819",
+   "object_id": "38457",
+   "url": "https://www.nga.gov/collection/art-object-page.38457.html",
+   "artist": "Robert Williams after Sir Anthony van Dyck",
+   "title": "Edward Lyttelton, Baron of Mounslow",
+   "date_display": "",
+   "begin_year": "1624",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 32.5 × 25.2 cm (12 13/16 × 9 15/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/cbe2e699-9831-4b18-b54d-9dfed0a37ba3",
+   "image_px": [
+    8651,
+    11134
+   ],
+   "um_per_px_native": 29.2,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 29.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5170.2,
+    4214.1
+   ],
+   "native_window_px": 616,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/mezzotint/mezzotint_8.png",
+   "cls": "mezzotint",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.819",
+   "object_id": "38457",
+   "url": "https://www.nga.gov/collection/art-object-page.38457.html",
+   "artist": "Robert Williams after Sir Anthony van Dyck",
+   "title": "Edward Lyttelton, Baron of Mounslow",
+   "date_display": "",
+   "begin_year": "1624",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 32.5 × 25.2 cm (12 13/16 × 9 15/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/cbe2e699-9831-4b18-b54d-9dfed0a37ba3",
+   "image_px": [
+    8651,
+    11134
+   ],
+   "um_per_px_native": 29.2,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 29.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4427.6,
+    4836.0
+   ],
+   "native_window_px": 616,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/stipple/stipple_1.png",
+   "cls": "stipple",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.690",
+   "object_id": "38328",
+   "url": "https://www.nga.gov/collection/art-object-page.38328.html",
+   "artist": "Unknown Artist",
+   "title": "Lord Hundson, Henry Carey",
+   "date_display": "",
+   "begin_year": "1800",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "sheet: 19.1 × 12.8 cm (7 1/2 × 5 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/5a054fa8-89fd-42a5-ad8c-d495b4bff4df",
+   "image_px": [
+    8687,
+    12930
+   ],
+   "um_per_px_native": 14.8,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.003 (log ratio); 14.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1821.5,
+    6682.3
+   ],
+   "native_window_px": 1213,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/stipple/stipple_2.png",
+   "cls": "stipple",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.690",
+   "object_id": "38328",
+   "url": "https://www.nga.gov/collection/art-object-page.38328.html",
+   "artist": "Unknown Artist",
+   "title": "Lord Hundson, Henry Carey",
+   "date_display": "",
+   "begin_year": "1800",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "sheet: 19.1 × 12.8 cm (7 1/2 × 5 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/5a054fa8-89fd-42a5-ad8c-d495b4bff4df",
+   "image_px": [
+    8687,
+    12930
+   ],
+   "um_per_px_native": 14.8,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.003 (log ratio); 14.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6606.9,
+    7329.0
+   ],
+   "native_window_px": 1213,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/stipple/stipple_3.png",
+   "cls": "stipple",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.690",
+   "object_id": "38328",
+   "url": "https://www.nga.gov/collection/art-object-page.38328.html",
+   "artist": "Unknown Artist",
+   "title": "Lord Hundson, Henry Carey",
+   "date_display": "",
+   "begin_year": "1800",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "sheet: 19.1 × 12.8 cm (7 1/2 × 5 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/5a054fa8-89fd-42a5-ad8c-d495b4bff4df",
+   "image_px": [
+    8687,
+    12930
+   ],
+   "um_per_px_native": 14.8,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.003 (log ratio); 14.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5195.0,
+    8988.8
+   ],
+   "native_window_px": 1213,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/stipple/stipple_4.png",
+   "cls": "stipple",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.77",
+   "object_id": "37715",
+   "url": "https://www.nga.gov/collection/art-object-page.37715.html",
+   "artist": "Henry Richard Cook, after Sylvester Harding",
+   "title": "Anna, Lady Bacon, Daughter of Sir Anthony Cooke and Wife of Sir Nicolas Bacon",
+   "date_display": "mid 19th-century",
+   "begin_year": "1819",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "sheet: 18.4 × 13.1 cm (7 1/4 × 5 3/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/872256d0-c866-4503-a17e-41298bcd33c1",
+   "image_px": [
+    8507,
+    11879
+   ],
+   "um_per_px_native": 15.5,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 15.5 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    2699.9,
+    4263.9
+   ],
+   "native_window_px": 1159,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/stipple/stipple_5.png",
+   "cls": "stipple",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.930",
+   "object_id": "38568",
+   "url": "https://www.nga.gov/collection/art-object-page.38568.html",
+   "artist": "Robert Cooper",
+   "title": "Sir Robert Naunton, Secretary of State for James I",
+   "date_display": "",
+   "begin_year": "1775",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "plate: 24.1 × 18.3 cm (9 1/2 × 7 3/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/b0963bfb-02fe-4326-8da2-c29e14fadab4",
+   "image_px": [
+    9598,
+    12281
+   ],
+   "um_per_px_native": 31.5,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.005 (log ratio); 32.4 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4420.4,
+    5822.2
+   ],
+   "native_window_px": 571,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/stipple/stipple_6.png",
+   "cls": "stipple",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.930",
+   "object_id": "38568",
+   "url": "https://www.nga.gov/collection/art-object-page.38568.html",
+   "artist": "Robert Cooper",
+   "title": "Sir Robert Naunton, Secretary of State for James I",
+   "date_display": "",
+   "begin_year": "1775",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "plate: 24.1 × 18.3 cm (9 1/2 × 7 3/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/b0963bfb-02fe-4326-8da2-c29e14fadab4",
+   "image_px": [
+    9598,
+    12281
+   ],
+   "um_per_px_native": 31.5,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.005 (log ratio); 32.4 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5842.7,
+    4788.8
+   ],
+   "native_window_px": 571,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/woodcut/woodcut_1.png",
+   "cls": "woodcut",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1941.1.130",
+   "object_id": "708",
+   "url": "https://www.nga.gov/collection/art-object-page.708.html",
+   "artist": "Albrecht Altdorfer",
+   "title": "Christ before Caiaphas",
+   "date_display": "c. 1513",
+   "begin_year": "1513",
+   "medium_catalogued": "woodcut on laid paper",
+   "dimensions_catalogued": "block: 7.2 × 4.8 cm (2 13/16 × 1 7/8 in.)\r | sheet: 8.2 × 5.7 cm (3 1/4 × 2 1/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/dc2ebf88-60ba-4347-ab83-d0b080a69a98",
+   "image_px": [
+    2651,
+    3811
+   ],
+   "um_per_px_native": 21.5,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 21.5 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    809.6,
+    1050.9
+   ],
+   "native_window_px": 836,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/woodcut/woodcut_2.png",
+   "cls": "woodcut",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1987.54.2",
+   "object_id": "70169",
+   "url": "https://www.nga.gov/collection/art-object-page.70169.html",
+   "artist": "Sebald Beham",
+   "title": "Ecce Homo",
+   "date_display": "1522",
+   "begin_year": "1522",
+   "medium_catalogued": "woodcut on laid paper",
+   "dimensions_catalogued": "sheet: 12.7 x 8.5 cm (5 x 3 3/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/f1837fb6-20f7-469d-b36c-72730312e87e",
+   "image_px": [
+    3007,
+    4457
+   ],
+   "um_per_px_native": 28.4,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.008 (log ratio); 28.4 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1150.8,
+    1143.4
+   ],
+   "native_window_px": 633,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/woodcut/woodcut_3.png",
+   "cls": "woodcut",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1987.54.2",
+   "object_id": "70169",
+   "url": "https://www.nga.gov/collection/art-object-page.70169.html",
+   "artist": "Sebald Beham",
+   "title": "Ecce Homo",
+   "date_display": "1522",
+   "begin_year": "1522",
+   "medium_catalogued": "woodcut on laid paper",
+   "dimensions_catalogued": "sheet: 12.7 x 8.5 cm (5 x 3 3/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/f1837fb6-20f7-469d-b36c-72730312e87e",
+   "image_px": [
+    3007,
+    4457
+   ],
+   "um_per_px_native": 28.4,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.008 (log ratio); 28.4 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1967.5,
+    616.2
+   ],
+   "native_window_px": 633,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/woodcut/woodcut_4.png",
+   "cls": "woodcut",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.1293",
+   "object_id": "38931",
+   "url": "https://www.nga.gov/collection/art-object-page.38931.html",
+   "artist": "Unknown Artist",
+   "title": "Battle with Swords",
+   "date_display": "c. 1710",
+   "begin_year": "1710",
+   "medium_catalogued": "woodcut",
+   "dimensions_catalogued": "sheet: 10.3 × 16.2 cm (4 1/16 × 6 3/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/21805fd3-5bc9-449c-88b4-13c84f5af086",
+   "image_px": [
+    11539,
+    7388
+   ],
+   "um_per_px_native": 14.0,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 14.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    10519.7,
+    4432.9
+   ],
+   "native_window_px": 1282,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/woodcut/woodcut_5.png",
+   "cls": "woodcut",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "1950.14.1293",
+   "object_id": "38931",
+   "url": "https://www.nga.gov/collection/art-object-page.38931.html",
+   "artist": "Unknown Artist",
+   "title": "Battle with Swords",
+   "date_display": "c. 1710",
+   "begin_year": "1710",
+   "medium_catalogued": "woodcut",
+   "dimensions_catalogued": "sheet: 10.3 × 16.2 cm (4 1/16 × 6 3/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/21805fd3-5bc9-449c-88b4-13c84f5af086",
+   "image_px": [
+    11539,
+    7388
+   ],
+   "um_per_px_native": 14.0,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 14.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3692.5,
+    3009.8
+   ],
+   "native_window_px": 1282,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/woodcut/woodcut_6.png",
+   "cls": "woodcut",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2017.133.3",
+   "object_id": "212038",
+   "url": "https://www.nga.gov/collection/art-object-page.212038.html",
+   "artist": "Gottfried Graf",
+   "title": "Untitled (Girl with Bird of Paradise)",
+   "date_display": "1918",
+   "begin_year": "1918",
+   "medium_catalogued": "woodcut on wove paper",
+   "dimensions_catalogued": "image: 22.54 × 15.08 cm (8 7/8 × 5 15/16 in.)\r | sheet: 27.62 × 21.27 cm (10 7/8 × 8 3/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/19224094-ead3-4bed-b939-0a4257cf0c36",
+   "image_px": [
+    7190,
+    10797
+   ],
+   "um_per_px_native": 20.9,
+   "scale_method": "automatic: photo rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.005 (log ratio); 20.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6623.1,
+    8683.8
+   ],
+   "native_window_px": 860,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/woodcut/woodcut_7.png",
+   "cls": "woodcut",
+   "role": "reference",
+   "museum": "NGA",
+   "accession": "2017.133.3",
+   "object_id": "212038",
+   "url": "https://www.nga.gov/collection/art-object-page.212038.html",
+   "artist": "Gottfried Graf",
+   "title": "Untitled (Girl with Bird of Paradise)",
+   "date_display": "1918",
+   "begin_year": "1918",
+   "medium_catalogued": "woodcut on wove paper",
+   "dimensions_catalogued": "image: 22.54 × 15.08 cm (8 7/8 × 5 15/16 in.)\r | sheet: 27.62 × 21.27 cm (10 7/8 × 8 3/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/19224094-ead3-4bed-b939-0a4257cf0c36",
+   "image_px": [
+    7190,
+    10797
+   ],
+   "um_per_px_native": 20.9,
+   "scale_method": "automatic: photo rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.005 (log ratio); 20.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6479.1,
+    1061.9
+   ],
+   "native_window_px": 860,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/wood_engraving/wood_engraving_1.png",
+   "cls": "wood_engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1921.1374",
+   "object_id": 102720,
+   "url": "https://clevelandart.org/art/1921.1374",
+   "artist": "Auguste Louis Lepère (French, 1849–1918)",
+   "title": "Arbonne, le Gros-Sablon",
+   "date_display": "1888",
+   "begin_year": 1888,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Image: 8.3 x 12.1 cm (3 1/4 x 4 3/4 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1921.1374/1921.1374_full.tif",
+   "image_px": [
+    5017,
+    3558
+   ],
+   "um_per_px_native": 27.9,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.004 (log ratio); 27.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1394.7,
+    769.1
+   ],
+   "native_window_px": 645,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/wood_engraving/wood_engraving_2.png",
+   "cls": "wood_engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1921.1374",
+   "object_id": 102720,
+   "url": "https://clevelandart.org/art/1921.1374",
+   "artist": "Auguste Louis Lepère (French, 1849–1918)",
+   "title": "Arbonne, le Gros-Sablon",
+   "date_display": "1888",
+   "begin_year": 1888,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Image: 8.3 x 12.1 cm (3 1/4 x 4 3/4 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1921.1374/1921.1374_full.tif",
+   "image_px": [
+    5017,
+    3558
+   ],
+   "um_per_px_native": 27.9,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.004 (log ratio); 27.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    2717.7,
+    1008.2
+   ],
+   "native_window_px": 645,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/wood_engraving/wood_engraving_3.png",
+   "cls": "wood_engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1934.145",
+   "object_id": 114515,
+   "url": "https://clevelandart.org/art/1934.145",
+   "artist": "William Blake (British, 1757–1827)",
+   "title": "The Pastorals of Virgil, Eclogue I:  The Blasted Tree",
+   "date_display": "1821",
+   "begin_year": 1821,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Image: 3.4 x 7.3 cm (1 5/16 x 2 7/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1934.145/1934.145_full.tif",
+   "image_px": [
+    3540,
+    1882
+   ],
+   "um_per_px_native": 22.4,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.017 (log ratio); 22.4 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    759.6,
+    644.7
+   ],
+   "native_window_px": 802,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1943.3.1867",
+     "title": "The Pastorals of Virgil",
+     "medium": "wood engraving (4 proofs on uncut sheet)",
+     "url": "https://www.nga.gov/collection/art-object-page.5027.html"
+    }
+   ]
+  },
+  {
+   "file": "references/wood_engraving/wood_engraving_4.png",
+   "cls": "wood_engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1934.145",
+   "object_id": 114515,
+   "url": "https://clevelandart.org/art/1934.145",
+   "artist": "William Blake (British, 1757–1827)",
+   "title": "The Pastorals of Virgil, Eclogue I:  The Blasted Tree",
+   "date_display": "1821",
+   "begin_year": 1821,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Image: 3.4 x 7.3 cm (1 5/16 x 2 7/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1934.145/1934.145_full.tif",
+   "image_px": [
+    3540,
+    1882
+   ],
+   "um_per_px_native": 22.4,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.017 (log ratio); 22.4 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1777.0,
+    1143.6
+   ],
+   "native_window_px": 802,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1943.3.1867",
+     "title": "The Pastorals of Virgil",
+     "medium": "wood engraving (4 proofs on uncut sheet)",
+     "url": "https://www.nga.gov/collection/art-object-page.5027.html"
+    }
+   ]
+  },
+  {
+   "file": "references/wood_engraving/wood_engraving_5.png",
+   "cls": "wood_engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1934.146",
+   "object_id": 114516,
+   "url": "https://clevelandart.org/art/1934.146",
+   "artist": "William Blake (British, 1757–1827)",
+   "title": "The Pastorals of Virgil, Eclogue I:  The Shepherd Chases away a Wolf",
+   "date_display": "1821",
+   "begin_year": 1821,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Image: 3.5 x 7.4 cm (1 3/8 x 2 15/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1934.146/1934.146_full.tif",
+   "image_px": [
+    3686,
+    2328
+   ],
+   "um_per_px_native": 22.6,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.014 (log ratio); 22.6 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1217.0,
+    1348.3
+   ],
+   "native_window_px": 795,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/wood_engraving/wood_engraving_6.png",
+   "cls": "wood_engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1947.445",
+   "object_id": 125511,
+   "url": "https://clevelandart.org/art/1947.445",
+   "artist": "Charles de Sousy Ricketts (British, 1866–1931)",
+   "title": "The Flight of Cupid",
+   "date_display": "1901",
+   "begin_year": 1901,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Image: 9.8 x 8.5 cm (3 7/8 x 3 3/8 in.); Sheet: 16.6 x 12.4 cm (6 9/16 x 4 7/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1947.445/1947.445_full.tif",
+   "image_px": [
+    3156,
+    3627
+   ],
+   "um_per_px_native": 29.2,
+   "scale_method": "ink bounding box (printed border line) matched to the catalogued image/borderline dimensions; 29.2 um/px",
+   "crop_centre_native_px": [
+    1031.7,
+    1531.3
+   ],
+   "native_window_px": 616,
+   "second_museum_records": []
+  },
+  {
+   "file": "references/wood_engraving/wood_engraving_7.png",
+   "cls": "wood_engraving",
+   "role": "reference",
+   "museum": "CMA",
+   "accession": "1947.445",
+   "object_id": 125511,
+   "url": "https://clevelandart.org/art/1947.445",
+   "artist": "Charles de Sousy Ricketts (British, 1866–1931)",
+   "title": "The Flight of Cupid",
+   "date_display": "1901",
+   "begin_year": 1901,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Image: 9.8 x 8.5 cm (3 7/8 x 3 3/8 in.); Sheet: 16.6 x 12.4 cm (6 9/16 x 4 7/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1947.445/1947.445_full.tif",
+   "image_px": [
+    3156,
+    3627
+   ],
+   "um_per_px_native": 29.2,
+   "scale_method": "ink bounding box (printed border line) matched to the catalogued image/borderline dimensions; 29.2 um/px",
+   "crop_centre_native_px": [
+    1031.7,
+    869.2
+   ],
+   "native_window_px": 616,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q01.png",
+   "query_id": "q01",
+   "cls": "engraving",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1944.2.42",
+   "object_id": "30270",
+   "url": "https://www.nga.gov/collection/art-object-page.30270.html",
+   "artist": "Master FVB",
+   "title": "Saint Paul",
+   "date_display": "c. 1490/1500",
+   "begin_year": "1490",
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "sheet: 9.1 × 5.6 cm (3 9/16 × 2 3/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/f8b815f3-6d28-4713-a438-974249797105",
+   "image_px": [
+    2528,
+    4040
+   ],
+   "um_per_px_native": 22.9,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.000 (log ratio); 22.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    996.4,
+    2763.6
+   ],
+   "native_window_px": 785,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q02.png",
+   "query_id": "q02",
+   "cls": "stipple",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.1088",
+   "object_id": "38726",
+   "url": "https://www.nga.gov/collection/art-object-page.38726.html",
+   "artist": "Unknown Artist",
+   "title": "John Selden, Jurist and Antiquary",
+   "date_display": "",
+   "begin_year": "1800",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "plate: 15.4 × 10 cm (6 1/16 × 3 15/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/8c26a1b7-e36a-4c16-913a-9b7560d05813",
+   "image_px": [
+    8876,
+    13408
+   ],
+   "um_per_px_native": 11.6,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.013 (log ratio); 11.6 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1620.9,
+    4259.1
+   ],
+   "native_window_px": 1547,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q03.png",
+   "query_id": "q03",
+   "cls": "wood_engraving",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "2015.19.1372",
+   "object_id": "182995",
+   "url": "https://www.nga.gov/collection/art-object-page.182995.html",
+   "artist": "C. T. Nightingale",
+   "title": "Charon",
+   "date_display": "1935",
+   "begin_year": "1935",
+   "medium_catalogued": "wood engraving in black on laid paper",
+   "dimensions_catalogued": "image: 11.91 × 8.73 cm (4 11/16 × 3 7/16 in.)\r | sheet: 13.49 × 11.43 cm (5 5/16 × 4 1/2 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/d132c5b6-6747-44f4-a010-ef0047cba22f",
+   "image_px": [
+    2961,
+    4000
+   ],
+   "um_per_px_native": 33.1,
+   "scale_method": "automatic: inkbox rectangle (overview px 47-839 x 60-1140, x3.333 to full resolution) matched to catalogued image dimensions 11.91 x 8.73 cm; x/y scale agreement 0.000 (log ratio); 33.1 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    643.6,
+    706.9
+   ],
+   "native_window_px": 544,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q04.png",
+   "query_id": "q04",
+   "cls": "woodcut",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1960.71",
+   "object_id": 136499,
+   "url": "https://clevelandart.org/art/1960.71",
+   "artist": "Hans Burgkmair (German, 1473–1531)",
+   "title": "Samson and Delilah",
+   "date_display": "1519",
+   "begin_year": 1519,
+   "medium_catalogued": "woodcut",
+   "dimensions_catalogued": "Sheet: 12.1 x 9.7 cm (4 3/4 x 3 13/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1960.71/1960.71_full.tif",
+   "image_px": [
+    3534,
+    4334
+   ],
+   "um_per_px_native": 27.7,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.017 (log ratio); 27.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    631.1,
+    2271.9
+   ],
+   "native_window_px": 649,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1941.7.20",
+     "title": "Samson and Delilah",
+     "medium": "woodcut on laid paper",
+     "url": "https://www.nga.gov/collection/art-object-page.915.html"
+    },
+    {
+     "museum": "NGA",
+     "accession": "1943.3.2127",
+     "title": "Samson and Delilah",
+     "medium": "woodcut",
+     "url": "https://www.nga.gov/collection/art-object-page.5288.html"
+    }
+   ]
+  },
+  {
+   "file": "queries/q05.png",
+   "query_id": "q05",
+   "cls": "engraving",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "2022.69.1",
+   "object_id": "224152",
+   "url": "https://www.nga.gov/collection/art-object-page.224152.html",
+   "artist": "Lambert Suavius",
+   "title": "The Entombment",
+   "date_display": "1548",
+   "begin_year": "1548",
+   "medium_catalogued": "engraving on laid paper",
+   "dimensions_catalogued": "plate: 17.6 × 20.4 cm (6 15/16 × 8 1/16 in.)\r | sheet: 18 × 20.9 cm (7 1/16 × 8 1/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/fd762aac-c98a-42c6-bf9a-409f6be1a90d",
+   "image_px": [
+    9853,
+    8419
+   ],
+   "um_per_px_native": 21.6,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 21.6 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6461.9,
+    4598.1
+   ],
+   "native_window_px": 832,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q06.png",
+   "query_id": "q06",
+   "cls": "etching",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "2011.9",
+   "object_id": 169785,
+   "url": "https://clevelandart.org/art/2011.9",
+   "artist": "Aloisio Giovannoli (Italian, 1550–1618)",
+   "title": "Grotesque Masks: Mask 13, Book I",
+   "date_display": "c. 1610",
+   "begin_year": 1605,
+   "medium_catalogued": "etching",
+   "dimensions_catalogued": "Sheet: 16.4 x 11.6 cm (6 7/16 x 4 9/16 in.); Image: 16.4 x 11.6 cm (6 7/16 x 4 9/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2011.9/2011.9_full.tif",
+   "image_px": [
+    7173,
+    10048
+   ],
+   "um_per_px_native": 16.7,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.007 (log ratio); 16.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5452.4,
+    6078.1
+   ],
+   "native_window_px": 1076,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q07.png",
+   "query_id": "q07",
+   "cls": "engraving",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.62",
+   "object_id": "37700",
+   "url": "https://www.nga.gov/collection/art-object-page.37700.html",
+   "artist": "Jacob Matham",
+   "title": "Cesare d'Arpino",
+   "date_display": "1606",
+   "begin_year": "1606",
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "sheet: 27.4 × 18.8 cm (10 13/16 × 7 3/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/586b779f-ff0a-4d5e-9577-2cce55dc7b3c",
+   "image_px": [
+    9385,
+    13414
+   ],
+   "um_per_px_native": 20.9,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.000 (log ratio); 20.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6547.2,
+    4424.4
+   ],
+   "native_window_px": 860,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q08.png",
+   "query_id": "q08",
+   "cls": "stipple",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1980.45.802",
+   "object_id": "58514",
+   "url": "https://www.nga.gov/collection/art-object-page.58514.html",
+   "artist": "Ernest Haskell",
+   "title": "Amelia",
+   "date_display": "c. 1912",
+   "begin_year": "1907",
+   "medium_catalogued": "stipple engraving on wove paper",
+   "dimensions_catalogued": "plate: 13.5 × 8.5 cm (5 5/16 × 3 3/8 in.)\r | sheet (irreg.): 18.6 × 14.1 cm (7 5/16 × 5 9/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/e5718ef7-d181-4887-802c-290b5ab0452f",
+   "image_px": [
+    3384,
+    5201
+   ],
+   "um_per_px_native": 27.6,
+   "scale_method": "manual: plate mark read on a gridded overview at x 4-95%, y 3-97% of the image, matched to the catalogued plate 13.5 x 8.3 cm; both axes 27.6 um/px",
+   "crop_centre_native_px": [
+    1061.6,
+    3579.0
+   ],
+   "native_window_px": 652,
+   "second_museum_records": [
+    {
+     "museum": "CMA",
+     "accession": "1932.158",
+     "title": "Amelia",
+     "medium": "stipple engraving",
+     "url": "https://clevelandart.org/art/1932.158"
+    }
+   ]
+  },
+  {
+   "file": "queries/q09.png",
+   "query_id": "q09",
+   "cls": "stipple",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.936",
+   "object_id": "38574",
+   "url": "https://www.nga.gov/collection/art-object-page.38574.html",
+   "artist": "Unknown Artist",
+   "title": "Henry Howard, Earl of Northampton",
+   "date_display": "",
+   "begin_year": "1800",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "plate: 17.3 × 13.2 cm (6 13/16 × 5 3/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/88305f55-d382-479a-9668-05609d8471b6",
+   "image_px": [
+    8727,
+    12152
+   ],
+   "um_per_px_native": 14.7,
+   "scale_method": "manual: photograph edges coincide with the catalogued plate (about +-7%); 14.7 um/px",
+   "crop_centre_native_px": [
+    3502.9,
+    6519.9
+   ],
+   "native_window_px": 1222,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q10.png",
+   "query_id": "q10",
+   "cls": "mezzotint",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.330",
+   "object_id": "37968",
+   "url": "https://www.nga.gov/collection/art-object-page.37968.html",
+   "artist": "John Smith after Charles d' Agar",
+   "title": "Francisco Cornaro",
+   "date_display": "1706",
+   "begin_year": "1706",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 34.8 × 25.5 cm (13 11/16 × 10 1/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/b9cbc43c-a656-451e-91e4-6037adbb46f5",
+   "image_px": [
+    8329,
+    11335
+   ],
+   "um_per_px_native": 31.3,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.000 (log ratio); 31.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4032.3,
+    6147.6
+   ],
+   "native_window_px": 575,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q11.png",
+   "query_id": "q11",
+   "cls": "etching",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1996.320",
+   "object_id": 159574,
+   "url": "https://clevelandart.org/art/1996.320",
+   "artist": "Jan van de Velde II (Dutch, 1593–1641); Claes Jansz Visscher (Dutch, 1586/87–1652)",
+   "title": "Landscapes, part III: Roman Ruins in Wooded Surroundings",
+   "date_display": "1616",
+   "begin_year": 1616,
+   "medium_catalogued": "etching",
+   "dimensions_catalogued": "Sheet: 12.3 x 19 cm (4 13/16 x 7 1/2 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1996.320/1996.320_full.tif",
+   "image_px": [
+    12835,
+    8358
+   ],
+   "um_per_px_native": 15.1,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.004 (log ratio); 15.1 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    9469.4,
+    5319.4
+   ],
+   "native_window_px": 1189,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1971.63.1.82",
+     "title": "Roman Ruins in Wooded Surroundings",
+     "medium": "etching",
+     "url": "https://www.nga.gov/collection/art-object-page.52846.html"
+    }
+   ]
+  },
+  {
+   "file": "queries/q12.png",
+   "query_id": "q12",
+   "cls": "etching",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1930.548",
+   "object_id": 112069,
+   "url": "https://clevelandart.org/art/1930.548",
+   "artist": "Hubert Robert (French, 1733–1808)",
+   "title": "The Statue in Front of Ruins",
+   "date_display": "1763–64",
+   "begin_year": 1763,
+   "medium_catalogued": "etching",
+   "dimensions_catalogued": "Platemark: 13.5 x 9.4 cm (5 5/16 x 3 11/16 in.); Border: 12.7 x 9 cm (5 x 3 9/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1930.548/1930.548_full.tif",
+   "image_px": [
+    4757,
+    6752
+   ],
+   "um_per_px_native": 20.3,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.004 (log ratio); 20.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    960.4,
+    1665.7
+   ],
+   "native_window_px": 885,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1971.11.3",
+     "title": "The Statue before the Ruins",
+     "medium": "etching",
+     "url": "https://www.nga.gov/collection/art-object-page.52436.html"
+    }
+   ]
+  },
+  {
+   "file": "queries/q13.png",
+   "query_id": "q13",
+   "cls": "woodcut",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "2002.98.343",
+   "object_id": "123838",
+   "url": "https://www.nga.gov/collection/art-object-page.123838.html",
+   "artist": "Christian Rohlfs",
+   "title": "The Prisoner (Der Gefangene)",
+   "date_display": "1918",
+   "begin_year": "1918",
+   "medium_catalogued": "woodcut on wove paper",
+   "dimensions_catalogued": "image: 60.3 x 46 cm (23 3/4 x 18 1/8 in.)\r | sheet: 60.3 x 46 cm (23 3/4 x 18 1/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/18621dd9-8ef1-4f0b-8046-ea15ea83951a",
+   "image_px": [
+    16933,
+    21817
+   ],
+   "um_per_px_native": 27.9,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.004 (log ratio); 27.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6020.2,
+    4565.2
+   ],
+   "native_window_px": 645,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q14.png",
+   "query_id": "q14",
+   "cls": "lithograph",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "2011.407",
+   "object_id": 169587,
+   "url": "https://clevelandart.org/art/2011.407",
+   "artist": "Honoré Daumier (French, 1808–1879)",
+   "title": "Lesson in Understanding in 1843",
+   "date_display": "1843",
+   "begin_year": 1843,
+   "medium_catalogued": "lithograph",
+   "dimensions_catalogued": "Sheet: 27.1 x 35.6 cm (10 11/16 x 14 in.); Image: 17.3 x 23 cm (6 13/16 x 9 1/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2011.407/2011.407_full.tif",
+   "image_px": [
+    10800,
+    8358
+   ],
+   "um_per_px_native": 32.7,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.016 (log ratio); 32.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    7560.0,
+    4716.0
+   ],
+   "native_window_px": 551,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q15.png",
+   "query_id": "q15",
+   "cls": "lithograph",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1997.190",
+   "object_id": 159899,
+   "url": "https://clevelandart.org/art/1997.190",
+   "artist": "Édouard Vuillard (French, 1868–1940); Edward Ancourt (French, 1841–1898?)",
+   "title": "Folding the Linen",
+   "date_display": "1893",
+   "begin_year": 1893,
+   "medium_catalogued": "lithograph",
+   "dimensions_catalogued": "Image: 23.9 x 32.2 cm (9 7/16 x 12 11/16 in.); Sheet: 25.1 x 32.2 cm (9 7/8 x 12 11/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1997.190/1997.190_full.tif",
+   "image_px": [
+    12389,
+    9708
+   ],
+   "um_per_px_native": 25.9,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.005 (log ratio); 25.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    9801.1,
+    7240.7
+   ],
+   "native_window_px": 694,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1952.8.536",
+     "title": "Folding the Linen (Le pliage du linge)",
+     "medium": "lithograph",
+     "url": "https://www.nga.gov/collection/art-object-page.42272.html"
+    }
+   ]
+  },
+  {
+   "file": "queries/q16.png",
+   "query_id": "q16",
+   "cls": "wood_engraving",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1921.1383",
+   "object_id": 102730,
+   "url": "https://clevelandart.org/art/1921.1383",
+   "artist": "Auguste Louis Lepère (French, 1849–1918)",
+   "title": "Repas des Bûcherons",
+   "date_display": "1887",
+   "begin_year": 1887,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Image: 9.7 x 8.3 cm (3 13/16 x 3 1/4 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1921.1383/1921.1383_full.tif",
+   "image_px": [
+    3691,
+    4228
+   ],
+   "um_per_px_native": 28.1,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued image_dims dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 28.1 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    861.2,
+    3236.7
+   ],
+   "native_window_px": 640,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q17.png",
+   "query_id": "q17",
+   "cls": "mezzotint",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.984",
+   "object_id": "38622",
+   "url": "https://www.nga.gov/collection/art-object-page.38622.html",
+   "artist": "Valentine Green after George Powle",
+   "title": "Sir John Perrot, Deputy of Ireland",
+   "date_display": "published 1776",
+   "begin_year": "1776",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 17.6 × 11.7 cm (6 15/16 × 4 5/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/e270c7c7-f4e1-44f5-9afe-3d9fdcef09ac",
+   "image_px": [
+    8983,
+    13381
+   ],
+   "um_per_px_native": 13.2,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.000 (log ratio); 13.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5684.0,
+    6163.3
+   ],
+   "native_window_px": 1360,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q18.png",
+   "query_id": "q18",
+   "cls": "etching",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1999.144",
+   "object_id": 160843,
+   "url": "https://clevelandart.org/art/1999.144",
+   "artist": "Cornelis Pietersz Bega (Dutch, 1631/32–1664)",
+   "title": "The Amorous Couple",
+   "date_display": "1642–64",
+   "begin_year": 1642,
+   "medium_catalogued": "etching",
+   "dimensions_catalogued": "Sheet: 7.9 x 7.1 cm (3 1/8 x 2 13/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1999.144/1999.144_full.tif",
+   "image_px": [
+    3241,
+    3598
+   ],
+   "um_per_px_native": 21.9,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 21.9 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    2733.1,
+    2051.8
+   ],
+   "native_window_px": 821,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q19.png",
+   "query_id": "q19",
+   "cls": "drypoint",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "2007.21.1",
+   "object_id": "137244",
+   "url": "https://www.nga.gov/collection/art-object-page.137244.html",
+   "artist": "Jan Toorop",
+   "title": "Head of a Woman (Marguérite Adolphine Helfrich)",
+   "date_display": "1897",
+   "begin_year": "1897",
+   "medium_catalogued": "drypoint on wove paper",
+   "dimensions_catalogued": "plate: 15 x 16.8 cm (5 7/8 x 6 5/8 in.)\r | sheet: 24.9 x 32.3 cm (9 13/16 x 12 11/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/c728a666-a65c-461e-8530-3cffc683ed76",
+   "image_px": [
+    10622,
+    8260
+   ],
+   "um_per_px_native": 30.3,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.009 (log ratio); 30.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6559.1,
+    2814.8
+   ],
+   "native_window_px": 594,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q20.png",
+   "query_id": "q20",
+   "cls": "woodcut",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1999.100.4",
+   "object_id": "111363",
+   "url": "https://www.nga.gov/collection/art-object-page.111363.html",
+   "artist": "H. Numan",
+   "title": "A Book Peddler",
+   "date_display": "",
+   "begin_year": "1728",
+   "medium_catalogued": "woodcut on laid paper",
+   "dimensions_catalogued": "block: 6.2 x 6 cm (2 7/16 x 2 3/8 in.)\r | sheet: 6.4 x 6.2 cm (2 1/2 x 2 7/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/18874898-0ce4-4116-add3-4759ce8af975",
+   "image_px": [
+    3076,
+    3156
+   ],
+   "um_per_px_native": 20.2,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.006 (log ratio); 20.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1858.7,
+    1301.4
+   ],
+   "native_window_px": 890,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q21.png",
+   "query_id": "q21",
+   "cls": "stipple",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.1083",
+   "object_id": "38721",
+   "url": "https://www.nga.gov/collection/art-object-page.38721.html",
+   "artist": "William Holl I or William Holl II, after Daniel Mytens the Elder",
+   "title": "John Selden, Jurist and Antiquary",
+   "date_display": "",
+   "begin_year": "1771",
+   "medium_catalogued": "stipple engraving",
+   "dimensions_catalogued": "sheet: 32 × 23.3 cm (12 5/8 × 9 3/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/99a2fe95-dfde-43ff-9c27-531b2403fd94",
+   "image_px": [
+    9281,
+    13315
+   ],
+   "um_per_px_native": 24.0,
+   "scale_method": "manual: the photograph lies inside the catalogued sheet, giving an upper bound of 24.0 um/px; 24.0 used",
+   "crop_centre_native_px": [
+    6502.6,
+    4962.4
+   ],
+   "native_window_px": 749,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q22.png",
+   "query_id": "q22",
+   "cls": "wood_engraving",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "2002.98.78",
+   "object_id": "124534",
+   "url": "https://www.nga.gov/collection/art-object-page.124534.html",
+   "artist": "Thomas Bewick",
+   "title": "The Old Man and His Sons",
+   "date_display": "c.1811-1818, published 1818 or 1823",
+   "begin_year": "1811",
+   "medium_catalogued": "wood engraving on China paper",
+   "dimensions_catalogued": "plate: 5.2 x 7.7 cm (2 1/16 x 3 1/16 in.)\r | sheet: 7.5 x 11.2 cm (2 15/16 x 4 7/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/7d30805d-489c-4e35-8e84-8665f4ca9300",
+   "image_px": [
+    3906,
+    2794
+   ],
+   "um_per_px_native": 21.9,
+   "scale_method": "ink bounding box matched to the catalogued block (plate) 5.2 x 7.7 cm; 21.9 um/px",
+   "crop_centre_native_px": [
+    2975.1,
+    1617.7
+   ],
+   "native_window_px": 821,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q23.png",
+   "query_id": "q23",
+   "cls": "wood_engraving",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "2007.291",
+   "object_id": 165555,
+   "url": "https://clevelandart.org/art/2007.291",
+   "artist": "Auguste Louis Lepère (French, 1849–1918)",
+   "title": "Fontainebleau Forest: The Cirque of Long-Rocher ",
+   "date_display": "1888",
+   "begin_year": 1888,
+   "medium_catalogued": "wood engraving",
+   "dimensions_catalogued": "Sheet: 17 x 22.5 cm (6 11/16 x 8 7/8 in.); Platemark: 8.1 x 16 cm (3 3/16 x 6 5/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2007.291/2007.291_full.tif",
+   "image_px": [
+    5153,
+    2912
+   ],
+   "um_per_px_native": 34.2,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 34.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4492.0,
+    1721.7
+   ],
+   "native_window_px": 526,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q24.png",
+   "query_id": "q24",
+   "cls": "lithograph",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1925.1016",
+   "object_id": 107019,
+   "url": "https://clevelandart.org/art/1925.1016",
+   "artist": "Honoré Daumier (French, 1808–1879); Destouches; Mon. Martinet, r. Rivoli, et 41 r. Vivienne",
+   "title": "Are you not ordering anything?...",
+   "date_display": "1865",
+   "begin_year": 1865,
+   "medium_catalogued": "lithograph",
+   "dimensions_catalogued": "Sheet: 36 x 27.4 cm (14 3/16 x 10 13/16 in.); Image: 24.7 x 22.8 cm (9 3/4 x 9 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1925.1016/1925.1016_full.tif",
+   "image_px": [
+    9876,
+    12607
+   ],
+   "um_per_px_native": 30.3,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.015 (log ratio); 30.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5477.3,
+    5141.1
+   ],
+   "native_window_px": 594,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q25.png",
+   "query_id": "q25",
+   "cls": "engraving",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.526",
+   "object_id": "38164",
+   "url": "https://www.nga.gov/collection/art-object-page.38164.html",
+   "artist": "Andries Jacobsz Stock",
+   "title": "Jacob de Gheyn",
+   "date_display": "1610",
+   "begin_year": "1610",
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "sheet: 20.2 × 12.1 cm (7 15/16 × 4 3/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/7f3fe8a4-c823-4b5a-bcdd-d8d642f7eb6d",
+   "image_px": [
+    7142,
+    11753
+   ],
+   "um_per_px_native": 17.3,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.009 (log ratio); 17.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6397.4,
+    4467.4
+   ],
+   "native_window_px": 1038,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q26.png",
+   "query_id": "q26",
+   "cls": "mezzotint",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.1128",
+   "object_id": "38766",
+   "url": "https://www.nga.gov/collection/art-object-page.38766.html",
+   "artist": "John Smith after Jan van der Vaart",
+   "title": "Charles Seymour, Sixth Duke of Somerset",
+   "date_display": "",
+   "begin_year": "1652",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "sheet: 24.1 × 18.2 cm (9 1/2 × 7 3/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/895995ea-959e-49ab-9bc2-cc038016f8e9",
+   "image_px": [
+    9017,
+    11866
+   ],
+   "um_per_px_native": 20.4,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.001 (log ratio); 20.4 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3302.3,
+    5764.2
+   ],
+   "native_window_px": 881,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q27.png",
+   "query_id": "q27",
+   "cls": "woodcut",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.1.69",
+   "object_id": "37105",
+   "url": "https://www.nga.gov/collection/art-object-page.37105.html",
+   "artist": "Hendrik Goltzius",
+   "title": "Standing Young Man with a Cane",
+   "date_display": "probably c. 1588",
+   "begin_year": "1588",
+   "medium_catalogued": "woodcut",
+   "dimensions_catalogued": "block: 11 × 6.3 cm (4 5/16 × 2 1/2 in.)\r | sheet: 11.5 × 7 cm (4 1/2 × 2 3/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/138c0386-8d2a-48d6-aaa6-f65e917e4bb9",
+   "image_px": [
+    2666,
+    4368
+   ],
+   "um_per_px_native": 26.3,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.003 (log ratio); 26.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1241.9,
+    1540.6
+   ],
+   "native_window_px": 684,
+   "second_museum_records": [
+    {
+     "museum": "CMA",
+     "accession": "1926.459",
+     "title": "Young Man Standing with a Cane",
+     "medium": "woodcut on blue paper",
+     "url": "https://clevelandart.org/art/1926.459"
+    }
+   ]
+  },
+  {
+   "file": "queries/q28.png",
+   "query_id": "q28",
+   "cls": "lithograph",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "2015.109",
+   "object_id": 172470,
+   "url": "https://clevelandart.org/art/2015.109",
+   "artist": "George Barnard (British, 1807–1890); Hullmandel",
+   "title": "Voyages pittoresques et romantiques dans l'ancienne France (Languedoc II, part I): Castelnaudary",
+   "date_display": "1835",
+   "begin_year": 1835,
+   "medium_catalogued": "lithograph",
+   "dimensions_catalogued": "Image: 17.8 x 24.6 cm (7 x 9 11/16 in.); Sheet: 22.5 x 29.5 cm (8 7/8 x 11 5/8 in.); Matted: 43.2 x 48.1 cm (17 x 18 15/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2015.109/2015.109_full.tif",
+   "image_px": [
+    10090,
+    7802
+   ],
+   "um_per_px_native": 29.0,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.014 (log ratio); 29.0 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    2657.0,
+    4047.2
+   ],
+   "native_window_px": 620,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q29.png",
+   "query_id": "q29",
+   "cls": "engraving",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.949",
+   "object_id": "38587",
+   "url": "https://www.nga.gov/collection/art-object-page.38587.html",
+   "artist": "Philip Galle",
+   "title": "Abraham Ortelius (Wortels)",
+   "date_display": "",
+   "begin_year": "1537",
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "sheet: 32.5 × 22.2 cm (12 13/16 × 8 3/4 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/b55c5ac7-c1ef-4a46-a74d-2b1693ce7df2",
+   "image_px": [
+    9202,
+    13494
+   ],
+   "um_per_px_native": 24.1,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 24.1 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    7784.6,
+    8965.8
+   ],
+   "native_window_px": 746,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q30.png",
+   "query_id": "q30",
+   "cls": "drypoint",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1980.45.807",
+   "object_id": "58519",
+   "url": "https://www.nga.gov/collection/art-object-page.58519.html",
+   "artist": "Ernest Haskell",
+   "title": "Head of a Woman (Emma)",
+   "date_display": "c. 1918 - 1925",
+   "begin_year": "1913",
+   "medium_catalogued": "drypoint on laid paper",
+   "dimensions_catalogued": "plate: 8.6 × 6.7 cm (3 3/8 × 2 5/8 in.)\r | sheet (irreg.): 12.9 × 11.5 cm (5 1/16 × 4 1/2 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/7076a304-0e8d-48c3-ac0c-10daa8f3bd27",
+   "image_px": [
+    3721,
+    4609
+   ],
+   "um_per_px_native": 19.6,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.018 (log ratio); 19.6 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    1094.4,
+    2607.4
+   ],
+   "native_window_px": 917,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q31.png",
+   "query_id": "q31",
+   "cls": "lithograph",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "2008.182",
+   "object_id": 166344,
+   "url": "https://clevelandart.org/art/2008.182",
+   "artist": "Auguste Raffet (French, 1804–1860)",
+   "title": "Lithographic Album of 1837: Half-Battalion at Left…Aim!...Fire!...Load ",
+   "date_display": "1836",
+   "begin_year": 1836,
+   "medium_catalogued": "lithograph",
+   "dimensions_catalogued": "Sheet: 28.5 x 38.8 cm (11 1/4 x 15 1/4 in.); Image: 13.7 x 21.5 cm (5 3/8 x 8 7/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/2008.182/2008.182_full.tif",
+   "image_px": [
+    13059,
+    9609
+   ],
+   "um_per_px_native": 29.7,
+   "scale_method": "automatic: photo rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.002 (log ratio); 29.7 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    4701.2,
+    6137.7
+   ],
+   "native_window_px": 606,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q32.png",
+   "query_id": "q32",
+   "cls": "engraving",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.160",
+   "object_id": "37798",
+   "url": "https://www.nga.gov/collection/art-object-page.37798.html",
+   "artist": "Thomas Abiel Prior",
+   "title": "Hooker, Spenser, Lord Bacon, Ben Johnson",
+   "date_display": "",
+   "begin_year": "1809",
+   "medium_catalogued": "engraving",
+   "dimensions_catalogued": "sheet: 22.9 × 15 cm (9 × 5 7/8 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/84486222-a957-45c2-bdc8-b13a1f71ef83",
+   "image_px": [
+    7374,
+    11181
+   ],
+   "um_per_px_native": 20.6,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.006 (log ratio); 20.6 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3766.2,
+    4353.5
+   ],
+   "native_window_px": 872,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q33.png",
+   "query_id": "q33",
+   "cls": "etching",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1953.627",
+   "object_id": 130938,
+   "url": "https://clevelandart.org/art/1953.627",
+   "artist": "Albrecht Altdorfer (German, c. 1480–1538)",
+   "title": "Landscape with Two Pines",
+   "date_display": "1521–22",
+   "begin_year": 1521,
+   "medium_catalogued": "etching",
+   "dimensions_catalogued": "Platemark: 11.8 x 16.3 cm (4 5/8 x 6 7/16 in.); Sheet: 11.8 x 16.3 cm (4 5/8 x 6 7/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1953.627/1953.627_full.tif",
+   "image_px": [
+    7179,
+    5251
+   ],
+   "um_per_px_native": 23.8,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.003 (log ratio); 23.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5208.8,
+    3621.4
+   ],
+   "native_window_px": 755,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q34.png",
+   "query_id": "q34",
+   "cls": "drypoint",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "2016.132.1",
+   "object_id": "207938",
+   "url": "https://www.nga.gov/collection/art-object-page.207938.html",
+   "artist": "Lovis Corinth",
+   "title": "Milchwagen (Milk Wagon)",
+   "date_display": "1916",
+   "begin_year": "1916",
+   "medium_catalogued": "drypoint in black",
+   "dimensions_catalogued": "plate: 11.5 × 14.5 cm (4 1/2 × 5 11/16 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/a4963e8d-4eb6-4f3a-8f92-a937f111a32c",
+   "image_px": [
+    9687,
+    8151
+   ],
+   "um_per_px_native": 17.1,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.015 (log ratio); 17.1 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3535.8,
+    1872.8
+   ],
+   "native_window_px": 1050,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q35.png",
+   "query_id": "q35",
+   "cls": "woodcut",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1966.6",
+   "object_id": 142968,
+   "url": "https://clevelandart.org/art/1966.6",
+   "artist": "Hans Baldung (German, 1484/85–1545)",
+   "title": "Adam and Eve",
+   "date_display": "1519",
+   "begin_year": 1519,
+   "medium_catalogued": "woodcut",
+   "dimensions_catalogued": "Image: 25.2 x 9.7 cm (9 15/16 x 3 13/16 in.); Sheet: 25.2 x 9.7 cm (9 15/16 x 3 13/16 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1966.6/1966.6_full.tif",
+   "image_px": [
+    5286,
+    13050
+   ],
+   "um_per_px_native": 19.8,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.015 (log ratio); 19.8 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    3461.2,
+    9167.2
+   ],
+   "native_window_px": 908,
+   "second_museum_records": [
+    {
+     "museum": "NGA",
+     "accession": "1943.3.925",
+     "title": "Adam and Eve",
+     "medium": "woodcut",
+     "url": "https://www.nga.gov/collection/art-object-page.4143.html"
+    }
+   ]
+  },
+  {
+   "file": "queries/q36.png",
+   "query_id": "q36",
+   "cls": "etching",
+   "role": "query",
+   "museum": "CMA",
+   "accession": "1973.1074",
+   "object_id": 147182,
+   "url": "https://clevelandart.org/art/1973.1074",
+   "artist": "Max Klinger (German, 1857–1920)",
+   "title": "Cupid and Psyche: Psyche and Juno",
+   "date_display": "1880",
+   "begin_year": 1880,
+   "medium_catalogued": "etching",
+   "dimensions_catalogued": "Sheet: 7 x 10.3 cm (2 3/4 x 4 1/16 in.); Platemark: 6.5 x 9.8 cm (2 9/16 x 3 7/8 in.)",
+   "licence": "CC0 (CMA Open Access)",
+   "image_source": "https://openaccess-cdn.clevelandart.org/1973.1074/1973.1074_full.tif",
+   "image_px": [
+    4389,
+    3022
+   ],
+   "um_per_px_native": 25.2,
+   "scale_method": "automatic: inkbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.003 (log ratio); 25.2 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    625.5,
+    2137.2
+   ],
+   "native_window_px": 714,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q37.png",
+   "query_id": "q37",
+   "cls": "mezzotint",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "1950.14.592",
+   "object_id": "38230",
+   "url": "https://www.nga.gov/collection/art-object-page.38230.html",
+   "artist": "Giuseppi Filippo Liberati Marchi",
+   "title": "James Harrington, Esq.",
+   "date_display": "",
+   "begin_year": "1735",
+   "medium_catalogued": "mezzotint",
+   "dimensions_catalogued": "plate: 35.7 × 25.4 cm (14 1/16 × 10 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/56d04489-208c-4f46-bfcf-98882a64e4eb",
+   "image_px": [
+    9318,
+    12734
+   ],
+   "um_per_px_native": 30.3,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued plate dimensions (rotation 0); x/y scale agreement 0.008 (log ratio); 30.3 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    6102.3,
+    7492.6
+   ],
+   "native_window_px": 594,
+   "second_museum_records": []
+  },
+  {
+   "file": "queries/q38.png",
+   "query_id": "q38",
+   "cls": "drypoint",
+   "role": "query",
+   "museum": "NGA",
+   "accession": "2025.84.5",
+   "object_id": "232364",
+   "url": "https://www.nga.gov/collection/art-object-page.232364.html",
+   "artist": "Marcellin-Gilbert Desboutin",
+   "title": "Portrait of Berthe Morisot",
+   "date_display": "c. 1876",
+   "begin_year": "1871",
+   "medium_catalogued": "drypoint on wove paper",
+   "dimensions_catalogued": "plate: 26.5 × 17.7 cm (10 7/16 × 6 15/16 in.)\r | sheet: 40.9 × 28 cm (16 1/8 × 11 in.)",
+   "licence": "CC0 (NGA Open Access)",
+   "image_source": "https://api.nga.gov/iiif/057cd462-64fd-4584-be5a-15ed341b0152",
+   "image_px": [
+    8519,
+    12191
+   ],
+   "um_per_px_native": 33.5,
+   "scale_method": "automatic: sheetbox rectangle matched to catalogued sheet dimensions (rotation 0); x/y scale agreement 0.016 (log ratio); 33.5 um/px; rectangle checked visually",
+   "crop_centre_native_px": [
+    5655.6,
+    7869.2
+   ],
+   "native_window_px": 537,
+   "second_museum_records": []
+  }
+ ],
+ "corroboration_conflicts_excluded": {
+  "CMA:1971.30": "1942.5.41"
+ }
+}

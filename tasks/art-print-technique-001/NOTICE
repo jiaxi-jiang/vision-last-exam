@@ -1,0 +1,22 @@
+art-print-technique-001 uses open-access images from:
+
+  National Gallery of Art, Washington — NGA Open Access (open data:
+  https://github.com/NationalGalleryOfArt/opendata ; images via https://api.nga.gov/iiif/).
+  NGA designates its open-access images as public domain under Creative Commons Zero (CC0).
+  43 prints.
+
+  The Cleveland Museum of Art — Open Access (https://openaccess-api.clevelandart.org/).
+  Records used carry share_license_status "CC0"; CMA releases these images under
+  Creative Commons Zero (CC0).
+  25 prints.
+
+License: CC0 1.0 Universal Public Domain Dedication,
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Changes made: 98 crops (38 queries, 60 references) were cut from the full-resolution museum
+images of 68 prints, converted to grayscale, reduced (Lanczos) to a common scale of 35 um per
+pixel using the catalogued dimensions, cropped to 512 x 512 px, contrast-stretched (0.5th/99.5th
+percentiles to grey levels 20/235) and re-saved as metadata-free 8-bit PNGs under new names;
+catalogued media were mapped to eight class strings (e.g. "etching on laid paper" -> "etching",
+"stipple engraving" -> "stipple", "wood engraving" -> "wood_engraving"). Object records are listed
+in authoring/selection_manifest.json.

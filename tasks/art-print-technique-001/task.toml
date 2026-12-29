@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-print-technique-001"
+version = "0.1.0"
+description = "Printmaking-technique identification of 38 real museum prints from one grayscale close-up crop each (512 x 512 px at a common 35 um/px), among eight techniques (engraving, etching, drypoint, mezzotint, stipple engraving, crayon lithograph, woodcut, wood engraving), given 6-8 labelled reference crops per class from other prints; ground truth is each museum's catalogued single technique"
+keywords = ["vle", "superhuman-vision", "arts", "art-history", "printmaking", "connoisseurship", "intaglio", "relief-printing", "lithography", "micro-texture", "fine-grained-classification", "D10", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "National Gallery of Art Open Access; Cleveland Museum of Art Open Access"
+source_id = "68 prints (NGA open-data objects/published_images and Cleveland Open Access API records); accession numbers, object URLs and image URLs listed in authoring/selection_manifest.json"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 98
+image_resolution = "512x512 px 8-bit grayscale at a common 35 um/px (17.9 mm square on the print)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 38 query IDs are mapped to exactly their ground-truth class string among the eight allowed classes, with the exact query key set; any malformed answer scores 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
