@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-gymnastics-elements-001"
+version = "0.1.0"
+description = "Name the exact artistic-gymnastics element in each of 43 silent, graphics-free broadcast clips of elite women's competition (11 vaults, 11 bars, 10 beam, 11 floor) from a closed 182-code FIG-derived vocabulary: vault entry family and twist count (Yurchenko, Yurchenko half-on, Tsukahara, handspring; 0-2.5 twists), floor and beam saltos (1.5/2/2.5/3 twists, tuck/pike/layout, full-in vs double-double, step-out vs legs together), bars circles, Tkachev/Jaeger releases in straddle vs pike and double-salto dismounts; ground truth from FineGym element labels screened against the video"
+keywords = ["vle", "superhuman-vision", "competitive-sports", "artistic-gymnastics", "element-recognition", "twist-counting", "fine-grained-action", "silent-video", "D07", "sport"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "YouTube (World Gymnastics Channel, USA Gymnastics, British Gymnastics and Спортивная гимнастика России (Russian artistic gymnastics) official channels)"
+source_id = "AZ4wWG6Rcak, BQhX6F3gpp8, EizeIkrDtQk, GF8D7Dx2mhs, Gng3ezTNGog, IP96HTdCvWs, MDxIRDDWw1w, P31Ht3H76ok, TXpgPT5Jdiw, VWsVUnoyUoA, X4CY5MZwI9I, YesOPAkCA40, gDmmqalpisc, mgtMKd072Pg, nEoD3t5O3Hg, nSDRagdrJ-A (per-clip offsets in authoring/selection_manifest.json); labels: FineGym v1.1 gym288 (CC BY-NC 4.0)"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "public_broadcast_exception"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 25
+video_duration_sec = 129.9
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 43 clip IDs map to exactly their ground-truth element code (case-sensitive, one of the 182 vocabulary codes), with the exact clip key set; any malformed answer scores 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

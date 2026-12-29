@@ -1,0 +1,40 @@
+sport-gymnastics-elements-001 uses short excerpts of competition broadcasts published on YouTube by
+official gymnastics channels:
+
+  World Gymnastics Channel
+    nEoD3t5O3Hg  Individual Apparatus Finals - Day 1 - 2017 Artistic Gymnastics Worlds              (uploaded 2017-10-07)
+    EizeIkrDtQk  Individual Apparatus Finals - Day 2 - 2017 Artistic Gymnastics Worlds              (uploaded 2017-10-08)
+    GF8D7Dx2mhs  Women's All Around Final - 2017 Artistic Gymnastics Worlds                          (uploaded 2017-10-07)
+  USA Gymnastics
+    BQhX6F3gpp8  2017 Melbourne World Cup - Apparatus Finals - Day 2                                 (uploaded 2017-02-26)
+    gDmmqalpisc  2017 Baku World Cup - Day 2                                                         (uploaded 2017-03-22)
+    VWsVUnoyUoA  2017 London World Cup - Women's Competition                                         (uploaded 2017-04-08)
+    mgtMKd072Pg  2017 Paris World Challenge Cup - Event Finals (Part 1)                              (uploaded 2017-09-18)
+    X4CY5MZwI9I  2017 Cottbus World Cup - Finals - Day 1                                             (uploaded 2017-11-28)
+  British Gymnastics
+    nSDRagdrJ-A  2016 Senior All Around British Championships - FULL LIVE STREAM                     (uploaded 2016-04-12)
+    YesOPAkCA40  2017 FULL LIVE STREAM - Apparatus Finals - British Gymnastics Championships         (uploaded 2017-03-30)
+    AZ4wWG6Rcak  2017 ALL AROUND FINALS - FULL COVERAGE - British Gymnastics Championships           (uploaded 2017-03-31)
+  "Спортивная гимнастика России" (Russian artistic gymnastics channel)
+    TXpgPT5Jdiw  Russian Gymnastics Championships 2017. Women's AA Final                             (uploaded 2017-08-15)
+    Gng3ezTNGog  Чемпионат России 2018. Спортивная гимнастика. Женщины. Многоборье                   (uploaded 2018-06-21)
+    IP96HTdCvWs  Russian Gymnastics Cup 2018. Women's AA FINAL. Full HD broadcast                    (uploaded 2018-07-03)
+    MDxIRDDWw1w  Чемпионат России 2019. Спортивная гимнастика. Женщины. Многоборье                   (uploaded 2019-03-15)
+    P31Ht3H76ok  Чемпионат России 2019. Финалы в отдельных видах. 2 день.                            (uploaded 2019-03-19)
+
+The footage remains the property of the respective federations and their broadcast partners. It is
+used here under the standard YouTube licence, for non-commercial academic research and evaluation only.
+
+Changes made: 43 short excerpts (1.6-4.2 s each, 129.9 s in total) were cut from the live camera feed.
+Audio was never downloaded. Broadcaster logo bugs were covered with fixed black rectangles, and arena
+screens showing the gymnast's name were covered with black boxes that follow the scene. The video was
+scaled to 1280x720, re-encoded as H.264 at the native frame rate (25 or 30 fps), and stripped of
+container metadata. Clips were renamed c01-c43 in shuffled order.
+
+The element labels (ground truth) and the element vocabulary come from FineGym v1.1
+(D. Shao, Y. Zhao, B. Dai, D. Lin, "FineGym: A Hierarchical Video Dataset for Fine-grained Action
+Understanding", CVPR 2020; https://sdolivia.github.io/FineGym/), released under the Creative Commons
+Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0). Changes: the gym288 element
+classes of ten element groups were renumbered into apparatus-prefixed codes (VT01-VT40, FX01-FX35,
+BB01-BB53, UB01-UB54); class names are reproduced with the apparatus prefix removed and whitespace
+normalised; 43 labelled segments were selected and their labels mapped to these codes.

@@ -1,0 +1,1622 @@
+{
+ "task": "vle/sport-gymnastics-elements-001",
+ "n_clips": 43,
+ "clips": [
+  {
+   "clip": "c01",
+   "code": "FX22",
+   "element": "salto backward stretched with 2 twist",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 117,
+    "name": "(FX) salto backward stretched with 2 twist",
+    "set": "FX back salto",
+    "split": "train",
+    "event_key": "E_005718_005816",
+    "segment_key": "A_0093_0094",
+    "element_abs_sec": [
+     5811.7,
+     5813.1
+    ]
+   },
+   "source": {
+    "video_id": "TXpgPT5Jdiw",
+    "channel": "Спортивная гимнастика России",
+    "title": "Russian Gymnastics Championships 2017. Women's AA Final",
+    "upload_date": "20170815",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    5810.7,
+    5813.3
+   ],
+   "n_frames": 65,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "one stretched twisting back salto, landing facing back along the pass (integer count); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "F2"
+  },
+  {
+   "clip": "c02",
+   "code": "UB03",
+   "element": "pike sole circle backward with 0.5 turn to handstand",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 234,
+    "name": "(UB) pike sole circle backward with 0.5 turn to handstand",
+    "set": "UB circle",
+    "split": "train",
+    "event_key": "E_005115_005154",
+    "segment_key": "A_0008_0010",
+    "element_abs_sec": [
+     5123.88,
+     5125.88
+    ]
+   },
+   "source": {
+    "video_id": "mgtMKd072Pg",
+    "channel": "USA Gymnastics",
+    "title": "2017 Paris World Challenge Cup - Event Finals (Part 1)",
+    "upload_date": "20170918",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    5122.88,
+    5126.24
+   ],
+   "n_frames": 84,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "pike sole circle backward on the bar finishing with a half turn to handstand",
+   "review_tag": "U7"
+  },
+  {
+   "clip": "c03",
+   "code": "BB13",
+   "element": "free aerial cartwheel landing in cross position",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 191,
+    "name": "(BB) free aerial cartwheel landing in cross position",
+    "set": "BB flight salto",
+    "split": "train",
+    "event_key": "E_003721_003812",
+    "segment_key": "A_0049_0050",
+    "element_abs_sec": [
+     3770.83,
+     3771.68
+    ]
+   },
+   "source": {
+    "video_id": "IP96HTdCvWs",
+    "channel": "Спортивная гимнастика России",
+    "title": "Russian Gymnastics Cup 2018. Women's AA FINAL. Full HD broadcast",
+    "upload_date": "20180703",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3769.83,
+    3771.43
+   ],
+   "n_frames": 40,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "free aerial cartwheel (no hand support) landing across the beam; ends at f39 before a second aerial element starts at f40",
+   "review_tag": "B8"
+  },
+  {
+   "clip": "c04",
+   "code": "VT31",
+   "element": "handspring forward on, piked salto forward with 0.5 turn off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 30,
+    "name": "(VT) handspring forward on, piked salto forward with 0.5 turn off",
+    "set": "vault",
+    "split": "val",
+    "event_key": "E_002485_002492",
+    "segment_key": "A_0000_0006",
+    "element_abs_sec": [
+     2485.85,
+     2492.25
+    ]
+   },
+   "source": {
+    "video_id": "AZ4wWG6Rcak",
+    "channel": "British Gymnastics",
+    "title": "2017 ALL AROUND FINALS - FULL COVERAGE - British Gymnastics Championships",
+    "upload_date": "20170331",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    2488.55,
+    2492.19
+   ],
+   "n_frames": 91,
+   "static_masks_xywh": [
+    [
+     1120,
+     0,
+     160,
+     66
+    ]
+   ],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "front handspring entry, one piked front salto with a half turn, landing facing the table; logo bug masked; ends at f104 before a name lower-third",
+   "review_tag": "V13"
+  },
+  {
+   "clip": "c05",
+   "code": "BB46",
+   "element": "salto backward stretched with 2.5 twist",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 224,
+    "name": "(BB) salto backward stretched with 2.5 twist",
+    "set": "BB dismount",
+    "split": "train",
+    "event_key": "E_007152_007237",
+    "segment_key": "A_0082_0084",
+    "element_abs_sec": [
+     7235.34,
+     7237.24
+    ]
+   },
+   "source": {
+    "video_id": "AZ4wWG6Rcak",
+    "channel": "British Gymnastics",
+    "title": "2017 ALL AROUND FINALS - FULL COVERAGE - British Gymnastics Championships",
+    "upload_date": "20170331",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    7234.34,
+    7237.02
+   ],
+   "n_frames": 67,
+   "static_masks_xywh": [
+    [
+     1120,
+     0,
+     160,
+     66
+    ]
+   ],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "beam dismount: one stretched twisting back salto; logo bug masked; ends at f66 before a name lower-third (from about f72); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "B4"
+  },
+  {
+   "clip": "c06",
+   "code": "BB06",
+   "element": "salto backward stretched-step out (feet land successively)",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 184,
+    "name": "(BB) salto backward stretched-step out (feet land successively)",
+    "set": "BB flight salto",
+    "split": "train",
+    "event_key": "E_004253_004343",
+    "segment_key": "A_0030_0031",
+    "element_abs_sec": [
+     4284.03,
+     4285.08
+    ]
+   },
+   "source": {
+    "video_id": "Gng3ezTNGog",
+    "channel": "Спортивная гимнастика России",
+    "title": "Чемпионат России 2018. Спортивная гимнастика. Женщины. Многоборье",
+    "upload_date": "20180621",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4283.03,
+    4285.47
+   ],
+   "n_frames": 61,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "back layout on the beam landing one foot after the other (step-out), no twist",
+   "review_tag": "B6"
+  },
+  {
+   "clip": "c07",
+   "code": "FX26",
+   "element": "salto backward stretched with 2.5 twist",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 121,
+    "name": "(FX) salto backward stretched with 2.5 twist",
+    "set": "FX back salto",
+    "split": "train",
+    "event_key": "E_006229_006328",
+    "segment_key": "A_0094_0096",
+    "element_abs_sec": [
+     6323.99,
+     6326.08
+    ]
+   },
+   "source": {
+    "video_id": "gDmmqalpisc",
+    "channel": "USA Gymnastics",
+    "title": "2017 Baku World Cup - Day 2",
+    "upload_date": "20170322",
+    "source_height": 1080,
+    "fps": 30.0
+   },
+   "clip_abs_sec": [
+    6322.99,
+    6325.823
+   ],
+   "n_frames": 85,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "one stretched twisting back salto, landing facing forward (half-integer count); arena display motion-blurred and illegible; 30 fps source; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "F3b"
+  },
+  {
+   "clip": "c08",
+   "code": "UB45",
+   "element": "(swing backward) double salto forward tucked",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 278,
+    "name": "(UB) (swing backward) double salto forward tucked",
+    "set": "UB dismount",
+    "split": "train",
+    "event_key": "E_002449_002487",
+    "segment_key": "A_0035_0037",
+    "element_abs_sec": [
+     2485.19,
+     2487.82
+    ]
+   },
+   "source": {
+    "video_id": "Gng3ezTNGog",
+    "channel": "Спортивная гимнастика России",
+    "title": "Чемпионат России 2018. Спортивная гимнастика. Женщины. Многоборье",
+    "upload_date": "20180621",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    2484.19,
+    2487.43
+   ],
+   "n_frames": 81,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "dismount: two forward saltos in tuck from a back swing",
+   "review_tag": "U4"
+  },
+  {
+   "clip": "c09",
+   "code": "FX29",
+   "element": "double salto backward tucked with 2 twist",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 124,
+    "name": "(FX) double salto backward tucked with 2 twist",
+    "set": "FX back salto",
+    "split": "val",
+    "event_key": "E_008917_009027",
+    "segment_key": "A_0033_0035",
+    "element_abs_sec": [
+     8951.4,
+     8953.32
+    ]
+   },
+   "source": {
+    "video_id": "EizeIkrDtQk",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 2 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171008",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    8950.4,
+    8953.48
+   ],
+   "n_frames": 77,
+   "static_masks_xywh": [],
+   "tracked_boxes": 1,
+   "keyframed_boxes": 0,
+   "screening": "two back saltos in tuck with twisting, landing facing back (integer count); arena name display covered by a tracked box; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "F9"
+  },
+  {
+   "clip": "c10",
+   "code": "FX31",
+   "element": "double salto backward tucked",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 126,
+    "name": "(FX) double salto backward tucked",
+    "set": "FX back salto",
+    "split": "val",
+    "event_key": "E_008733_008833",
+    "segment_key": "A_0086_0088",
+    "element_abs_sec": [
+     8820.23,
+     8822.29
+    ]
+   },
+   "source": {
+    "video_id": "BQhX6F3gpp8",
+    "channel": "USA Gymnastics",
+    "title": "2017 Melbourne World Cup - Apparatus Finals - Day 2",
+    "upload_date": "20170226",
+    "source_height": 1080,
+    "fps": 30.0
+   },
+   "clip_abs_sec": [
+    8819.23,
+    8822.263
+   ],
+   "n_frames": 91,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "two back saltos in tuck, no twist seen; 30 fps source",
+   "review_tag": "F5c"
+  },
+  {
+   "clip": "c11",
+   "code": "UB08",
+   "element": "giant circle backward with 1 turn to handstand",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 239,
+    "name": "(UB) giant circle backward with 1 turn to handstand",
+    "set": "UB circle",
+    "split": "train",
+    "event_key": "E_009642_009676",
+    "segment_key": "A_0017_0020",
+    "element_abs_sec": [
+     9659.33,
+     9662.11
+    ]
+   },
+   "source": {
+    "video_id": "X4CY5MZwI9I",
+    "channel": "USA Gymnastics",
+    "title": "2017 Cottbus World Cup - Finals - Day 1",
+    "upload_date": "20171128",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    9658.33,
+    9662.53
+   ],
+   "n_frames": 105,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "giant circle backward finishing with a full turn to handstand; still camera; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "U8"
+  },
+  {
+   "clip": "c12",
+   "code": "VT13",
+   "element": "round-off, flic-flac on, stretched salto backward with 1.5 turn off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 12,
+    "name": "(VT) round-off, flic-flac on, stretched salto backward with 1.5 turn off",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_000673_000680",
+    "segment_key": "A_0000_0006",
+    "element_abs_sec": [
+     673.64,
+     680.0
+    ]
+   },
+   "source": {
+    "video_id": "TXpgPT5Jdiw",
+    "channel": "Спортивная гимнастика России",
+    "title": "Russian Gymnastics Championships 2017. Women's AA Final",
+    "upload_date": "20170815",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    676.36,
+    680.0
+   ],
+   "n_frames": 91,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "Yurchenko entry and one stretched twisting back salto seen; landing with back to the table (half-integer count); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V3"
+  },
+  {
+   "clip": "c13",
+   "code": "UB51",
+   "element": "(swing forward) double salto backward stretched with 1 turn",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 284,
+    "name": "(UB) (swing forward) double salto backward stretched with 1 turn",
+    "set": "UB dismount",
+    "split": "train",
+    "event_key": "E_008293_008329",
+    "segment_key": "A_0032_0035",
+    "element_abs_sec": [
+     8326.39,
+     8329.24
+    ]
+   },
+   "source": {
+    "video_id": "X4CY5MZwI9I",
+    "channel": "USA Gymnastics",
+    "title": "2017 Cottbus World Cup - Finals - Day 1",
+    "upload_date": "20171128",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    8325.39,
+    8328.79
+   ],
+   "n_frames": 85,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "dismount: two back saltos in pike, no twist; jumbotron shows the live feed only",
+   "review_tag": "U3"
+  },
+  {
+   "clip": "c14",
+   "code": "VT11",
+   "element": "round-off, flic-flac on, stretched salto backward with 2 turn off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 10,
+    "name": "(VT) round-off, flic-flac on, stretched salto backward with 2 turn off",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_004456_004463",
+    "segment_key": "A_0000_0007",
+    "element_abs_sec": [
+     4456.16,
+     4463.12
+    ]
+   },
+   "source": {
+    "video_id": "nSDRagdrJ-A",
+    "channel": "British Gymnastics",
+    "title": "2016 Senior All Around British Championships - FULL LIVE STREAM",
+    "upload_date": "20160412",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4459.48,
+    4463.04
+   ],
+   "n_frames": 89,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "Yurchenko entry and one stretched twisting back salto seen; landing facing the table (integer count); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V5"
+  },
+  {
+   "clip": "c15",
+   "code": "UB49",
+   "element": "(swing forward) double salto backward piked",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 282,
+    "name": "(UB) (swing forward) double salto backward piked",
+    "set": "UB dismount",
+    "split": "train",
+    "event_key": "E_001390_001425",
+    "segment_key": "A_0032_0034",
+    "element_abs_sec": [
+     1422.78,
+     1425.28
+    ]
+   },
+   "source": {
+    "video_id": "IP96HTdCvWs",
+    "channel": "Спортивная гимнастика России",
+    "title": "Russian Gymnastics Cup 2018. Women's AA FINAL. Full HD broadcast",
+    "upload_date": "20180703",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    1421.78,
+    1425.18
+   ],
+   "n_frames": 85,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "dismount: two back saltos in pike, no twist",
+   "review_tag": "U5"
+  },
+  {
+   "clip": "c16",
+   "code": "FX30",
+   "element": "double salto backward tucked with 1 twist",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 125,
+    "name": "(FX) double salto backward tucked with 1 twist",
+    "set": "FX back salto",
+    "split": "train",
+    "event_key": "E_006840_006940",
+    "segment_key": "A_0019_0021",
+    "element_abs_sec": [
+     6859.75,
+     6861.77
+    ]
+   },
+   "source": {
+    "video_id": "GF8D7Dx2mhs",
+    "channel": "World Gymnastics Channel",
+    "title": "Women’s All Around Final - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171007",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    6858.75,
+    6861.67
+   ],
+   "n_frames": 73,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "two back saltos in tuck with twisting in the first salto, landing facing back (integer count); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "F8"
+  },
+  {
+   "clip": "c17",
+   "code": "BB37",
+   "element": "double salto backward tucked",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 215,
+    "name": "(BB) double salto backward tucked",
+    "set": "BB dismount",
+    "split": "train",
+    "event_key": "E_005490_005584",
+    "segment_key": "A_0092_0094",
+    "element_abs_sec": [
+     5582.97,
+     5584.92
+    ]
+   },
+   "source": {
+    "video_id": "GF8D7Dx2mhs",
+    "channel": "World Gymnastics Channel",
+    "title": "Women’s All Around Final - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171007",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    5581.97,
+    5585.05
+   ],
+   "n_frames": 77,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "beam dismount: two back saltos in tuck, no twist",
+   "review_tag": "B1"
+  },
+  {
+   "clip": "c18",
+   "code": "VT15",
+   "element": "round-off, flic-flac on, stretched salto backward with 2.5 turn off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 14,
+    "name": "(VT) round-off, flic-flac on, stretched salto backward with 2.5 turn off",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_004105_004114",
+    "segment_key": "A_0000_0009",
+    "element_abs_sec": [
+     4105.65,
+     4114.09
+    ]
+   },
+   "source": {
+    "video_id": "nEoD3t5O3Hg",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 1 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171007",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4109.12,
+    4113.16
+   ],
+   "n_frames": 101,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "starts at f12 (camera cut at f11 from a face close-up); Yurchenko entry, one stretched twisting back salto, landing with back to the table (half-integer count); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V6"
+  },
+  {
+   "clip": "c19",
+   "code": "FX20",
+   "element": "double salto backward stretched",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 115,
+    "name": "(FX) double salto backward stretched",
+    "set": "FX back salto",
+    "split": "train",
+    "event_key": "E_004800_004902",
+    "segment_key": "A_0025_0026",
+    "element_abs_sec": [
+     4825.13,
+     4826.69
+    ]
+   },
+   "source": {
+    "video_id": "IP96HTdCvWs",
+    "channel": "Спортивная гимнастика России",
+    "title": "Russian Gymnastics Cup 2018. Women's AA FINAL. Full HD broadcast",
+    "upload_date": "20180703",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4824.13,
+    4826.73
+   ],
+   "n_frames": 65,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "two back saltos in a straight (stretched) body, no twist seen",
+   "review_tag": "F7b"
+  },
+  {
+   "clip": "c20",
+   "code": "BB08",
+   "element": "salto backward stretched with legs together",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 186,
+    "name": "(BB) salto backward stretched with legs together",
+    "set": "BB flight salto",
+    "split": "train",
+    "event_key": "E_003204_003293",
+    "segment_key": "A_0050_0051",
+    "element_abs_sec": [
+     3254.86,
+     3255.76
+    ]
+   },
+   "source": {
+    "video_id": "P31Ht3H76ok",
+    "channel": "Спортивная гимнастика России",
+    "title": "Чемпионат России 2019. Финалы в отдельных видах. 2 день.",
+    "upload_date": "20190319",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3253.86,
+    3256.18
+   ],
+   "n_frames": 58,
+   "static_masks_xywh": [
+    [
+     1170,
+     30,
+     75,
+     105
+    ]
+   ],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "back layout on the beam landing on both feet together, no twist; federation logo masked",
+   "review_tag": "B7"
+  },
+  {
+   "clip": "c21",
+   "code": "FX27",
+   "element": "salto backward stretched with 1.5 twist",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 122,
+    "name": "(FX) salto backward stretched with 1.5 twist",
+    "set": "FX back salto",
+    "split": "val",
+    "event_key": "E_002768_002869",
+    "segment_key": "A_0075_0076",
+    "element_abs_sec": [
+     2844.35,
+     2845.11
+    ]
+   },
+   "source": {
+    "video_id": "AZ4wWG6Rcak",
+    "channel": "British Gymnastics",
+    "title": "2017 ALL AROUND FINALS - FULL COVERAGE - British Gymnastics Championships",
+    "upload_date": "20170331",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    2843.35,
+    2845.07
+   ],
+   "n_frames": 43,
+   "static_masks_xywh": [
+    [
+     1120,
+     0,
+     160,
+     66
+    ]
+   ],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "one stretched twisting back salto; ends at f42 because a round-off follows the landing; logo bug masked; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "F1b"
+  },
+  {
+   "clip": "c22",
+   "code": "UB33",
+   "element": "counter piked over high bar to hang",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 264,
+    "name": "(UB) counter piked over high bar to hang",
+    "set": "UB flight same bar",
+    "split": "train",
+    "event_key": "E_003247_003290",
+    "segment_key": "A_0009_0010",
+    "element_abs_sec": [
+     3257.32,
+     3258.39
+    ]
+   },
+   "source": {
+    "video_id": "VWsVUnoyUoA",
+    "channel": "USA Gymnastics",
+    "title": "2017 London World Cup - Women's Competition",
+    "upload_date": "20170408",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3256.32,
+    3258.76
+   ],
+   "n_frames": 61,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "counter (Tkachev-type) release over the high bar in pike, regrasp",
+   "review_tag": "U11"
+  },
+  {
+   "clip": "c23",
+   "code": "VT16",
+   "element": "round-off, flic-flac on, stretched salto backward off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 15,
+    "name": "(VT) round-off, flic-flac on, stretched salto backward off",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_000868_000877",
+    "segment_key": "A_0000_0008",
+    "element_abs_sec": [
+     869.03,
+     877.14
+    ]
+   },
+   "source": {
+    "video_id": "MDxIRDDWw1w",
+    "channel": "Спортивная гимнастика России",
+    "title": "Чемпионат России 2019. Спортивная гимнастика. Женщины. Многоборье",
+    "upload_date": "20190315",
+    "source_height": 1080,
+    "fps": 30.0
+   },
+   "clip_abs_sec": [
+    872.693,
+    876.327
+   ],
+   "n_frames": 109,
+   "static_masks_xywh": [
+    [
+     1170,
+     30,
+     75,
+     105
+    ]
+   ],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "Yurchenko entry (round-off onto board, back handspring onto table) and one stretched back salto seen; untwisted landing facing the table; federation logo masked; ends at f124 before a judges' monitor enters",
+   "review_tag": "V1b"
+  },
+  {
+   "clip": "c24",
+   "code": "FX12",
+   "element": "salto forward stretched with 1 twist",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 107,
+    "name": "(FX) salto forward stretched with 1 twist",
+    "set": "FX front salto",
+    "split": "val",
+    "event_key": "E_010095_010195",
+    "segment_key": "A_0081_0082",
+    "element_abs_sec": [
+     10177.37,
+     10178.09
+    ]
+   },
+   "source": {
+    "video_id": "EizeIkrDtQk",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 2 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171008",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    10176.37,
+    10178.13
+   ],
+   "n_frames": 44,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "one stretched front salto with twist; ends at f43 (landing f39-41, a round-off starts at f44); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "F10"
+  },
+  {
+   "clip": "c25",
+   "code": "VT12",
+   "element": "round-off, flic-flac on, stretched salto backward with 1 turn off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 11,
+    "name": "(VT) round-off, flic-flac on, stretched salto backward with 1 turn off",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_005863_005871",
+    "segment_key": "A_0000_0007",
+    "element_abs_sec": [
+     5864.42,
+     5871.2
+    ]
+   },
+   "source": {
+    "video_id": "X4CY5MZwI9I",
+    "channel": "USA Gymnastics",
+    "title": "2017 Cottbus World Cup - Finals - Day 1",
+    "upload_date": "20171128",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    5866.74,
+    5870.54
+   ],
+   "n_frames": 95,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "Yurchenko entry and one stretched twisting back salto seen; landing facing the table (integer twist count); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V2"
+  },
+  {
+   "clip": "c26",
+   "code": "VT20",
+   "element": "tsukahara stretched with 1 turn",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 19,
+    "name": "(VT) tsukahara stretched with 1 turn",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_005370_005377",
+    "segment_key": "A_0000_0006",
+    "element_abs_sec": [
+     5371.01,
+     5377.2
+    ]
+   },
+   "source": {
+    "video_id": "X4CY5MZwI9I",
+    "channel": "USA Gymnastics",
+    "title": "2017 Cottbus World Cup - Finals - Day 1",
+    "upload_date": "20171128",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    5373.93,
+    5377.33
+   ],
+   "n_frames": 85,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "Tsukahara entry (round-off/half turn onto table) and one stretched twisting back salto; landing facing the table; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V9"
+  },
+  {
+   "clip": "c27",
+   "code": "FX26",
+   "element": "salto backward stretched with 2.5 twist",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 121,
+    "name": "(FX) salto backward stretched with 2.5 twist",
+    "set": "FX back salto",
+    "split": "train",
+    "event_key": "E_005905_006003",
+    "segment_key": "A_0042_0043",
+    "element_abs_sec": [
+     5947.86,
+     5948.78
+    ]
+   },
+   "source": {
+    "video_id": "TXpgPT5Jdiw",
+    "channel": "Спортивная гимнастика России",
+    "title": "Russian Gymnastics Championships 2017. Women's AA Final",
+    "upload_date": "20170815",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    5946.86,
+    5948.9
+   ],
+   "n_frames": 51,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "one stretched twisting back salto; ends at f50, before the punch front that follows (half-integer landing, facing forward); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "F3"
+  },
+  {
+   "clip": "c28",
+   "code": "UB35",
+   "element": "(swing backward or front support) salto forward straddled to hang on high bar",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 266,
+    "name": "(UB) (swing backward or front support) salto forward straddled to hang on high bar",
+    "set": "UB flight same bar",
+    "split": "train",
+    "event_key": "E_004401_004434",
+    "segment_key": "A_0008_0009",
+    "element_abs_sec": [
+     4409.76,
+     4411.31
+    ]
+   },
+   "source": {
+    "video_id": "YesOPAkCA40",
+    "channel": "British Gymnastics",
+    "title": "2017 FULL LIVE STREAM - Apparatus Finals - British Gymnastics Championships",
+    "upload_date": "20170330",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4408.76,
+    4411.72
+   ],
+   "n_frames": 74,
+   "static_masks_xywh": [
+    [
+     1040,
+     20,
+     200,
+     85
+    ]
+   ],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "forward salto release (Jaeger-type) in straddle, regrasp on the high bar; logo bug masked; arena ranking board illegible",
+   "review_tag": "U12"
+  },
+  {
+   "clip": "c29",
+   "code": "VT19",
+   "element": "tsukahara stretched with 2 turn",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 18,
+    "name": "(VT) tsukahara stretched with 2 turn",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_004208_004216",
+    "segment_key": "A_0000_0008",
+    "element_abs_sec": [
+     4208.82,
+     4216.77
+    ]
+   },
+   "source": {
+    "video_id": "nEoD3t5O3Hg",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 1 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171007",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4212.74,
+    4216.46
+   ],
+   "n_frames": 93,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "Tsukahara entry and one stretched twisting back salto; landing facing the table; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V10"
+  },
+  {
+   "clip": "c30",
+   "code": "FX03",
+   "element": "arabian double salto tucked",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 98,
+    "name": "(FX) arabian double salto tucked",
+    "set": "FX front salto",
+    "split": "train",
+    "event_key": "E_007670_007778",
+    "segment_key": "A_0032_0034",
+    "element_abs_sec": [
+     7702.86,
+     7704.44
+    ]
+   },
+   "source": {
+    "video_id": "VWsVUnoyUoA",
+    "channel": "USA Gymnastics",
+    "title": "2017 London World Cup - Women's Competition",
+    "upload_date": "20170408",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    7701.86,
+    7704.46
+   ],
+   "n_frames": 65,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "arabian entry (half turn into a forward double salto) in tuck; two saltos",
+   "review_tag": "F12"
+  },
+  {
+   "clip": "c31",
+   "code": "BB41",
+   "element": "double salto backward piked",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 219,
+    "name": "(BB) double salto backward piked",
+    "set": "BB dismount",
+    "split": "train",
+    "event_key": "E_003994_004087",
+    "segment_key": "A_0090_0092",
+    "element_abs_sec": [
+     4085.21,
+     4087.28
+    ]
+   },
+   "source": {
+    "video_id": "EizeIkrDtQk",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 2 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171008",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4084.21,
+    4087.29
+   ],
+   "n_frames": 77,
+   "static_masks_xywh": [],
+   "tracked_boxes": 2,
+   "keyframed_boxes": 0,
+   "screening": "beam dismount: two back saltos in pike, no twist; arena name displays covered by tracked boxes",
+   "review_tag": "B2"
+  },
+  {
+   "clip": "c32",
+   "code": "FX21",
+   "element": "salto backward stretched with 3 twist",
+   "apparatus": "floor exercise",
+   "finegym": {
+    "gym288_clabel": 116,
+    "name": "(FX) salto backward stretched with 3 twist",
+    "set": "FX back salto",
+    "split": "train",
+    "event_key": "E_005209_005311",
+    "segment_key": "A_0073_0075",
+    "element_abs_sec": [
+     5283.62,
+     5285.18
+    ]
+   },
+   "source": {
+    "video_id": "IP96HTdCvWs",
+    "channel": "Спортивная гимнастика России",
+    "title": "Russian Gymnastics Cup 2018. Women's AA FINAL. Full HD broadcast",
+    "upload_date": "20180703",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    5282.62,
+    5285.38
+   ],
+   "n_frames": 69,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "one stretched twisting back salto, landing facing back (integer count); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "F4"
+  },
+  {
+   "clip": "c33",
+   "code": "VT01",
+   "element": "round-off, flic-flac with 0.5 turn on, stretched salto forward with 1.5 turn off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 0,
+    "name": "(VT) round-off, flic-flac with 0.5 turn on, stretched salto forward with 1.5 turn off",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_003600_003607",
+    "segment_key": "A_0000_0006",
+    "element_abs_sec": [
+     3600.09,
+     3606.39
+    ]
+   },
+   "source": {
+    "video_id": "nEoD3t5O3Hg",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 1 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171007",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3602.67,
+    3606.51
+   ],
+   "n_frames": 96,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "starts at f5 (cut at f4); Yurchenko half-on entry and one stretched twisting front salto; landing facing the table; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V12"
+  },
+  {
+   "clip": "c34",
+   "code": "VT28",
+   "element": "handspring forward on, stretched salto forward with 1.5 turn off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 27,
+    "name": "(VT) handspring forward on, stretched salto forward with 1.5 turn off",
+    "set": "vault",
+    "split": "val",
+    "event_key": "E_000844_000852",
+    "segment_key": "A_0000_0007",
+    "element_abs_sec": [
+     844.96,
+     852.01
+    ]
+   },
+   "source": {
+    "video_id": "Gng3ezTNGog",
+    "channel": "Спортивная гимнастика России",
+    "title": "Чемпионат России 2018. Спортивная гимнастика. Женщины. Многоборье",
+    "upload_date": "20180621",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    847.77,
+    851.41
+   ],
+   "n_frames": 91,
+   "static_masks_xywh": [],
+   "tracked_boxes": 1,
+   "keyframed_boxes": 2,
+   "screening": "front handspring entry and one stretched twisting front salto; landing facing the table; two runway name monitors covered with keyframed boxes during the whip pan and a tracked box afterwards (checked frame by frame); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V11"
+  },
+  {
+   "clip": "c35",
+   "code": "UB36",
+   "element": "(swing backward) salto forward piked to hang on high bar",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 267,
+    "name": "(UB) (swing backward) salto forward piked to hang on high bar",
+    "set": "UB flight same bar",
+    "split": "train",
+    "event_key": "E_003247_003290",
+    "segment_key": "A_0004_0005",
+    "element_abs_sec": [
+     3251.7,
+     3253.08
+    ]
+   },
+   "source": {
+    "video_id": "VWsVUnoyUoA",
+    "channel": "USA Gymnastics",
+    "title": "2017 London World Cup - Women's Competition",
+    "upload_date": "20170408",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3250.7,
+    3253.5
+   ],
+   "n_frames": 70,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "forward salto release (Jaeger-type) in pike, regrasp on the high bar",
+   "review_tag": "U13"
+  },
+  {
+   "clip": "c36",
+   "code": "BB15",
+   "element": "salto forward tucked to cross stand",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 193,
+    "name": "(BB) salto forward tucked to cross stand",
+    "set": "BB flight salto",
+    "split": "train",
+    "event_key": "E_004488_004590",
+    "segment_key": "A_0066_0067",
+    "element_abs_sec": [
+     4555.48,
+     4556.16
+    ]
+   },
+   "source": {
+    "video_id": "EizeIkrDtQk",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 2 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171008",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4554.48,
+    4556.52
+   ],
+   "n_frames": 51,
+   "static_masks_xywh": [],
+   "tracked_boxes": 2,
+   "keyframed_boxes": 0,
+   "screening": "front salto tucked landing across the beam; tracked boxes over the arena name display slightly overlap the beam, take-off feet (f20-f28) and landing (f38-f43) remain visible",
+   "review_tag": "B10"
+  },
+  {
+   "clip": "c37",
+   "code": "UB43",
+   "element": "(swing forward) double salto backward tucked with 1 turn",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 276,
+    "name": "(UB) (swing forward) double salto backward tucked with 1 turn",
+    "set": "UB dismount",
+    "split": "train",
+    "event_key": "E_002380_002457",
+    "segment_key": "A_0074_0076",
+    "element_abs_sec": [
+     2454.49,
+     2457.28
+    ]
+   },
+   "source": {
+    "video_id": "VWsVUnoyUoA",
+    "channel": "USA Gymnastics",
+    "title": "2017 London World Cup - Women's Competition",
+    "upload_date": "20170408",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    2453.49,
+    2457.13
+   ],
+   "n_frames": 91,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "dismount from high bar: two back saltos in tuck with a twist; ends at f90 (close-up cut at f102); exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "U1b"
+  },
+  {
+   "clip": "c38",
+   "code": "BB16",
+   "element": "salto forward piked to cross stand",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 194,
+    "name": "(BB) salto forward piked to cross stand",
+    "set": "BB flight salto",
+    "split": "val",
+    "event_key": "E_003742_003833",
+    "segment_key": "A_0033_0034",
+    "element_abs_sec": [
+     3775.8,
+     3776.56
+    ]
+   },
+   "source": {
+    "video_id": "EizeIkrDtQk",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 2 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171008",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3774.8,
+    3776.96
+   ],
+   "n_frames": 54,
+   "static_masks_xywh": [],
+   "tracked_boxes": 2,
+   "keyframed_boxes": 0,
+   "screening": "front salto piked landing across the beam; tracked boxes over the arena name display slightly overlap the beam, take-off and landing remain visible",
+   "review_tag": "B11"
+  },
+  {
+   "clip": "c39",
+   "code": "VT02",
+   "element": "round-off, flic-flac with 0.5 turn on, stretched salto forward with 0.5 turn off",
+   "apparatus": "vault",
+   "finegym": {
+    "gym288_clabel": 1,
+    "name": "(VT) round-off, flic-flac with 0.5 turn on, stretched salto forward with 0.5 turn off",
+    "set": "vault",
+    "split": "train",
+    "event_key": "E_003017_003026",
+    "segment_key": "A_0000_0008",
+    "element_abs_sec": [
+     3017.52,
+     3025.68
+    ]
+   },
+   "source": {
+    "video_id": "mgtMKd072Pg",
+    "channel": "USA Gymnastics",
+    "title": "2017 Paris World Challenge Cup - Event Finals (Part 1)",
+    "upload_date": "20170918",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3020.76,
+    3024.88
+   ],
+   "n_frames": 103,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "Yurchenko half-on entry (round-off, back handspring with 1/2 turn onto table) and one stretched front salto seen; landing facing the table; beam-side monitor shows a picture, not a name; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "V7"
+  },
+  {
+   "clip": "c40",
+   "code": "UB32",
+   "element": "counter straddle over high bar to hang",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 263,
+    "name": "(UB) counter straddle over high bar to hang",
+    "set": "UB flight same bar",
+    "split": "train",
+    "event_key": "E_000778_000865",
+    "segment_key": "A_0036_0037",
+    "element_abs_sec": [
+     814.96,
+     815.9
+    ]
+   },
+   "source": {
+    "video_id": "IP96HTdCvWs",
+    "channel": "Спортивная гимнастика России",
+    "title": "Russian Gymnastics Cup 2018. Women's AA FINAL. Full HD broadcast",
+    "upload_date": "20180703",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    813.96,
+    816.32
+   ],
+   "n_frames": 59,
+   "static_masks_xywh": [],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "counter (Tkachev-type) release over the high bar in straddle, regrasp",
+   "review_tag": "U10"
+  },
+  {
+   "clip": "c41",
+   "code": "UB52",
+   "element": "(swing forward) double salto backward stretched",
+   "apparatus": "uneven bars",
+   "finegym": {
+    "gym288_clabel": 285,
+    "name": "(UB) (swing forward) double salto backward stretched",
+    "set": "UB dismount",
+    "split": "val",
+    "event_key": "E_003963_003992",
+    "segment_key": "A_0026_0028",
+    "element_abs_sec": [
+     3990.23,
+     3992.36
+    ]
+   },
+   "source": {
+    "video_id": "AZ4wWG6Rcak",
+    "channel": "British Gymnastics",
+    "title": "2017 ALL AROUND FINALS - FULL COVERAGE - British Gymnastics Championships",
+    "upload_date": "20170331",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3989.23,
+    3992.47
+   ],
+   "n_frames": 81,
+   "static_masks_xywh": [
+    [
+     1120,
+     0,
+     160,
+     66
+    ]
+   ],
+   "tracked_boxes": 0,
+   "keyframed_boxes": 0,
+   "screening": "dismount: two back saltos in a stretched body, no twist; logo bug masked; arena ranking board illegible",
+   "review_tag": "U2b"
+  },
+  {
+   "clip": "c42",
+   "code": "BB43",
+   "element": "salto backward stretched with 2 twist",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 221,
+    "name": "(BB) salto backward stretched with 2 twist",
+    "set": "BB dismount",
+    "split": "train",
+    "event_key": "E_004741_004847",
+    "segment_key": "A_0103_0106",
+    "element_abs_sec": [
+     4844.96,
+     4847.04
+    ]
+   },
+   "source": {
+    "video_id": "EizeIkrDtQk",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 2 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171008",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    4843.96,
+    4847.04
+   ],
+   "n_frames": 77,
+   "static_masks_xywh": [],
+   "tracked_boxes": 2,
+   "keyframed_boxes": 0,
+   "screening": "beam dismount: one stretched twisting back salto; arena name displays covered by tracked boxes; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "B3"
+  },
+  {
+   "clip": "c43",
+   "code": "BB42",
+   "element": "salto backward stretched with 3 twist",
+   "apparatus": "balance beam",
+   "finegym": {
+    "gym288_clabel": 220,
+    "name": "(BB) salto backward stretched with 3 twist",
+    "set": "BB dismount",
+    "split": "val",
+    "event_key": "E_003531_003615",
+    "segment_key": "A_0080_0083",
+    "element_abs_sec": [
+     3612.07,
+     3614.96
+    ]
+   },
+   "source": {
+    "video_id": "EizeIkrDtQk",
+    "channel": "World Gymnastics Channel",
+    "title": "Individual Apparatus Finals - Day 2 - 2017 Artistic Gymnastics Worlds",
+    "upload_date": "20171008",
+    "source_height": 1080,
+    "fps": 25.0
+   },
+   "clip_abs_sec": [
+    3611.07,
+    3614.47
+   ],
+   "n_frames": 85,
+   "static_masks_xywh": [],
+   "tracked_boxes": 2,
+   "keyframed_boxes": 0,
+   "screening": "beam dismount: one stretched twisting back salto; arena name displays covered by tracked boxes; exact twist/turn count taken from FineGym (not independently counted)",
+   "review_tag": "B5"
+  }
+ ],
+ "dropped_candidates": {
+  "V1": "coach occludes the table at the support phase",
+  "V4": "judges' monitor shows the gymnast's bib and name before and after the vault",
+  "V8": "on-screen vault graphic, camera loses the gymnast",
+  "F1": "name lower-third over the element",
+  "F5": "camera misses the take-off",
+  "F6": "crouched landing makes the shape/count doubtful",
+  "F7": "replaced by a clearer instance (F7b)",
+  "F11": "ambiguous window (two candidate elements)",
+  "F13": "in-scene name board legible",
+  "B9": "possible hand touch on the beam",
+  "B12": "camera cut mid-salto",
+  "U1": "too far from camera (U1b used)",
+  "U2": "replaced by a clearer instance (U2b)",
+  "U6": "circle element could not be verified from the video",
+  "U9": "circle element could not be verified from the video"
+ },
+ "dropped_note": "V1, V8, F1, F5 and F11 were dropped from candidate sheets; the other ten after review of provisional clips",
+ "note": "clip_abs_sec is the time in the full YouTube video; the clip shows frames [clip_abs_sec[0], clip_abs_sec[1])."
+}

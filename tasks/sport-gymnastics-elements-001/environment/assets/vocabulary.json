@@ -1,0 +1,1094 @@
+[
+ {
+  "code": "VT01",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 0.5 turn on, stretched salto forward with 1.5 turn off"
+ },
+ {
+  "code": "VT02",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 0.5 turn on, stretched salto forward with 0.5 turn off"
+ },
+ {
+  "code": "VT03",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 0.5 turn on, stretched salto forward with 1 turn off"
+ },
+ {
+  "code": "VT04",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 0.5 turn on, stretched salto forward with 2 turn off"
+ },
+ {
+  "code": "VT05",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 0.5 turn on, 0.5 turn to piked salto backward off"
+ },
+ {
+  "code": "VT06",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 0.5 turn on, piked salto forward with 0.5 turn off"
+ },
+ {
+  "code": "VT07",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 0.5 turn on, piked salto forward off"
+ },
+ {
+  "code": "VT08",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 0.5 turn on, tucked salto forward with 0.5 turn off"
+ },
+ {
+  "code": "VT09",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 1 turn on, stretched salto backward with 1 turn off"
+ },
+ {
+  "code": "VT10",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac with 1 turn on, piked salto backward off"
+ },
+ {
+  "code": "VT11",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac on, stretched salto backward with 2 turn off"
+ },
+ {
+  "code": "VT12",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac on, stretched salto backward with 1 turn off"
+ },
+ {
+  "code": "VT13",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac on, stretched salto backward with 1.5 turn off"
+ },
+ {
+  "code": "VT14",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac on, stretched salto backward with 0.5 turn off"
+ },
+ {
+  "code": "VT15",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac on, stretched salto backward with 2.5 turn off"
+ },
+ {
+  "code": "VT16",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac on, stretched salto backward off"
+ },
+ {
+  "code": "VT17",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac on, piked salto backward off"
+ },
+ {
+  "code": "VT18",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "round-off, flic-flac on, tucked salto backward off"
+ },
+ {
+  "code": "VT19",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara stretched with 2 turn"
+ },
+ {
+  "code": "VT20",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara stretched with 1 turn"
+ },
+ {
+  "code": "VT21",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara stretched with 1.5 turn"
+ },
+ {
+  "code": "VT22",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara stretched with 0.5 turn"
+ },
+ {
+  "code": "VT23",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara stretched salto"
+ },
+ {
+  "code": "VT24",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara stretched without salto"
+ },
+ {
+  "code": "VT25",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara piked"
+ },
+ {
+  "code": "VT26",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara tucked with 1 turn"
+ },
+ {
+  "code": "VT27",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "tsukahara tucked"
+ },
+ {
+  "code": "VT28",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, stretched salto forward with 1.5 turn off"
+ },
+ {
+  "code": "VT29",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, stretched salto forward with 0.5 turn off"
+ },
+ {
+  "code": "VT30",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, stretched salto forward with 1 turn off"
+ },
+ {
+  "code": "VT31",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, piked salto forward with 0.5 turn off"
+ },
+ {
+  "code": "VT32",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, piked salto forward with 1 turn off"
+ },
+ {
+  "code": "VT33",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, piked salto forward off"
+ },
+ {
+  "code": "VT34",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, tucked salto forward with 0.5 turn off"
+ },
+ {
+  "code": "VT35",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, tucked salto forward with 1 turn off"
+ },
+ {
+  "code": "VT36",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, tucked double salto forward off"
+ },
+ {
+  "code": "VT37",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, tucked salto forward off"
+ },
+ {
+  "code": "VT38",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, 1.5 turn off"
+ },
+ {
+  "code": "VT39",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, 1 turn off"
+ },
+ {
+  "code": "VT40",
+  "apparatus": "vault",
+  "group": "vault",
+  "element": "handspring forward on, no turn off"
+ },
+ {
+  "code": "FX01",
+  "apparatus": "floor exercise",
+  "group": "floor: salto sideward / aerial",
+  "element": "take-off forward from one or both legs, salto sideward tucked"
+ },
+ {
+  "code": "FX02",
+  "apparatus": "floor exercise",
+  "group": "floor: salto sideward / aerial",
+  "element": "aerial cartwheel"
+ },
+ {
+  "code": "FX03",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "arabian double salto tucked"
+ },
+ {
+  "code": "FX04",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "double salto forward tucked with 0.5 twist"
+ },
+ {
+  "code": "FX05",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "double salto forward tucked"
+ },
+ {
+  "code": "FX06",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "salto forward tucked"
+ },
+ {
+  "code": "FX07",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "arabian double salto piked"
+ },
+ {
+  "code": "FX08",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "double salto forward piked"
+ },
+ {
+  "code": "FX09",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "salto forward piked"
+ },
+ {
+  "code": "FX10",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "aerial walkover forward"
+ },
+ {
+  "code": "FX11",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "salto forward stretched with 2 twist"
+ },
+ {
+  "code": "FX12",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "salto forward stretched with 1 twist"
+ },
+ {
+  "code": "FX13",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "salto forward stretched with 1.5 twist"
+ },
+ {
+  "code": "FX14",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "salto forward stretched with 0.5 twist"
+ },
+ {
+  "code": "FX15",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "salto forward stretched, feet land successively"
+ },
+ {
+  "code": "FX16",
+  "apparatus": "floor exercise",
+  "group": "floor: salto forward family",
+  "element": "salto forward stretched, feet land together"
+ },
+ {
+  "code": "FX17",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward stretched with 2 twist"
+ },
+ {
+  "code": "FX18",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward stretched with 1 twist"
+ },
+ {
+  "code": "FX19",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward stretched with 0.5 twist"
+ },
+ {
+  "code": "FX20",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward stretched"
+ },
+ {
+  "code": "FX21",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward stretched with 3 twist"
+ },
+ {
+  "code": "FX22",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward stretched with 2 twist"
+ },
+ {
+  "code": "FX23",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward stretched with 1 twist"
+ },
+ {
+  "code": "FX24",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward stretched"
+ },
+ {
+  "code": "FX25",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward stretched with 3.5 twist"
+ },
+ {
+  "code": "FX26",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward stretched with 2.5 twist"
+ },
+ {
+  "code": "FX27",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward stretched with 1.5 twist"
+ },
+ {
+  "code": "FX28",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward stretched with 0.5 twist"
+ },
+ {
+  "code": "FX29",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward tucked with 2 twist"
+ },
+ {
+  "code": "FX30",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward tucked with 1 twist"
+ },
+ {
+  "code": "FX31",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward tucked"
+ },
+ {
+  "code": "FX32",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "salto backward tucked"
+ },
+ {
+  "code": "FX33",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward piked with 1 twist"
+ },
+ {
+  "code": "FX34",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "double salto backward piked"
+ },
+ {
+  "code": "FX35",
+  "apparatus": "floor exercise",
+  "group": "floor: salto backward family",
+  "element": "whip salto backward"
+ },
+ {
+  "code": "BB01",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "jump forward with 0.5 twist and salto backward tucked"
+ },
+ {
+  "code": "BB02",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto backward tucked with 1 twist"
+ },
+ {
+  "code": "BB03",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto backward tucked"
+ },
+ {
+  "code": "BB04",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto backward piked"
+ },
+ {
+  "code": "BB05",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "gainer salto backward stretched-step out (feet land successively)"
+ },
+ {
+  "code": "BB06",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto backward stretched-step out (feet land successively)"
+ },
+ {
+  "code": "BB07",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto backward stretched with 1 twist"
+ },
+ {
+  "code": "BB08",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto backward stretched with legs together"
+ },
+ {
+  "code": "BB09",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto sideward tucked with 0.5 turn, take off from one leg to side stand"
+ },
+ {
+  "code": "BB10",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto sideward tucked, take off from one leg to side stand"
+ },
+ {
+  "code": "BB11",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "free aerial cartwheel landing in side position"
+ },
+ {
+  "code": "BB12",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "free aerial round-off"
+ },
+ {
+  "code": "BB13",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "free aerial cartwheel landing in cross position"
+ },
+ {
+  "code": "BB14",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "arabian salto tucked (take-off backward with 0.5 twist, salto forward)"
+ },
+ {
+  "code": "BB15",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto forward tucked to cross stand"
+ },
+ {
+  "code": "BB16",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto forward piked to cross stand"
+ },
+ {
+  "code": "BB17",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "salto forward tucked (take-off from one leg to stand on one or two feet)"
+ },
+ {
+  "code": "BB18",
+  "apparatus": "balance beam",
+  "group": "beam: flight/salto element landing on the beam",
+  "element": "free aerial walkover forward, landing on one or both feet"
+ },
+ {
+  "code": "BB19",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "flic-flac with 1 twist, swing down to cross straddle sit"
+ },
+ {
+  "code": "BB20",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "flic-flac, swing down to cross straddle sit"
+ },
+ {
+  "code": "BB21",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "gainer flic-flac, also with support on one arm"
+ },
+ {
+  "code": "BB22",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "flic-flac with 0.75 twist to side handstand, keep 2 seconds, lower to optional end position"
+ },
+ {
+  "code": "BB23",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "flic-flac with minimum 0.75 twist before hand support"
+ },
+ {
+  "code": "BB24",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "jump backward, flic-flac take-off with 0.5 twist through handstand to walkover forward, also with support on one arm"
+ },
+ {
+  "code": "BB25",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "flic-flac to land on both feet"
+ },
+ {
+  "code": "BB26",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "flic-flac with step-out, also with support on one arm"
+ },
+ {
+  "code": "BB27",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "round-off"
+ },
+ {
+  "code": "BB28",
+  "apparatus": "balance beam",
+  "group": "beam: handspring-type flight element on the beam",
+  "element": "handspring forward with flight to land on one or both legs, also with support on one arm"
+ },
+ {
+  "code": "BB29",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "arabian double salto forward tucked"
+ },
+ {
+  "code": "BB30",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto forward tucked with 1 twist"
+ },
+ {
+  "code": "BB31",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto forward tucked"
+ },
+ {
+  "code": "BB32",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto forward piked"
+ },
+ {
+  "code": "BB33",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto forward stretched with 1.5 twist"
+ },
+ {
+  "code": "BB34",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto forward stretched with 1 twist"
+ },
+ {
+  "code": "BB35",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto forward stretched"
+ },
+ {
+  "code": "BB36",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "double salto backward tucked with 1 twist"
+ },
+ {
+  "code": "BB37",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "double salto backward tucked"
+ },
+ {
+  "code": "BB38",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward tucked with 1 twist"
+ },
+ {
+  "code": "BB39",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward tucked"
+ },
+ {
+  "code": "BB40",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward tucked with 1.5 twist"
+ },
+ {
+  "code": "BB41",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "double salto backward piked"
+ },
+ {
+  "code": "BB42",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward stretched with 3 twist"
+ },
+ {
+  "code": "BB43",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward stretched with 2 twist"
+ },
+ {
+  "code": "BB44",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward stretched with 1 twist"
+ },
+ {
+  "code": "BB45",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward stretched"
+ },
+ {
+  "code": "BB46",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward stretched with 2.5 twist"
+ },
+ {
+  "code": "BB47",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward stretched with 1.5 twist"
+ },
+ {
+  "code": "BB48",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "salto backward stretched with 0.5 twist"
+ },
+ {
+  "code": "BB49",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "gainer salto backward stretched with 1 twist to side of beam"
+ },
+ {
+  "code": "BB50",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "gainer salto tucked at end of beam"
+ },
+ {
+  "code": "BB51",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "gainer salto piked at end of beam"
+ },
+ {
+  "code": "BB52",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "gainer salto stretched with 1 twist at end of beam"
+ },
+ {
+  "code": "BB53",
+  "apparatus": "balance beam",
+  "group": "beam: dismount",
+  "element": "gainer salto stretched with legs together at end of the beam"
+ },
+ {
+  "code": "UB01",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "pike sole circle backward with 1.5 turn to handstand"
+ },
+ {
+  "code": "UB02",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "pike sole circle backward with 1 turn to handstand"
+ },
+ {
+  "code": "UB03",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "pike sole circle backward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB04",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "pike sole circle backward to handstand"
+ },
+ {
+  "code": "UB05",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "pike sole circle forward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB06",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle backward with 1.5 turn to handstand"
+ },
+ {
+  "code": "UB07",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle backward with hop 1 turn to handstand"
+ },
+ {
+  "code": "UB08",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle backward with 1 turn to handstand"
+ },
+ {
+  "code": "UB09",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle backward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB10",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle backward"
+ },
+ {
+  "code": "UB11",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle forward with 1 turn on one arm before handstand phase"
+ },
+ {
+  "code": "UB12",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle forward with 1 turn to handstand"
+ },
+ {
+  "code": "UB13",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle forward with 1.5 turn to handstand"
+ },
+ {
+  "code": "UB14",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle forward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB15",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "giant circle forward"
+ },
+ {
+  "code": "UB16",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear hip circle backward with 1 turn to handstand"
+ },
+ {
+  "code": "UB17",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear hip circle backward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB18",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear hip circle backward to handstand"
+ },
+ {
+  "code": "UB19",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear hip circle forward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB20",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear hip circle forward to handstand"
+ },
+ {
+  "code": "UB21",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear pike circle backward with 1 turn to handstand"
+ },
+ {
+  "code": "UB22",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear pike circle backward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB23",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear pike circle backward to handstand"
+ },
+ {
+  "code": "UB24",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "clear pike circle forward to handstand"
+ },
+ {
+  "code": "UB25",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "stalder backward with 1 turn to handstand"
+ },
+ {
+  "code": "UB26",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "stalder backward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB27",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "stalder backward to handstand"
+ },
+ {
+  "code": "UB28",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "stalder forward with 0.5 turn to handstand"
+ },
+ {
+  "code": "UB29",
+  "apparatus": "uneven bars",
+  "group": "bars: circle element on a bar",
+  "element": "stalder forward to handstand"
+ },
+ {
+  "code": "UB30",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "(swing backward) with 0.5 turn and straddle flight backward over high bar to catch high bar"
+ },
+ {
+  "code": "UB31",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "counter straddle over high bar with 0.5 turn to hang"
+ },
+ {
+  "code": "UB32",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "counter straddle over high bar to hang"
+ },
+ {
+  "code": "UB33",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "counter piked over high bar to hang"
+ },
+ {
+  "code": "UB34",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "(pike sole circle backward) counter stretched (reverse hecht) in layout position over HB to hang"
+ },
+ {
+  "code": "UB35",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "(swing backward or front support) salto forward straddled to hang on high bar"
+ },
+ {
+  "code": "UB36",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "(swing backward) salto forward piked to hang on high bar"
+ },
+ {
+  "code": "UB37",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "(swing forward or hip circle backward) salto backward with 0.5 turn piked to hang on high bar"
+ },
+ {
+  "code": "UB38",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "(swing backward) salto forward stretched to hang on high bar"
+ },
+ {
+  "code": "UB39",
+  "apparatus": "uneven bars",
+  "group": "bars: flight element from and to the high bar",
+  "element": "(swing forward) salto backward stretched with 0.5 turn to hang on high bar"
+ },
+ {
+  "code": "UB40",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) double salto backward tucked with 1.5 turn"
+ },
+ {
+  "code": "UB41",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) salto with 0.5 turn into salto forward tucked"
+ },
+ {
+  "code": "UB42",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) double salto backward tucked with 2 turn"
+ },
+ {
+  "code": "UB43",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) double salto backward tucked with 1 turn"
+ },
+ {
+  "code": "UB44",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) double salto backward tucked"
+ },
+ {
+  "code": "UB45",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing backward) double salto forward tucked"
+ },
+ {
+  "code": "UB46",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing backward) salto forward with 0.5 turn into salto backward tucked"
+ },
+ {
+  "code": "UB47",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing backward) double salto forward tucked with 0.5 turn"
+ },
+ {
+  "code": "UB48",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(under-swing or clear under-swing) salto forward tucked with 0.5 turn"
+ },
+ {
+  "code": "UB49",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) double salto backward piked"
+ },
+ {
+  "code": "UB50",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) double salto backward stretched with 2 turn"
+ },
+ {
+  "code": "UB51",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) double salto backward stretched with 1 turn"
+ },
+ {
+  "code": "UB52",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) double salto backward stretched"
+ },
+ {
+  "code": "UB53",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) salto backward stretched with 2 turn"
+ },
+ {
+  "code": "UB54",
+  "apparatus": "uneven bars",
+  "group": "bars: dismount",
+  "element": "(swing forward) salto backward stretched"
+ }
+]

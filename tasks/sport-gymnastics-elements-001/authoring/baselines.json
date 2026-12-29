@@ -1,0 +1,180 @@
+{
+ "corpus_instances": 24684,
+ "held_out_segments": 43,
+ "corpus_by_apparatus": {
+  "VT": 2021,
+  "BB": 8509,
+  "UB": 9681,
+  "FX": 4473
+ },
+ "apparatus_modes": {
+  "VT": [
+   "VT11",
+   0.276
+  ],
+  "BB": [
+   "BB26",
+   0.171
+  ],
+  "UB": [
+   "UB10",
+   0.165
+  ],
+  "FX": [
+   "FX34",
+   0.129
+  ]
+ },
+ "gt_rank_within_apparatus_prior": {
+  "c01": 12,
+  "c02": 13,
+  "c03": 5,
+  "c04": 10,
+  "c05": 14,
+  "c06": 2,
+  "c07": 4,
+  "c08": 22,
+  "c09": 14,
+  "c10": 2,
+  "c11": 14,
+  "c12": 3,
+  "c13": 29,
+  "c14": 1,
+  "c15": 26,
+  "c16": 6,
+  "c17": 12,
+  "c18": 4,
+  "c19": 11,
+  "c20": 8,
+  "c21": 3,
+  "c22": 16,
+  "c23": 5,
+  "c24": 5,
+  "c25": 2,
+  "c26": 7,
+  "c27": 4,
+  "c28": 8,
+  "c29": 9,
+  "c30": 9,
+  "c31": 10,
+  "c32": 8,
+  "c33": 11,
+  "c34": 8,
+  "c35": 11,
+  "c36": 6,
+  "c37": 5,
+  "c38": 17,
+  "c39": 6,
+  "c40": 4,
+  "c41": 9,
+  "c42": 13,
+  "c43": 23
+ },
+ "gt_corpus_frequency_within_apparatus": {
+  "c01": 0.0295,
+  "c02": 0.0243,
+  "c03": 0.0837,
+  "c04": 0.0148,
+  "c05": 0.0134,
+  "c06": 0.104,
+  "c07": 0.078,
+  "c08": 0.013,
+  "c09": 0.0279,
+  "c10": 0.1089,
+  "c11": 0.0238,
+  "c12": 0.0866,
+  "c13": 0.0046,
+  "c14": 0.2756,
+  "c15": 0.0069,
+  "c16": 0.0568,
+  "c17": 0.024,
+  "c18": 0.0653,
+  "c19": 0.044,
+  "c20": 0.0444,
+  "c21": 0.0921,
+  "c22": 0.0182,
+  "c23": 0.0455,
+  "c24": 0.0613,
+  "c25": 0.2434,
+  "c26": 0.0247,
+  "c27": 0.078,
+  "c28": 0.0432,
+  "c29": 0.0188,
+  "c30": 0.0456,
+  "c31": 0.0383,
+  "c32": 0.0461,
+  "c33": 0.0143,
+  "c34": 0.0213,
+  "c35": 0.0273,
+  "c36": 0.0496,
+  "c37": 0.0508,
+  "c38": 0.0096,
+  "c39": 0.0356,
+  "c40": 0.0613,
+  "c41": 0.0317,
+  "c42": 0.0154,
+  "c43": 0.0047
+ },
+ "clips_whose_skeleton_has_several_twist_counts": 32,
+ "scores": {
+  "U_uniform_182": {
+   "expected_clips_correct": 0.236,
+   "n_clips": 43,
+   "log10_p_all_correct": -97.2
+  },
+  "UA_uniform_given_apparatus": {
+   "expected_clips_correct": 0.982,
+   "n_clips": 43,
+   "log10_p_all_correct": -70.9
+  },
+  "SA_sample_apparatus_prior": {
+   "expected_clips_correct": 2.206,
+   "n_clips": 43,
+   "log10_p_all_correct": -62.8
+  },
+  "M0_global_majority": {
+   "clips_correct": 0,
+   "n_clips": 43,
+   "correct_by_apparatus": {
+    "VT": "0/11",
+    "FX": "0/11",
+    "BB": "0/10",
+    "UB": "0/11"
+   },
+   "all_correct": 0
+  },
+  "MA_majority_given_apparatus": {
+   "clips_correct": 1,
+   "n_clips": 43,
+   "correct_by_apparatus": {
+    "VT": "1/11",
+    "FX": "0/11",
+    "BB": "0/10",
+    "UB": "0/11"
+   },
+   "all_correct": 0
+  },
+  "MS_majority_given_true_set": {
+   "clips_correct": 6,
+   "n_clips": 43,
+   "correct_by_apparatus": {
+    "VT": "1/11",
+    "FX": "1/11",
+    "BB": "2/10",
+    "UB": "2/11"
+   },
+   "all_correct": 0
+  },
+  "MT_majority_twist_given_true_skeleton": {
+   "clips_correct": 26,
+   "n_clips": 43,
+   "correct_by_apparatus": {
+    "VT": "5/11",
+    "FX": "5/11",
+    "BB": "8/10",
+    "UB": "8/11"
+   },
+   "all_correct": 0
+  }
+ }
+}

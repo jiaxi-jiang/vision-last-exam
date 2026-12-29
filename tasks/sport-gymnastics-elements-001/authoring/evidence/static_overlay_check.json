@@ -1,0 +1,546 @@
+{
+ "c01": {
+  "frames": 65,
+  "windows": 9,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 19.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   404,
+   247,
+   423,
+   248
+  ]
+ },
+ "c02": {
+  "frames": 84,
+  "windows": 12,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 35.0,
+  "window_start_frame": 15,
+  "bbox_480x270": [
+   142,
+   235,
+   145,
+   252
+  ]
+ },
+ "c03": {
+  "frames": 40,
+  "windows": 4,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 37.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   185,
+   226,
+   222,
+   227
+  ]
+ },
+ "c04": {
+  "frames": 91,
+  "windows": 14,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 10.0,
+  "window_start_frame": 30,
+  "bbox_480x270": [
+   138,
+   69,
+   142,
+   73
+  ]
+ },
+ "c05": {
+  "frames": 67,
+  "windows": 9,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 0,
+  "window_start_frame": null,
+  "bbox_480x270": null
+ },
+ "c06": {
+  "frames": 61,
+  "windows": 8,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 8.0,
+  "window_start_frame": 5,
+  "bbox_480x270": [
+   478,
+   150,
+   479,
+   158
+  ]
+ },
+ "c07": {
+  "frames": 85,
+  "windows": 12,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 8.0,
+  "window_start_frame": 50,
+  "bbox_480x270": [
+   439,
+   206,
+   447,
+   207
+  ]
+ },
+ "c08": {
+  "frames": 81,
+  "windows": 12,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 167.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   84,
+   89,
+   93,
+   131
+  ]
+ },
+ "c09": {
+  "frames": 77,
+  "windows": 11,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 6.0,
+  "window_start_frame": 50,
+  "bbox_480x270": [
+   200,
+   81,
+   206,
+   82
+  ]
+ },
+ "c10": {
+  "frames": 91,
+  "windows": 13,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 2.0,
+  "window_start_frame": 30,
+  "bbox_480x270": [
+   462,
+   268,
+   464,
+   269
+  ]
+ },
+ "c11": {
+  "frames": 105,
+  "windows": 17,
+  "still_camera_windows": 8,
+  "max_static_textured_blob_px": 76885.0,
+  "window_start_frame": 5,
+  "bbox_480x270": [
+   1,
+   1,
+   479,
+   269
+  ]
+ },
+ "c12": {
+  "frames": 91,
+  "windows": 14,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 2.0,
+  "window_start_frame": 10,
+  "bbox_480x270": [
+   388,
+   190,
+   390,
+   191
+  ]
+ },
+ "c13": {
+  "frames": 85,
+  "windows": 13,
+  "still_camera_windows": 1,
+  "max_static_textured_blob_px": 46516.0,
+  "window_start_frame": 5,
+  "bbox_480x270": [
+   1,
+   1,
+   479,
+   269
+  ]
+ },
+ "c14": {
+  "frames": 89,
+  "windows": 13,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 14.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   18,
+   119,
+   32,
+   120
+  ]
+ },
+ "c15": {
+  "frames": 85,
+  "windows": 13,
+  "still_camera_windows": 4,
+  "max_static_textured_blob_px": 192.0,
+  "window_start_frame": 20,
+  "bbox_480x270": [
+   98,
+   58,
+   150,
+   93
+  ]
+ },
+ "c16": {
+  "frames": 73,
+  "windows": 10,
+  "still_camera_windows": 1,
+  "max_static_textured_blob_px": 62.0,
+  "window_start_frame": 35,
+  "bbox_480x270": [
+   64,
+   43,
+   126,
+   44
+  ]
+ },
+ "c17": {
+  "frames": 77,
+  "windows": 11,
+  "still_camera_windows": 2,
+  "max_static_textured_blob_px": 10.0,
+  "window_start_frame": 50,
+  "bbox_480x270": [
+   138,
+   200,
+   148,
+   201
+  ]
+ },
+ "c18": {
+  "frames": 101,
+  "windows": 16,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 1.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   388,
+   132,
+   389,
+   133
+  ]
+ },
+ "c19": {
+  "frames": 65,
+  "windows": 9,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 20.0,
+  "window_start_frame": 40,
+  "bbox_480x270": [
+   478,
+   249,
+   479,
+   269
+  ]
+ },
+ "c20": {
+  "frames": 58,
+  "windows": 7,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 9.0,
+  "window_start_frame": 30,
+  "bbox_480x270": [
+   70,
+   88,
+   74,
+   94
+  ]
+ },
+ "c21": {
+  "frames": 43,
+  "windows": 4,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 0,
+  "window_start_frame": null,
+  "bbox_480x270": null
+ },
+ "c22": {
+  "frames": 61,
+  "windows": 8,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 93.0,
+  "window_start_frame": 35,
+  "bbox_480x270": [
+   230,
+   45,
+   242,
+   69
+  ]
+ },
+ "c23": {
+  "frames": 109,
+  "windows": 16,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 0,
+  "window_start_frame": null,
+  "bbox_480x270": null
+ },
+ "c24": {
+  "frames": 44,
+  "windows": 4,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 1.0,
+  "window_start_frame": 15,
+  "bbox_480x270": [
+   342,
+   224,
+   343,
+   225
+  ]
+ },
+ "c25": {
+  "frames": 95,
+  "windows": 15,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 28.0,
+  "window_start_frame": 70,
+  "bbox_480x270": [
+   478,
+   202,
+   479,
+   230
+  ]
+ },
+ "c26": {
+  "frames": 85,
+  "windows": 13,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 46.0,
+  "window_start_frame": 60,
+  "bbox_480x270": [
+   476,
+   172,
+   479,
+   216
+  ]
+ },
+ "c27": {
+  "frames": 51,
+  "windows": 6,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 227.0,
+  "window_start_frame": 15,
+  "bbox_480x270": [
+   252,
+   152,
+   479,
+   153
+  ]
+ },
+ "c28": {
+  "frames": 74,
+  "windows": 10,
+  "still_camera_windows": 4,
+  "max_static_textured_blob_px": 261.0,
+  "window_start_frame": 20,
+  "bbox_480x270": [
+   82,
+   222,
+   97,
+   269
+  ]
+ },
+ "c29": {
+  "frames": 93,
+  "windows": 14,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 1.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   67,
+   80,
+   68,
+   81
+  ]
+ },
+ "c30": {
+  "frames": 65,
+  "windows": 9,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 8.0,
+  "window_start_frame": 35,
+  "bbox_480x270": [
+   382,
+   216,
+   390,
+   217
+  ]
+ },
+ "c31": {
+  "frames": 77,
+  "windows": 11,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 20.0,
+  "window_start_frame": 50,
+  "bbox_480x270": [
+   118,
+   101,
+   138,
+   102
+  ]
+ },
+ "c32": {
+  "frames": 69,
+  "windows": 9,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 19.0,
+  "window_start_frame": 10,
+  "bbox_480x270": [
+   478,
+   250,
+   479,
+   269
+  ]
+ },
+ "c33": {
+  "frames": 96,
+  "windows": 15,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 2.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   317,
+   110,
+   319,
+   111
+  ]
+ },
+ "c34": {
+  "frames": 91,
+  "windows": 14,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 17.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   1,
+   252,
+   2,
+   269
+  ]
+ },
+ "c35": {
+  "frames": 70,
+  "windows": 10,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 111.0,
+  "window_start_frame": 45,
+  "bbox_480x270": [
+   329,
+   61,
+   358,
+   81
+  ]
+ },
+ "c36": {
+  "frames": 51,
+  "windows": 6,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 147.0,
+  "window_start_frame": 5,
+  "bbox_480x270": [
+   342,
+   173,
+   401,
+   182
+  ]
+ },
+ "c37": {
+  "frames": 91,
+  "windows": 14,
+  "still_camera_windows": 5,
+  "max_static_textured_blob_px": 59.0,
+  "window_start_frame": 25,
+  "bbox_480x270": [
+   384,
+   210,
+   398,
+   221
+  ]
+ },
+ "c38": {
+  "frames": 54,
+  "windows": 6,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 57.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   248,
+   194,
+   305,
+   195
+  ]
+ },
+ "c39": {
+  "frames": 103,
+  "windows": 16,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 1.0,
+  "window_start_frame": 75,
+  "bbox_480x270": [
+   369,
+   118,
+   370,
+   119
+  ]
+ },
+ "c40": {
+  "frames": 59,
+  "windows": 7,
+  "still_camera_windows": 4,
+  "max_static_textured_blob_px": 1870.0,
+  "window_start_frame": 10,
+  "bbox_480x270": [
+   117,
+   137,
+   257,
+   230
+  ]
+ },
+ "c41": {
+  "frames": 81,
+  "windows": 12,
+  "still_camera_windows": 5,
+  "max_static_textured_blob_px": 184.0,
+  "window_start_frame": 25,
+  "bbox_480x270": [
+   343,
+   197,
+   404,
+   207
+  ]
+ },
+ "c42": {
+  "frames": 77,
+  "windows": 11,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 22.0,
+  "window_start_frame": 15,
+  "bbox_480x270": [
+   157,
+   218,
+   165,
+   223
+  ]
+ },
+ "c43": {
+  "frames": 85,
+  "windows": 13,
+  "still_camera_windows": 0,
+  "max_static_textured_blob_px": 64.0,
+  "window_start_frame": 0,
+  "bbox_480x270": [
+   401,
+   154,
+   459,
+   158
+  ]
+ }
+}
