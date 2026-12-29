@@ -1,0 +1,383 @@
+{
+ "method": "scripts/static_overlay_check.py; 480x270 gray, 1 s windows stride 5, static (std<2) & textured (grad>40) outside mask [1024,9,51,51] (720p) dilated 6 px; strips saved for blobs >60 px",
+ "mask_720": [
+  [
+   1024,
+   9,
+   51,
+   51
+  ]
+ ],
+ "clips": {
+  "b01": {
+   "frames": 222,
+   "max_static_textured_blob_px": 17.0,
+   "window_start_frame": 160,
+   "bbox_480x270": [
+    1,
+    180,
+    2,
+    197
+   ],
+   "still_camera_windows": 0
+  },
+  "b02": {
+   "frames": 120,
+   "max_static_textured_blob_px": 19.0,
+   "window_start_frame": 95,
+   "bbox_480x270": [
+    14,
+    129,
+    30,
+    133
+   ],
+   "still_camera_windows": 0
+  },
+  "b03": {
+   "frames": 230,
+   "max_static_textured_blob_px": 34.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    6,
+    167,
+    22,
+    172
+   ],
+   "still_camera_windows": 0
+  },
+  "b04": {
+   "frames": 240,
+   "max_static_textured_blob_px": 32.0,
+   "window_start_frame": 10,
+   "bbox_480x270": [
+    478,
+    237,
+    479,
+    269
+   ],
+   "still_camera_windows": 0
+  },
+  "b05": {
+   "frames": 225,
+   "max_static_textured_blob_px": 11.0,
+   "window_start_frame": 40,
+   "bbox_480x270": [
+    1,
+    254,
+    2,
+    265
+   ],
+   "still_camera_windows": 0
+  },
+  "b06": {
+   "frames": 240,
+   "max_static_textured_blob_px": 41.0,
+   "window_start_frame": 25,
+   "bbox_480x270": [
+    478,
+    228,
+    479,
+    269
+   ],
+   "still_camera_windows": 0
+  },
+  "b07": {
+   "frames": 105,
+   "max_static_textured_blob_px": 6.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    478,
+    263,
+    479,
+    269
+   ],
+   "still_camera_windows": 0
+  },
+  "b08": {
+   "frames": 216,
+   "max_static_textured_blob_px": 16.0,
+   "window_start_frame": 65,
+   "bbox_480x270": [
+    478,
+    219,
+    479,
+    235
+   ],
+   "still_camera_windows": 0
+  },
+  "b09": {
+   "frames": 240,
+   "max_static_textured_blob_px": 15.0,
+   "window_start_frame": 30,
+   "bbox_480x270": [
+    478,
+    240,
+    479,
+    255
+   ],
+   "still_camera_windows": 0
+  },
+  "b10": {
+   "frames": 162,
+   "max_static_textured_blob_px": 985.0,
+   "window_start_frame": 5,
+   "bbox_480x270": [
+    1,
+    136,
+    85,
+    216
+   ],
+   "still_camera_windows": 1
+  },
+  "b11": {
+   "frames": 132,
+   "max_static_textured_blob_px": 47.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    1,
+    232,
+    9,
+    268
+   ],
+   "still_camera_windows": 0
+  },
+  "b12": {
+   "frames": 198,
+   "max_static_textured_blob_px": 27.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    476,
+    167,
+    479,
+    190
+   ],
+   "still_camera_windows": 0
+  },
+  "b13": {
+   "frames": 63,
+   "max_static_textured_blob_px": 11308.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    327,
+    1,
+    479,
+    224
+   ],
+   "still_camera_windows": 0
+  },
+  "b14": {
+   "frames": 152,
+   "max_static_textured_blob_px": 10.0,
+   "window_start_frame": 55,
+   "bbox_480x270": [
+    59,
+    146,
+    69,
+    147
+   ],
+   "still_camera_windows": 0
+  },
+  "b15": {
+   "frames": 156,
+   "max_static_textured_blob_px": 27.0,
+   "window_start_frame": 30,
+   "bbox_480x270": [
+    7,
+    131,
+    26,
+    137
+   ],
+   "still_camera_windows": 0
+  },
+  "b16": {
+   "frames": 159,
+   "max_static_textured_blob_px": 34.0,
+   "window_start_frame": 30,
+   "bbox_480x270": [
+    171,
+    21,
+    186,
+    27
+   ],
+   "still_camera_windows": 0
+  },
+  "b17": {
+   "frames": 189,
+   "max_static_textured_blob_px": 14.0,
+   "window_start_frame": 125,
+   "bbox_480x270": [
+    478,
+    190,
+    479,
+    204
+   ],
+   "still_camera_windows": 0
+  },
+  "b18": {
+   "frames": 249,
+   "max_static_textured_blob_px": 9.0,
+   "window_start_frame": 175,
+   "bbox_480x270": [
+    375,
+    96,
+    384,
+    97
+   ],
+   "still_camera_windows": 0
+  },
+  "b19": {
+   "frames": 225,
+   "max_static_textured_blob_px": 33.0,
+   "window_start_frame": 35,
+   "bbox_480x270": [
+    1,
+    161,
+    5,
+    183
+   ],
+   "still_camera_windows": 0
+  },
+  "b20": {
+   "frames": 168,
+   "max_static_textured_blob_px": 11.0,
+   "window_start_frame": 25,
+   "bbox_480x270": [
+    70,
+    163,
+    81,
+    164
+   ],
+   "still_camera_windows": 0
+  },
+  "b21": {
+   "frames": 240,
+   "max_static_textured_blob_px": 33.0,
+   "window_start_frame": 90,
+   "bbox_480x270": [
+    1,
+    225,
+    2,
+    258
+   ],
+   "still_camera_windows": 0
+  },
+  "b22": {
+   "frames": 240,
+   "max_static_textured_blob_px": 566.0,
+   "window_start_frame": 25,
+   "bbox_480x270": [
+    125,
+    1,
+    173,
+    58
+   ],
+   "still_camera_windows": 0
+  },
+  "b23": {
+   "frames": 294,
+   "max_static_textured_blob_px": 19.0,
+   "window_start_frame": 90,
+   "bbox_480x270": [
+    1,
+    248,
+    2,
+    267
+   ],
+   "still_camera_windows": 0
+  },
+  "b24": {
+   "frames": 183,
+   "max_static_textured_blob_px": 56.0,
+   "window_start_frame": 95,
+   "bbox_480x270": [
+    90,
+    159,
+    112,
+    164
+   ],
+   "still_camera_windows": 0
+  },
+  "b25": {
+   "frames": 90,
+   "max_static_textured_blob_px": 12894.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    267,
+    1,
+    479,
+    269
+   ],
+   "still_camera_windows": 0
+  },
+  "b26": {
+   "frames": 240,
+   "max_static_textured_blob_px": 920.0,
+   "window_start_frame": 80,
+   "bbox_480x270": [
+    1,
+    145,
+    71,
+    191
+   ],
+   "still_camera_windows": 0
+  },
+  "b27": {
+   "frames": 126,
+   "max_static_textured_blob_px": 16.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    1,
+    225,
+    2,
+    241
+   ],
+   "still_camera_windows": 0
+  },
+  "b28": {
+   "frames": 240,
+   "max_static_textured_blob_px": 32.0,
+   "window_start_frame": 85,
+   "bbox_480x270": [
+    107,
+    150,
+    139,
+    151
+   ],
+   "still_camera_windows": 0
+  },
+  "b29": {
+   "frames": 144,
+   "max_static_textured_blob_px": 18.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    478,
+    220,
+    479,
+    238
+   ],
+   "still_camera_windows": 0
+  },
+  "b30": {
+   "frames": 81,
+   "max_static_textured_blob_px": 8.0,
+   "window_start_frame": 0,
+   "bbox_480x270": [
+    478,
+    261,
+    479,
+    269
+   ],
+   "still_camera_windows": 0
+  }
+ },
+ "review_notes": {
+  "b03": "largest blob 34 px (bale line), below review threshold",
+  "b04": "largest blob 32 px (frame edge), below review threshold",
+  "b10": "visually reviewed: static textured region is the tawara/dohyo edge during a slow pan; no graphic",
+  "b13": "visually reviewed: camera static on crouched wrestlers before tachiai, crowd static; no graphic",
+  "b22": "visually reviewed: static region is seated spectators while the camera holds nearly still during the clinch; no graphic",
+  "b25": "visually reviewed: camera static before tachiai, crowd static; no graphic",
+  "b26": "visually reviewed: tawara/dohyo edge during slow pan; no graphic"
+ },
+ "verdict": "no surviving broadcast graphics in any of the 30 clips; all five flagged windows (b10, b13, b22, b25, b26) are scene structure (still camera or tawara texture), confirmed visually"
+}

@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-sumo-kimarite-001"
+version = "0.1.0"
+description = "Name the officially recorded winning technique (kimarite) of 30 professional sumo bouts from silent, logo-masked clips of the Japan Sumo Association's own camera feed, choosing from 9 rule-defined codes with a deliberate hard tail of minimal pairs (force-out vs push-out, -kiri/-dashi vs -taoshi falls, outer- vs inner-arm vs arm-lock throws, rear push-out); ground truth from the JSA's official bout records, each call checked frame by frame against the footage"
+keywords = ["vle", "superhuman-vision", "competitive-sports", "sumo", "kimarite", "technique-identification", "fine-grained-action", "silent-video", "D07", "sport"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "YouTube (日本相撲協会公式チャンネル, the Japan Sumo Association's official channel)"
+source_id = "05VVnbbdaF4, 345x57jtd7M, 7NBRdp4N96U, 7d4QGCH3-gI, 9lL3f0cjfHY, AiQkWpeoKuE, D1ZHTsTB_wk, DIU3m7WOmls, FNkz6-htONg, GtWHVoRqZqw, HP7iVBi4J_s, Nii46QbMFUE, PTPts-cT4jQ, Q9reIY7bpuc, QGnMIzEgVyo, U5b-mc5unn4, WW-54k3L9F0, XN9FMB29cqA, XvwvqDJJH9A, ZfpvlppjbXQ, _Z-jYcxz3KM, b639KjRJsvE, dfmcHgAQD1I, iCw7KgiBcHw, nxcUFQmH2AQ, pUqnmBizfrg, r6XFG6tiLmg, wt24LOgz3xI, wt9PDCNSGBQ, x-ZDP8UZcww (sorted; clip windows in authoring/selection_manifest.json)"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "public_broadcast_exception"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 29.97
+video_duration_sec = 185.82
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 30 clip IDs map to exactly their ground-truth kimarite code (case-sensitive, one of the 9 allowed codes; slap-down and pull-down scored as one class), with the exact clip key set; any malformed answer scores 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

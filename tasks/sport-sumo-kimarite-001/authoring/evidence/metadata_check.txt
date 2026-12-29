@@ -1,0 +1,35 @@
+# ffprobe format/stream tags (all 30 clips, counted)
+  30 format|tag:major_brand=isom|tag:minor_version=512|tag:compatible_brands=isomiso2avc1mp41
+  30 stream|tag:language=und|tag:handler_name=VideoHandler|tag:vendor_id=[0][0][0][0]|tag:encoder=Lavc libx264
+# streams per clip
+b01.mp4 video,1280,720,30000/1001  dur=7.407400
+b02.mp4 video,1280,720,30000/1001  dur=4.004000
+b03.mp4 video,1280,720,30000/1001  dur=7.674333
+b04.mp4 video,1280,720,30000/1001  dur=8.008000
+b05.mp4 video,1280,720,30000/1001  dur=7.507500
+b06.mp4 video,1280,720,30000/1001  dur=8.008000
+b07.mp4 video,1280,720,30000/1001  dur=3.503500
+b08.mp4 video,1280,720,30000/1001  dur=7.207200
+b09.mp4 video,1280,720,30000/1001  dur=8.008000
+b10.mp4 video,1280,720,30000/1001  dur=5.405400
+b11.mp4 video,1280,720,30000/1001  dur=4.404400
+b12.mp4 video,1280,720,30000/1001  dur=6.606600
+b13.mp4 video,1280,720,30000/1001  dur=2.102100
+b14.mp4 video,1280,720,30000/1001  dur=5.071733
+b15.mp4 video,1280,720,30000/1001  dur=5.205200
+b16.mp4 video,1280,720,30000/1001  dur=5.305300
+b17.mp4 video,1280,720,30000/1001  dur=6.306300
+b18.mp4 video,1280,720,30000/1001  dur=8.308300
+b19.mp4 video,1280,720,30000/1001  dur=7.507500
+b20.mp4 video,1280,720,30000/1001  dur=5.605600
+b21.mp4 video,1280,720,30000/1001  dur=8.008000
+b22.mp4 video,1280,720,30000/1001  dur=8.008000
+b23.mp4 video,1280,720,30000/1001  dur=9.809800
+b24.mp4 video,1280,720,30000/1001  dur=6.106100
+b25.mp4 video,1280,720,30000/1001  dur=3.003000
+b26.mp4 video,1280,720,30000/1001  dur=8.008000
+b27.mp4 video,1280,720,30000/1001  dur=4.204200
+b28.mp4 video,1280,720,30000/1001  dur=8.008000
+b29.mp4 video,1280,720,30000/1001  dur=4.804800
+b30.mp4 video,1280,720,30000/1001  dur=2.702700
+# grep of printable strings for sumo|youtube|title|http|相撲|kimarite: (no hits)

@@ -1,0 +1,67 @@
+{
+ "n_bouts": 30,
+ "n_allowed": 9,
+ "corpus_rows": 726,
+ "corpus_dropped_outside_list": {
+  "突き落とし": 48,
+  "突き出し": 24,
+  "掬い投げ": 17,
+  "上手出し投げ": 13,
+  "突き倒し": 10,
+  "肩透かし": 7,
+  "不戦": 5,
+  "外掛け": 5,
+  "極め出し": 4,
+  "うっちゃり": 4,
+  "つき手": 3,
+  "上手捻り": 3,
+  "下手出し投げ": 3,
+  "送り投げ": 3,
+  "引っ掛け": 3,
+  "送り倒し": 3,
+  "掛け投げ": 3,
+  "反則": 2,
+  "とったり": 2,
+  "下手捻り": 2,
+  "首投げ": 2,
+  "内無双": 1,
+  "踏み出し": 1,
+  "渡し込み": 1,
+  "切り返し": 1
+ },
+ "corpus_distribution": {
+  "yorikiri": 0.3058,
+  "oshidashi": 0.2975,
+  "hatakikomi_or_hikiotoshi": 0.1722,
+  "uwatenage": 0.0537,
+  "yoritaoshi": 0.0468,
+  "oshitaoshi": 0.0427,
+  "okuridashi": 0.0372,
+  "kotenage": 0.0234,
+  "shitatenage": 0.0207
+ },
+ "gt_distribution": {
+  "hatakikomi_or_hikiotoshi": 6,
+  "oshidashi": 5,
+  "uwatenage": 4,
+  "okuridashi": 4,
+  "yorikiri": 3,
+  "yoritaoshi": 3,
+  "oshitaoshi": 2,
+  "kotenage": 2,
+  "shitatenage": 1
+ },
+ "A_constant_mode": {
+  "answer": "yorikiri",
+  "bouts_correct": 3,
+  "all_correct": 0
+ },
+ "B_class_prior_sampled": {
+  "expected_bouts_correct": 4.095,
+  "p_all_correct": 5.868834484268775e-32
+ },
+ "C_uniform": {
+  "expected_bouts_correct": 3.333,
+  "p_all_correct": 2.3589824875925728e-29
+ }
+}

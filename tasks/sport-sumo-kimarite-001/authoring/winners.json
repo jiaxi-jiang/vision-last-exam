@@ -1,0 +1,122 @@
+{
+ "b01": {
+  "side": "R",
+  "mawashi": "red"
+ },
+ "b02": {
+  "side": "R",
+  "mawashi": "blue"
+ },
+ "b03": {
+  "side": "R",
+  "mawashi": "navy"
+ },
+ "b04": {
+  "side": "L",
+  "mawashi": "blue"
+ },
+ "b05": {
+  "side": "L",
+  "mawashi": "pink"
+ },
+ "b06": {
+  "side": "L",
+  "mawashi": "black"
+ },
+ "b07": {
+  "side": "R",
+  "mawashi": "teal"
+ },
+ "b08": {
+  "side": "L",
+  "mawashi": "navy"
+ },
+ "b09": {
+  "side": "R",
+  "mawashi": "red"
+ },
+ "b10": {
+  "side": "L",
+  "mawashi": "navy"
+ },
+ "b11": {
+  "side": "R",
+  "mawashi": "navy"
+ },
+ "b12": {
+  "side": "L",
+  "mawashi": "red"
+ },
+ "b13": {
+  "side": "R",
+  "mawashi": "navy"
+ },
+ "b14": {
+  "side": "L",
+  "mawashi": "black"
+ },
+ "b15": {
+  "side": "R",
+  "mawashi": "navy"
+ },
+ "b16": {
+  "side": "R",
+  "mawashi": "navy"
+ },
+ "b17": {
+  "side": "L",
+  "mawashi": "dark brown"
+ },
+ "b18": {
+  "side": "L",
+  "mawashi": "pink"
+ },
+ "b19": {
+  "side": "L",
+  "mawashi": "black"
+ },
+ "b20": {
+  "side": "R",
+  "mawashi": "teal"
+ },
+ "b21": {
+  "side": "L",
+  "mawashi": "dark navy"
+ },
+ "b22": {
+  "side": "L",
+  "mawashi": "dark brown"
+ },
+ "b23": {
+  "side": "R",
+  "mawashi": "black"
+ },
+ "b24": {
+  "side": "R",
+  "mawashi": "light purple"
+ },
+ "b25": {
+  "side": "R",
+  "mawashi": "purple"
+ },
+ "b26": {
+  "side": "R",
+  "mawashi": "light blue"
+ },
+ "b27": {
+  "side": "R",
+  "mawashi": "purple"
+ },
+ "b28": {
+  "side": "R",
+  "mawashi": "teal"
+ },
+ "b29": {
+  "side": "R",
+  "mawashi": "red"
+ },
+ "b30": {
+  "side": "L",
+  "mawashi": "navy"
+ }
+}
