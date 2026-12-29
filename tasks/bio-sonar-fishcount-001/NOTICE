@@ -1,0 +1,37 @@
+This task contains video derived from the Caltech Fish Counting Dataset (CFC).
+
+Source: Caltech Fish Counting Dataset 2022, CaltechDATA
+  - frames:      https://doi.org/10.22002/g945x-41103 (nushagak.tar)
+  - annotations: https://doi.org/10.22002/D1.20198 (fish_counting_annotations.tar.gz)
+Authors: Justin Kay, Peter Kulits, Suzanne Stathatos, Siqi Deng, Erik Young,
+         Sara Beery, Grant Van Horn, Pietro Perona
+Reference: J. Kay et al., "The Caltech Fish Counting Dataset: A Benchmark for
+           Multiple-Object Tracking and Counting", ECCV 2022.
+
+Modifications: seven Nushagak River ARIS clips were downsampled 2x, cropped to a
+320x560 near-range window centred on the beam axis, and re-encoded as silent
+H.264 with metadata removed. Clip names were replaced by neutral labels.
+
+License (as declared on the CaltechDATA records and in the dataset repository):
+
+MIT License
+
+Copyright (c) 2022 Justin Kay
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

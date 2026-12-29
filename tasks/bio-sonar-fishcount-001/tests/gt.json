@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "c1": 26,
+    "c2": 14,
+    "c3": 25,
+    "c4": 17,
+    "c5": 36,
+    "c6": 19,
+    "c7": 39
+  },
+  "meta": {
+    "quantity": "leftward crossings of x = 160 per clip (CFC first/last-position line rule)",
+    "source": "Caltech Fish Counting Dataset, Nushagak River, expert MOT track annotations"
+  }
+}
