@@ -1,0 +1,725 @@
+{
+ "task": "vle/sport-skating-jumps-001",
+ "masks_1080p_xywh": [
+  [
+   0,
+   0,
+   560,
+   270
+  ],
+  [
+   1660,
+   920,
+   220,
+   110
+  ]
+ ],
+ "masks_720p_xywh": [
+  [
+   0,
+   0,
+   373,
+   180
+  ],
+  [
+   1107,
+   613,
+   147,
+   73
+  ]
+ ],
+ "processing": "decimate=cycle=6 (30p->25p), trim, black boxes, lanczos 1280x720, libx264 crf 28 preset slow, -an, SEI removed, metadata stripped",
+ "total_duration_sec": 223.84,
+ "n_elements": 30,
+ "n_jumps": 48,
+ "programs": [
+  {
+   "program": "p1",
+   "skater": "Andreas NORDEBACK",
+   "nation": "SWE",
+   "discipline": "Men",
+   "event_key": "gpfin2026_M",
+   "free_skate_rank": 3,
+   "start_no": 10,
+   "tss": 158.86,
+   "tes": 80.97,
+   "deductions": 0.0,
+   "protocol_url": "https://www.isuresults.com/results/season2627/gpfin2026/FSKMSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf",
+   "protocol_jump_elements": [
+    "4T",
+    "3A+3T",
+    "3A",
+    "3Lo",
+    "3Lz+Eu+3S+2A+SEQ",
+    "3F"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QwcwU0NdvaY",
+    "id": "QwcwU0NdvaY",
+    "title": "Men Free Skating | ISU Figure Skating Grand Prix | Helsinki 2026",
+    "channel": "Skating ISU",
+    "channel_id": "UCVZpqbnDjHyScSYGFPMUtYA",
+    "upload_date": "20261121",
+    "duration_sec": 7155,
+    "youtube_license": "standard YouTube licence",
+    "downloaded_format": "itag 137 (1080p H.264 video-only, 30 fps container, 25p content)",
+    "section_sec": [
+     5345,
+     5645
+    ]
+   },
+   "elements": [
+    {
+     "clip": "p1_e1",
+     "file": "clips/p1/e1.mp4",
+     "gt": [
+      "4T"
+     ],
+     "section_window_sec": [
+      40.7,
+      47.4
+     ],
+     "vod_window_sec": [
+      5385.7,
+      5392.4
+     ],
+     "clip_duration_sec": 6.72
+    },
+    {
+     "clip": "p1_e2",
+     "file": "clips/p1/e2.mp4",
+     "gt": [
+      "3A",
+      "3T"
+     ],
+     "section_window_sec": [
+      62.3,
+      70.8
+     ],
+     "vod_window_sec": [
+      5407.3,
+      5415.8
+     ],
+     "clip_duration_sec": 8.52
+    },
+    {
+     "clip": "p1_e3",
+     "file": "clips/p1/e3.mp4",
+     "gt": [
+      "3A"
+     ],
+     "section_window_sec": [
+      84.5,
+      91.2
+     ],
+     "vod_window_sec": [
+      5429.5,
+      5436.2
+     ],
+     "clip_duration_sec": 6.72
+    },
+    {
+     "clip": "p1_e4",
+     "file": "clips/p1/e4.mp4",
+     "gt": [
+      "3Lo"
+     ],
+     "section_window_sec": [
+      91.5,
+      98.0
+     ],
+     "vod_window_sec": [
+      5436.5,
+      5443.0
+     ],
+     "clip_duration_sec": 6.56
+    },
+    {
+     "clip": "p1_e5",
+     "file": "clips/p1/e5.mp4",
+     "gt": [
+      "3Lz",
+      "1Eu",
+      "3S",
+      "2A"
+     ],
+     "section_window_sec": [
+      166.5,
+      178.2
+     ],
+     "vod_window_sec": [
+      5511.5,
+      5523.2
+     ],
+     "clip_duration_sec": 11.72
+    },
+    {
+     "clip": "p1_e6",
+     "file": "clips/p1/e6.mp4",
+     "gt": [
+      "3F"
+     ],
+     "section_window_sec": [
+      189.1,
+      195.6
+     ],
+     "vod_window_sec": [
+      5534.1,
+      5540.6
+     ],
+     "clip_duration_sec": 6.56
+    }
+   ]
+  },
+  {
+   "program": "p2",
+   "skater": "Sofia SAMODELKINA",
+   "nation": "KAZ",
+   "discipline": "Women",
+   "event_key": "gpcan2026_W",
+   "free_skate_rank": 5,
+   "start_no": 8,
+   "tss": 135.05,
+   "tes": 72.2,
+   "deductions": 0.0,
+   "protocol_url": "https://www.isuresults.com/results/season2627/gpcan2026/FSKWSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf",
+   "protocol_jump_elements": [
+    "2A",
+    "3Lz+3T",
+    "3F",
+    "3F+Eu+3S+2A+SEQ",
+    "3Lz",
+    "3Lo"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=8tTr4SA3UIo",
+    "id": "8tTr4SA3UIo",
+    "title": "Women Free Skating | ISU Figure Skating Grand Prix | Kelowna 2026",
+    "channel": "Skating ISU",
+    "channel_id": "UCVZpqbnDjHyScSYGFPMUtYA",
+    "upload_date": "20261101",
+    "duration_sec": 7995,
+    "youtube_license": "standard YouTube licence",
+    "downloaded_format": "itag 137 (1080p H.264 video-only, 30 fps container, 25p content)",
+    "section_sec": [
+     4925,
+     5225
+    ]
+   },
+   "elements": [
+    {
+     "clip": "p2_e1",
+     "file": "clips/p2/e1.mp4",
+     "gt": [
+      "2A"
+     ],
+     "section_window_sec": [
+      39.8,
+      46.4
+     ],
+     "vod_window_sec": [
+      4964.8,
+      4971.4
+     ],
+     "clip_duration_sec": 6.6
+    },
+    {
+     "clip": "p2_e2",
+     "file": "clips/p2/e2.mp4",
+     "gt": [
+      "3Lz",
+      "3T"
+     ],
+     "section_window_sec": [
+      66.6,
+      74.7
+     ],
+     "vod_window_sec": [
+      4991.6,
+      4999.7
+     ],
+     "clip_duration_sec": 8.16
+    },
+    {
+     "clip": "p2_e3",
+     "file": "clips/p2/e3.mp4",
+     "gt": [
+      "3F"
+     ],
+     "section_window_sec": [
+      87.4,
+      94.0
+     ],
+     "vod_window_sec": [
+      5012.4,
+      5019.0
+     ],
+     "clip_duration_sec": 6.6
+    },
+    {
+     "clip": "p2_e4",
+     "file": "clips/p2/e4.mp4",
+     "gt": [
+      "3F",
+      "1Eu",
+      "3S",
+      "2A"
+     ],
+     "section_window_sec": [
+      151.6,
+      162.6
+     ],
+     "vod_window_sec": [
+      5076.6,
+      5087.6
+     ],
+     "clip_duration_sec": 11.0
+    },
+    {
+     "clip": "p2_e5",
+     "file": "clips/p2/e5.mp4",
+     "gt": [
+      "3Lz"
+     ],
+     "section_window_sec": [
+      178.5,
+      185.0
+     ],
+     "vod_window_sec": [
+      5103.5,
+      5110.0
+     ],
+     "clip_duration_sec": 6.56
+    },
+    {
+     "clip": "p2_e6",
+     "file": "clips/p2/e6.mp4",
+     "gt": [
+      "3Lo"
+     ],
+     "section_window_sec": [
+      194.0,
+      200.4
+     ],
+     "vod_window_sec": [
+      5119.0,
+      5125.4
+     ],
+     "clip_duration_sec": 6.4
+    }
+   ]
+  },
+  {
+   "program": "p3",
+   "skater": "Rio NAKATA",
+   "nation": "JPN",
+   "discipline": "Men",
+   "event_key": "gpjpn2026_M",
+   "free_skate_rank": 3,
+   "start_no": 3,
+   "tss": 175.43,
+   "tes": 94.2,
+   "deductions": 0.0,
+   "protocol_url": "https://www.isuresults.com/results/season2627/gpjpn2026/FSKMSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf",
+   "protocol_jump_elements": [
+    "4Lo",
+    "4S",
+    "4T+3T",
+    "4T",
+    "1A+Eu+3S+2A+SEQ",
+    "3F"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Yq6iTM7VwMg",
+    "id": "Yq6iTM7VwMg",
+    "title": "Men Free Skating | ISU Figure Skating Grand Prix | Tokyo 2026",
+    "channel": "Skating ISU",
+    "channel_id": "UCVZpqbnDjHyScSYGFPMUtYA",
+    "upload_date": "20261128",
+    "duration_sec": 8535,
+    "youtube_license": "standard YouTube licence",
+    "downloaded_format": "itag 137 (1080p H.264 video-only, 30 fps container, 25p content)",
+    "section_sec": [
+     1718,
+     2018
+    ]
+   },
+   "elements": [
+    {
+     "clip": "p3_e1",
+     "file": "clips/p3/e1.mp4",
+     "gt": [
+      "4Lo"
+     ],
+     "section_window_sec": [
+      42.9,
+      49.6
+     ],
+     "vod_window_sec": [
+      1760.9,
+      1767.6
+     ],
+     "clip_duration_sec": 6.72
+    },
+    {
+     "clip": "p3_e2",
+     "file": "clips/p3/e2.mp4",
+     "gt": [
+      "4S"
+     ],
+     "section_window_sec": [
+      64.3,
+      70.8
+     ],
+     "vod_window_sec": [
+      1782.3,
+      1788.8
+     ],
+     "clip_duration_sec": 6.56
+    },
+    {
+     "clip": "p3_e3",
+     "file": "clips/p3/e3.mp4",
+     "gt": [
+      "4T",
+      "3T"
+     ],
+     "section_window_sec": [
+      84.4,
+      92.4
+     ],
+     "vod_window_sec": [
+      1802.4,
+      1810.4
+     ],
+     "clip_duration_sec": 8.0
+    },
+    {
+     "clip": "p3_e4",
+     "file": "clips/p3/e4.mp4",
+     "gt": [
+      "4T"
+     ],
+     "section_window_sec": [
+      139.0,
+      145.6
+     ],
+     "vod_window_sec": [
+      1857.0,
+      1863.6
+     ],
+     "clip_duration_sec": 6.6
+    },
+    {
+     "clip": "p3_e5",
+     "file": "clips/p3/e5.mp4",
+     "gt": [
+      "1A",
+      "1Eu",
+      "3S",
+      "2A"
+     ],
+     "section_window_sec": [
+      154.4,
+      165.0
+     ],
+     "vod_window_sec": [
+      1872.4,
+      1883.0
+     ],
+     "clip_duration_sec": 10.6
+    },
+    {
+     "clip": "p3_e6",
+     "file": "clips/p3/e6.mp4",
+     "gt": [
+      "3F"
+     ],
+     "section_window_sec": [
+      170.5,
+      177.2
+     ],
+     "vod_window_sec": [
+      1888.5,
+      1895.2
+     ],
+     "clip_duration_sec": 6.72
+    }
+   ]
+  },
+  {
+   "program": "p4",
+   "skater": "Niina PETROKINA",
+   "nation": "EST",
+   "discipline": "Women",
+   "event_key": "gpfin2026_W",
+   "free_skate_rank": 2,
+   "start_no": 11,
+   "tss": 144.98,
+   "tes": 74.52,
+   "deductions": 0.0,
+   "protocol_url": "https://www.isuresults.com/results/season2627/gpfin2026/FSKWSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf",
+   "protocol_jump_elements": [
+    "3S",
+    "3Lz+3T",
+    "3Lo",
+    "3F+2A+2A+SEQ",
+    "3Lz",
+    "3F"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3lVqLrXDbd0",
+    "id": "3lVqLrXDbd0",
+    "title": "Women Free Skating | ISU Figure Skating Grand Prix | Helsinki 2026",
+    "channel": "Skating ISU",
+    "channel_id": "UCVZpqbnDjHyScSYGFPMUtYA",
+    "upload_date": "20261121",
+    "duration_sec": 8790,
+    "youtube_license": "standard YouTube licence",
+    "downloaded_format": "itag 137 (1080p H.264 video-only, 30 fps container, 25p content)",
+    "section_sec": [
+     5788,
+     6195
+    ]
+   },
+   "elements": [
+    {
+     "clip": "p4_e1",
+     "file": "clips/p4/e1.mp4",
+     "gt": [
+      "3S"
+     ],
+     "section_window_sec": [
+      50.5,
+      57.0
+     ],
+     "vod_window_sec": [
+      5838.5,
+      5845.0
+     ],
+     "clip_duration_sec": 6.56
+    },
+    {
+     "clip": "p4_e2",
+     "file": "clips/p4/e2.mp4",
+     "gt": [
+      "3Lz",
+      "3T"
+     ],
+     "section_window_sec": [
+      66.9,
+      75.3
+     ],
+     "vod_window_sec": [
+      5854.9,
+      5863.3
+     ],
+     "clip_duration_sec": 8.4
+    },
+    {
+     "clip": "p4_e3",
+     "file": "clips/p4/e3.mp4",
+     "gt": [
+      "3Lo"
+     ],
+     "section_window_sec": [
+      88.3,
+      95.0
+     ],
+     "vod_window_sec": [
+      5876.3,
+      5883.0
+     ],
+     "clip_duration_sec": 6.72
+    },
+    {
+     "clip": "p4_e4",
+     "file": "clips/p4/e4.mp4",
+     "gt": [
+      "3F",
+      "2A",
+      "2A"
+     ],
+     "section_window_sec": [
+      178.4,
+      190.0
+     ],
+     "vod_window_sec": [
+      5966.4,
+      5978.0
+     ],
+     "clip_duration_sec": 11.6
+    },
+    {
+     "clip": "p4_e5",
+     "file": "clips/p4/e5.mp4",
+     "gt": [
+      "3Lz"
+     ],
+     "section_window_sec": [
+      198.5,
+      205.2
+     ],
+     "vod_window_sec": [
+      5986.5,
+      5993.2
+     ],
+     "clip_duration_sec": 6.72
+    },
+    {
+     "clip": "p4_e6",
+     "file": "clips/p4/e6.mp4",
+     "gt": [
+      "3F"
+     ],
+     "section_window_sec": [
+      210.7,
+      217.4
+     ],
+     "vod_window_sec": [
+      5998.7,
+      6005.4
+     ],
+     "clip_duration_sec": 6.72
+    }
+   ]
+  },
+  {
+   "program": "p5",
+   "skater": "Jacob SANCHEZ",
+   "nation": "USA",
+   "discipline": "Men",
+   "event_key": "gpchn2026_M",
+   "free_skate_rank": 11,
+   "start_no": 2,
+   "tss": 124.94,
+   "tes": 51.32,
+   "deductions": 0.0,
+   "protocol_url": "https://www.isuresults.com/results/season2627/gpchn2026/FSKMSINGLES-----------FNL-000100--_JudgesDetailsperSkater.pdf",
+   "protocol_jump_elements": [
+    "2S",
+    "3A+Eu+3S",
+    "2Lo",
+    "1A",
+    "3F+3T",
+    "3Lz"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=M20QzKpPhP8",
+    "id": "M20QzKpPhP8",
+    "title": "Men Free Skating | ISU Figure Skating Grand Prix | Shenzhen 2026",
+    "channel": "Skating ISU",
+    "channel_id": "UCVZpqbnDjHyScSYGFPMUtYA",
+    "upload_date": "20261108",
+    "duration_sec": 8360,
+    "youtube_license": "standard YouTube licence",
+    "downloaded_format": "itag 137 (1080p H.264 video-only, 30 fps container, 25p content)",
+    "section_sec": [
+     1592,
+     1892
+    ]
+   },
+   "elements": [
+    {
+     "clip": "p5_e1",
+     "file": "clips/p5/e1.mp4",
+     "gt": [
+      "2S"
+     ],
+     "section_window_sec": [
+      45.6,
+      50.6
+     ],
+     "vod_window_sec": [
+      1637.6,
+      1642.6
+     ],
+     "clip_duration_sec": 5.0
+    },
+    {
+     "clip": "p5_e2",
+     "file": "clips/p5/e2.mp4",
+     "gt": [
+      "3A",
+      "1Eu",
+      "3S"
+     ],
+     "section_window_sec": [
+      66.6,
+      76.2
+     ],
+     "vod_window_sec": [
+      1658.6,
+      1668.2
+     ],
+     "clip_duration_sec": 9.6
+    },
+    {
+     "clip": "p5_e3",
+     "file": "clips/p5/e3.mp4",
+     "gt": [
+      "2Lo"
+     ],
+     "section_window_sec": [
+      85.0,
+      91.4
+     ],
+     "vod_window_sec": [
+      1677.0,
+      1683.4
+     ],
+     "clip_duration_sec": 6.4
+    },
+    {
+     "clip": "p5_e4",
+     "file": "clips/p5/e4.mp4",
+     "gt": [
+      "1A"
+     ],
+     "section_window_sec": [
+      171.3,
+      177.0
+     ],
+     "vod_window_sec": [
+      1763.3,
+      1769.0
+     ],
+     "clip_duration_sec": 5.72
+    },
+    {
+     "clip": "p5_e5",
+     "file": "clips/p5/e5.mp4",
+     "gt": [
+      "3F",
+      "3T"
+     ],
+     "section_window_sec": [
+      183.4,
+      189.86
+     ],
+     "vod_window_sec": [
+      1775.4,
+      1781.86
+     ],
+     "clip_duration_sec": 6.48
+    },
+    {
+     "clip": "p5_e6",
+     "file": "clips/p5/e6.mp4",
+     "gt": [
+      "3Lz"
+     ],
+     "section_window_sec": [
+      209.2,
+      215.8
+     ],
+     "vod_window_sec": [
+      1801.2,
+      1807.8
+     ],
+     "clip_duration_sec": 6.6
+    }
+   ]
+  }
+ ]
+}

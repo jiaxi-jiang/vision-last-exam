@@ -1,0 +1,20 @@
+sport-skating-jumps-001 uses short excerpts of competition broadcasts published by the
+International Skating Union (ISU) on its official YouTube channel "Skating ISU"
+(https://www.youtube.com/@SkatingISU, channel ID UCVZpqbnDjHyScSYGFPMUtYA):
+
+  3lVqLrXDbd0  Women Free Skating | ISU Figure Skating Grand Prix | Helsinki 2026   (uploaded 2026-11-21)
+  8tTr4SA3UIo  Women Free Skating | ISU Figure Skating Grand Prix | Kelowna 2026    (uploaded 2026-11-01)
+  M20QzKpPhP8  Men Free Skating | ISU Figure Skating Grand Prix | Shenzhen 2026      (uploaded 2026-11-08)
+  QwcwU0NdvaY  Men Free Skating | ISU Figure Skating Grand Prix | Helsinki 2026      (uploaded 2026-11-21)
+  Yq6iTM7VwMg  Men Free Skating | ISU Figure Skating Grand Prix | Tokyo 2026         (uploaded 2026-11-28)
+
+The footage remains the property of the ISU and its broadcast partners. It is used here under the
+standard YouTube licence, for non-commercial academic research and evaluation only.
+
+Changes made: 30 short excerpts (5.0-11.7 s each, 223.8 s in total) were cut from five free-skate
+performances. Audio was removed. Duplicated frames were removed (30 fps container back to 25 fps
+content). On-screen broadcast graphics were covered with two black rectangles. The video was scaled to
+1280x720, re-encoded as H.264, and stripped of container metadata.
+
+The ground truth comes from the ISU's published "Judges Details per Skater" protocols
+(https://www.isuresults.com/results/season2627/).

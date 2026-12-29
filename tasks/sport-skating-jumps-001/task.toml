@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-skating-jumps-001"
+version = "0.1.0"
+description = "Decode every jump element of five senior singles free skates (30 elements, 48 jumps) from silent, graphics-masked 25 fps broadcast clips: ordered jump types (T/S/Lo/F/Lz/A/Eu) with exact revolution counts, including quads, Lutz vs flip, Salchow vs loop and popped jumps; ground truth from the ISU technical panels' clean official calls"
+keywords = ["vle", "superhuman-vision", "competitive-sports", "figure-skating", "jump-identification", "rotation-counting", "silent-video", "D07", "sport"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "YouTube (Skating ISU official channel)"
+source_id = "3lVqLrXDbd0, 8tTr4SA3UIo, M20QzKpPhP8, QwcwU0NdvaY, Yq6iTM7VwMg (section offsets in authoring/selection_manifest.json)"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "public_broadcast_exception"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 25
+video_duration_sec = 223.84
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 30 clip IDs map to exactly their ground-truth ordered array of jump codes (same length, order and case-sensitive codes from the 25 allowed), with the exact clip key set; any malformed answer scores 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

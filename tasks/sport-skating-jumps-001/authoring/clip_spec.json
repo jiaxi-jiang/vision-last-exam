@@ -1,0 +1,50 @@
+{
+ "masks_1080p": [[0, 0, 560, 270], [1660, 920, 220, 110]],
+ "programs": [
+  {"pid": "p1", "skater": "Andreas NORDEBACK", "event_key": "gpfin2026_M", "discipline": "M",
+   "video_id": "QwcwU0NdvaY", "section_start_sec": 5345, "source": "QwcwU0NdvaY_5345-5645.mp4",
+   "elements": [
+    {"eid": "p1_e1", "t0": 40.7, "t1": 47.4, "gt": ["4T"]},
+    {"eid": "p1_e2", "t0": 62.3, "t1": 70.8, "gt": ["3A", "3T"]},
+    {"eid": "p1_e3", "t0": 84.5, "t1": 91.2, "gt": ["3A"]},
+    {"eid": "p1_e4", "t0": 91.5, "t1": 98.0, "gt": ["3Lo"]},
+    {"eid": "p1_e5", "t0": 166.5, "t1": 178.2, "gt": ["3Lz", "1Eu", "3S", "2A"]},
+    {"eid": "p1_e6", "t0": 189.1, "t1": 195.6, "gt": ["3F"]}]},
+  {"pid": "p2", "skater": "Sofia SAMODELKINA", "event_key": "gpcan2026_W", "discipline": "W",
+   "video_id": "8tTr4SA3UIo", "section_start_sec": 4925, "source": "8tTr4SA3UIo_4925-5225.mp4",
+   "elements": [
+    {"eid": "p2_e1", "t0": 39.8, "t1": 46.4, "gt": ["2A"]},
+    {"eid": "p2_e2", "t0": 66.6, "t1": 74.7, "gt": ["3Lz", "3T"]},
+    {"eid": "p2_e3", "t0": 87.4, "t1": 94.0, "gt": ["3F"]},
+    {"eid": "p2_e4", "t0": 151.6, "t1": 162.6, "gt": ["3F", "1Eu", "3S", "2A"]},
+    {"eid": "p2_e5", "t0": 178.5, "t1": 185.0, "gt": ["3Lz"]},
+    {"eid": "p2_e6", "t0": 194.0, "t1": 200.4, "gt": ["3Lo"]}]},
+  {"pid": "p3", "skater": "Rio NAKATA", "event_key": "gpjpn2026_M", "discipline": "M",
+   "video_id": "Yq6iTM7VwMg", "section_start_sec": 1718, "source": "Yq6iTM7VwMg_1718-2018.mp4",
+   "elements": [
+    {"eid": "p3_e1", "t0": 42.9, "t1": 49.6, "gt": ["4Lo"]},
+    {"eid": "p3_e2", "t0": 64.3, "t1": 70.8, "gt": ["4S"]},
+    {"eid": "p3_e3", "t0": 84.4, "t1": 92.4, "gt": ["4T", "3T"]},
+    {"eid": "p3_e4", "t0": 139.0, "t1": 145.6, "gt": ["4T"]},
+    {"eid": "p3_e5", "t0": 154.4, "t1": 165.0, "gt": ["1A", "1Eu", "3S", "2A"]},
+    {"eid": "p3_e6", "t0": 170.5, "t1": 177.2, "gt": ["3F"]}]},
+  {"pid": "p4", "skater": "Niina PETROKINA", "event_key": "gpfin2026_W", "discipline": "W",
+   "video_id": "3lVqLrXDbd0", "section_start_sec": 5788, "source": "3lVqLrXDbd0_5788-6195.mp4",
+   "elements": [
+    {"eid": "p4_e1", "t0": 50.5, "t1": 57.0, "gt": ["3S"]},
+    {"eid": "p4_e2", "t0": 66.9, "t1": 75.3, "gt": ["3Lz", "3T"]},
+    {"eid": "p4_e3", "t0": 88.3, "t1": 95.0, "gt": ["3Lo"]},
+    {"eid": "p4_e4", "t0": 178.4, "t1": 190.0, "gt": ["3F", "2A", "2A"]},
+    {"eid": "p4_e5", "t0": 198.5, "t1": 205.2, "gt": ["3Lz"]},
+    {"eid": "p4_e6", "t0": 210.7, "t1": 217.4, "gt": ["3F"]}]},
+  {"pid": "p5", "skater": "Jacob SANCHEZ", "event_key": "gpchn2026_M", "discipline": "M",
+   "video_id": "M20QzKpPhP8", "section_start_sec": 1592, "source": "M20QzKpPhP8_1592-1892.mp4",
+   "elements": [
+    {"eid": "p5_e1", "t0": 45.6, "t1": 50.6, "gt": ["2S"]},
+    {"eid": "p5_e2", "t0": 66.6, "t1": 76.2, "gt": ["3A", "1Eu", "3S"]},
+    {"eid": "p5_e3", "t0": 85.0, "t1": 91.4, "gt": ["2Lo"]},
+    {"eid": "p5_e4", "t0": 171.3, "t1": 177.0, "gt": ["1A"]},
+    {"eid": "p5_e5", "t0": 183.4, "t1": 189.86, "gt": ["3F", "3T"]},
+    {"eid": "p5_e6", "t0": 209.2, "t1": 215.8, "gt": ["3Lz"]}]}
+ ]
+}
